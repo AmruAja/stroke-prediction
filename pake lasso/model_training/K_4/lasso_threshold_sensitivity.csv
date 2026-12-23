@@ -1,0 +1,2521 @@
+Model,K,Repeat,Fold,CoefficientThreshold,Feature,AbsoluteCoefficient,Selected,SelectedFeatureCount,FallbackUsed,PrimaryThreshold
+Logistic Regression,4,1,1,0.001,age,1.3690712239220113,True,10,False,False
+Logistic Regression,4,1,1,0.001,hypertension,0.198520539556691,True,10,False,False
+Logistic Regression,4,1,1,0.001,heart_disease,0.1394344963888579,True,10,False,False
+Logistic Regression,4,1,1,0.001,avg_glucose_level,0.13030305883213933,True,10,False,False
+Logistic Regression,4,1,1,0.001,bmi,0.016000925886947175,True,10,False,False
+Logistic Regression,4,1,1,0.001,gender_Male,0.035709390837736076,True,10,False,False
+Logistic Regression,4,1,1,0.001,gender_Other,0.0,False,10,False,False
+Logistic Regression,4,1,1,0.001,ever_married_Yes,0.0,False,10,False,False
+Logistic Regression,4,1,1,0.001,work_type_Never_worked,0.0,False,10,False,False
+Logistic Regression,4,1,1,0.001,work_type_Private,0.03421079048003211,True,10,False,False
+Logistic Regression,4,1,1,0.001,work_type_Self-employed,0.0,False,10,False,False
+Logistic Regression,4,1,1,0.001,work_type_children,0.0,False,10,False,False
+Logistic Regression,4,1,1,0.001,Residence_type_Urban,0.03837090872320401,True,10,False,False
+Logistic Regression,4,1,1,0.001,smoking_status_never smoked,0.037059058079247566,True,10,False,False
+Logistic Regression,4,1,1,0.001,smoking_status_smokes,0.16024125321663382,True,10,False,False
+Logistic Regression,4,1,1,0.01,age,1.3690712239220113,True,10,False,True
+Logistic Regression,4,1,1,0.01,hypertension,0.198520539556691,True,10,False,True
+Logistic Regression,4,1,1,0.01,heart_disease,0.1394344963888579,True,10,False,True
+Logistic Regression,4,1,1,0.01,avg_glucose_level,0.13030305883213933,True,10,False,True
+Logistic Regression,4,1,1,0.01,bmi,0.016000925886947175,True,10,False,True
+Logistic Regression,4,1,1,0.01,gender_Male,0.035709390837736076,True,10,False,True
+Logistic Regression,4,1,1,0.01,gender_Other,0.0,False,10,False,True
+Logistic Regression,4,1,1,0.01,ever_married_Yes,0.0,False,10,False,True
+Logistic Regression,4,1,1,0.01,work_type_Never_worked,0.0,False,10,False,True
+Logistic Regression,4,1,1,0.01,work_type_Private,0.03421079048003211,True,10,False,True
+Logistic Regression,4,1,1,0.01,work_type_Self-employed,0.0,False,10,False,True
+Logistic Regression,4,1,1,0.01,work_type_children,0.0,False,10,False,True
+Logistic Regression,4,1,1,0.01,Residence_type_Urban,0.03837090872320401,True,10,False,True
+Logistic Regression,4,1,1,0.01,smoking_status_never smoked,0.037059058079247566,True,10,False,True
+Logistic Regression,4,1,1,0.01,smoking_status_smokes,0.16024125321663382,True,10,False,True
+Logistic Regression,4,1,1,0.05,age,1.3690712239220113,True,5,False,False
+Logistic Regression,4,1,1,0.05,hypertension,0.198520539556691,True,5,False,False
+Logistic Regression,4,1,1,0.05,heart_disease,0.1394344963888579,True,5,False,False
+Logistic Regression,4,1,1,0.05,avg_glucose_level,0.13030305883213933,True,5,False,False
+Logistic Regression,4,1,1,0.05,bmi,0.016000925886947175,False,5,False,False
+Logistic Regression,4,1,1,0.05,gender_Male,0.035709390837736076,False,5,False,False
+Logistic Regression,4,1,1,0.05,gender_Other,0.0,False,5,False,False
+Logistic Regression,4,1,1,0.05,ever_married_Yes,0.0,False,5,False,False
+Logistic Regression,4,1,1,0.05,work_type_Never_worked,0.0,False,5,False,False
+Logistic Regression,4,1,1,0.05,work_type_Private,0.03421079048003211,False,5,False,False
+Logistic Regression,4,1,1,0.05,work_type_Self-employed,0.0,False,5,False,False
+Logistic Regression,4,1,1,0.05,work_type_children,0.0,False,5,False,False
+Logistic Regression,4,1,1,0.05,Residence_type_Urban,0.03837090872320401,False,5,False,False
+Logistic Regression,4,1,1,0.05,smoking_status_never smoked,0.037059058079247566,False,5,False,False
+Logistic Regression,4,1,1,0.05,smoking_status_smokes,0.16024125321663382,True,5,False,False
+Random Forest,4,1,1,0.001,age,1.4511684207203701,True,15,False,False
+Random Forest,4,1,1,0.001,hypertension,0.21459331954062333,True,15,False,False
+Random Forest,4,1,1,0.001,heart_disease,0.14588284974476706,True,15,False,False
+Random Forest,4,1,1,0.001,avg_glucose_level,0.14112947036998624,True,15,False,False
+Random Forest,4,1,1,0.001,bmi,0.05161660419998755,True,15,False,False
+Random Forest,4,1,1,0.001,gender_Male,0.05974186680332288,True,15,False,False
+Random Forest,4,1,1,0.001,gender_Other,0.05410176434049524,True,15,False,False
+Random Forest,4,1,1,0.001,ever_married_Yes,0.013909312119459305,True,15,False,False
+Random Forest,4,1,1,0.001,work_type_Never_worked,0.19160211727588666,True,15,False,False
+Random Forest,4,1,1,0.001,work_type_Private,0.11468127392464787,True,15,False,False
+Random Forest,4,1,1,0.001,work_type_Self-employed,0.06259420601319639,True,15,False,False
+Random Forest,4,1,1,0.001,work_type_children,0.401294124493917,True,15,False,False
+Random Forest,4,1,1,0.001,Residence_type_Urban,0.07197304316121268,True,15,False,False
+Random Forest,4,1,1,0.001,smoking_status_never smoked,0.04675936574432637,True,15,False,False
+Random Forest,4,1,1,0.001,smoking_status_smokes,0.19543595546192966,True,15,False,False
+Random Forest,4,1,1,0.01,age,1.4511684207203701,True,15,False,True
+Random Forest,4,1,1,0.01,hypertension,0.21459331954062333,True,15,False,True
+Random Forest,4,1,1,0.01,heart_disease,0.14588284974476706,True,15,False,True
+Random Forest,4,1,1,0.01,avg_glucose_level,0.14112947036998624,True,15,False,True
+Random Forest,4,1,1,0.01,bmi,0.05161660419998755,True,15,False,True
+Random Forest,4,1,1,0.01,gender_Male,0.05974186680332288,True,15,False,True
+Random Forest,4,1,1,0.01,gender_Other,0.05410176434049524,True,15,False,True
+Random Forest,4,1,1,0.01,ever_married_Yes,0.013909312119459305,True,15,False,True
+Random Forest,4,1,1,0.01,work_type_Never_worked,0.19160211727588666,True,15,False,True
+Random Forest,4,1,1,0.01,work_type_Private,0.11468127392464787,True,15,False,True
+Random Forest,4,1,1,0.01,work_type_Self-employed,0.06259420601319639,True,15,False,True
+Random Forest,4,1,1,0.01,work_type_children,0.401294124493917,True,15,False,True
+Random Forest,4,1,1,0.01,Residence_type_Urban,0.07197304316121268,True,15,False,True
+Random Forest,4,1,1,0.01,smoking_status_never smoked,0.04675936574432637,True,15,False,True
+Random Forest,4,1,1,0.01,smoking_status_smokes,0.19543595546192966,True,15,False,True
+Random Forest,4,1,1,0.05,age,1.4511684207203701,True,13,False,False
+Random Forest,4,1,1,0.05,hypertension,0.21459331954062333,True,13,False,False
+Random Forest,4,1,1,0.05,heart_disease,0.14588284974476706,True,13,False,False
+Random Forest,4,1,1,0.05,avg_glucose_level,0.14112947036998624,True,13,False,False
+Random Forest,4,1,1,0.05,bmi,0.05161660419998755,True,13,False,False
+Random Forest,4,1,1,0.05,gender_Male,0.05974186680332288,True,13,False,False
+Random Forest,4,1,1,0.05,gender_Other,0.05410176434049524,True,13,False,False
+Random Forest,4,1,1,0.05,ever_married_Yes,0.013909312119459305,False,13,False,False
+Random Forest,4,1,1,0.05,work_type_Never_worked,0.19160211727588666,True,13,False,False
+Random Forest,4,1,1,0.05,work_type_Private,0.11468127392464787,True,13,False,False
+Random Forest,4,1,1,0.05,work_type_Self-employed,0.06259420601319639,True,13,False,False
+Random Forest,4,1,1,0.05,work_type_children,0.401294124493917,True,13,False,False
+Random Forest,4,1,1,0.05,Residence_type_Urban,0.07197304316121268,True,13,False,False
+Random Forest,4,1,1,0.05,smoking_status_never smoked,0.04675936574432637,False,13,False,False
+Random Forest,4,1,1,0.05,smoking_status_smokes,0.19543595546192966,True,13,False,False
+XGBoost,4,1,1,0.001,age,1.4456516423686965,True,15,False,False
+XGBoost,4,1,1,0.001,hypertension,0.21313298849667753,True,15,False,False
+XGBoost,4,1,1,0.001,heart_disease,0.14514687790856134,True,15,False,False
+XGBoost,4,1,1,0.001,avg_glucose_level,0.13999063823834704,True,15,False,False
+XGBoost,4,1,1,0.001,bmi,0.04882679261431484,True,15,False,False
+XGBoost,4,1,1,0.001,gender_Male,0.057462426901473754,True,15,False,False
+XGBoost,4,1,1,0.001,gender_Other,0.014498446341390678,True,15,False,False
+XGBoost,4,1,1,0.001,ever_married_Yes,0.009807340378350867,True,15,False,False
+XGBoost,4,1,1,0.001,work_type_Never_worked,0.05150488464709415,True,15,False,False
+XGBoost,4,1,1,0.001,work_type_Private,0.10769837737895344,True,15,False,False
+XGBoost,4,1,1,0.001,work_type_Self-employed,0.056536186052581615,True,15,False,False
+XGBoost,4,1,1,0.001,work_type_children,0.09018712171509596,True,15,False,False
+XGBoost,4,1,1,0.001,Residence_type_Urban,0.06872787664289687,True,15,False,False
+XGBoost,4,1,1,0.001,smoking_status_never smoked,0.045907706718182055,True,15,False,False
+XGBoost,4,1,1,0.001,smoking_status_smokes,0.19258961692774107,True,15,False,False
+XGBoost,4,1,1,0.01,age,1.4456516423686965,True,14,False,True
+XGBoost,4,1,1,0.01,hypertension,0.21313298849667753,True,14,False,True
+XGBoost,4,1,1,0.01,heart_disease,0.14514687790856134,True,14,False,True
+XGBoost,4,1,1,0.01,avg_glucose_level,0.13999063823834704,True,14,False,True
+XGBoost,4,1,1,0.01,bmi,0.04882679261431484,True,14,False,True
+XGBoost,4,1,1,0.01,gender_Male,0.057462426901473754,True,14,False,True
+XGBoost,4,1,1,0.01,gender_Other,0.014498446341390678,True,14,False,True
+XGBoost,4,1,1,0.01,ever_married_Yes,0.009807340378350867,False,14,False,True
+XGBoost,4,1,1,0.01,work_type_Never_worked,0.05150488464709415,True,14,False,True
+XGBoost,4,1,1,0.01,work_type_Private,0.10769837737895344,True,14,False,True
+XGBoost,4,1,1,0.01,work_type_Self-employed,0.056536186052581615,True,14,False,True
+XGBoost,4,1,1,0.01,work_type_children,0.09018712171509596,True,14,False,True
+XGBoost,4,1,1,0.01,Residence_type_Urban,0.06872787664289687,True,14,False,True
+XGBoost,4,1,1,0.01,smoking_status_never smoked,0.045907706718182055,True,14,False,True
+XGBoost,4,1,1,0.01,smoking_status_smokes,0.19258961692774107,True,14,False,True
+XGBoost,4,1,1,0.05,age,1.4456516423686965,True,11,False,False
+XGBoost,4,1,1,0.05,hypertension,0.21313298849667753,True,11,False,False
+XGBoost,4,1,1,0.05,heart_disease,0.14514687790856134,True,11,False,False
+XGBoost,4,1,1,0.05,avg_glucose_level,0.13999063823834704,True,11,False,False
+XGBoost,4,1,1,0.05,bmi,0.04882679261431484,False,11,False,False
+XGBoost,4,1,1,0.05,gender_Male,0.057462426901473754,True,11,False,False
+XGBoost,4,1,1,0.05,gender_Other,0.014498446341390678,False,11,False,False
+XGBoost,4,1,1,0.05,ever_married_Yes,0.009807340378350867,False,11,False,False
+XGBoost,4,1,1,0.05,work_type_Never_worked,0.05150488464709415,True,11,False,False
+XGBoost,4,1,1,0.05,work_type_Private,0.10769837737895344,True,11,False,False
+XGBoost,4,1,1,0.05,work_type_Self-employed,0.056536186052581615,True,11,False,False
+XGBoost,4,1,1,0.05,work_type_children,0.09018712171509596,True,11,False,False
+XGBoost,4,1,1,0.05,Residence_type_Urban,0.06872787664289687,True,11,False,False
+XGBoost,4,1,1,0.05,smoking_status_never smoked,0.045907706718182055,False,11,False,False
+XGBoost,4,1,1,0.05,smoking_status_smokes,0.19258961692774107,True,11,False,False
+KNN,4,1,1,0.001,age,0.8929792386507416,True,4,False,False
+KNN,4,1,1,0.001,hypertension,0.07181486610780619,True,4,False,False
+KNN,4,1,1,0.001,heart_disease,0.08354363508544309,True,4,False,False
+KNN,4,1,1,0.001,avg_glucose_level,0.019282379466233915,True,4,False,False
+KNN,4,1,1,0.001,bmi,0.0,False,4,False,False
+KNN,4,1,1,0.001,gender_Male,0.0,False,4,False,False
+KNN,4,1,1,0.001,gender_Other,0.0,False,4,False,False
+KNN,4,1,1,0.001,ever_married_Yes,0.0,False,4,False,False
+KNN,4,1,1,0.001,work_type_Never_worked,0.0,False,4,False,False
+KNN,4,1,1,0.001,work_type_Private,0.0,False,4,False,False
+KNN,4,1,1,0.001,work_type_Self-employed,0.0,False,4,False,False
+KNN,4,1,1,0.001,work_type_children,0.0,False,4,False,False
+KNN,4,1,1,0.001,Residence_type_Urban,0.0,False,4,False,False
+KNN,4,1,1,0.001,smoking_status_never smoked,0.0,False,4,False,False
+KNN,4,1,1,0.001,smoking_status_smokes,0.0,False,4,False,False
+KNN,4,1,1,0.01,age,0.8929792386507416,True,4,False,True
+KNN,4,1,1,0.01,hypertension,0.07181486610780619,True,4,False,True
+KNN,4,1,1,0.01,heart_disease,0.08354363508544309,True,4,False,True
+KNN,4,1,1,0.01,avg_glucose_level,0.019282379466233915,True,4,False,True
+KNN,4,1,1,0.01,bmi,0.0,False,4,False,True
+KNN,4,1,1,0.01,gender_Male,0.0,False,4,False,True
+KNN,4,1,1,0.01,gender_Other,0.0,False,4,False,True
+KNN,4,1,1,0.01,ever_married_Yes,0.0,False,4,False,True
+KNN,4,1,1,0.01,work_type_Never_worked,0.0,False,4,False,True
+KNN,4,1,1,0.01,work_type_Private,0.0,False,4,False,True
+KNN,4,1,1,0.01,work_type_Self-employed,0.0,False,4,False,True
+KNN,4,1,1,0.01,work_type_children,0.0,False,4,False,True
+KNN,4,1,1,0.01,Residence_type_Urban,0.0,False,4,False,True
+KNN,4,1,1,0.01,smoking_status_never smoked,0.0,False,4,False,True
+KNN,4,1,1,0.01,smoking_status_smokes,0.0,False,4,False,True
+KNN,4,1,1,0.05,age,0.8929792386507416,True,3,False,False
+KNN,4,1,1,0.05,hypertension,0.07181486610780619,True,3,False,False
+KNN,4,1,1,0.05,heart_disease,0.08354363508544309,True,3,False,False
+KNN,4,1,1,0.05,avg_glucose_level,0.019282379466233915,False,3,False,False
+KNN,4,1,1,0.05,bmi,0.0,False,3,False,False
+KNN,4,1,1,0.05,gender_Male,0.0,False,3,False,False
+KNN,4,1,1,0.05,gender_Other,0.0,False,3,False,False
+KNN,4,1,1,0.05,ever_married_Yes,0.0,False,3,False,False
+KNN,4,1,1,0.05,work_type_Never_worked,0.0,False,3,False,False
+KNN,4,1,1,0.05,work_type_Private,0.0,False,3,False,False
+KNN,4,1,1,0.05,work_type_Self-employed,0.0,False,3,False,False
+KNN,4,1,1,0.05,work_type_children,0.0,False,3,False,False
+KNN,4,1,1,0.05,Residence_type_Urban,0.0,False,3,False,False
+KNN,4,1,1,0.05,smoking_status_never smoked,0.0,False,3,False,False
+KNN,4,1,1,0.05,smoking_status_smokes,0.0,False,3,False,False
+SVM,4,1,1,0.001,age,1.3690712239220113,True,10,False,False
+SVM,4,1,1,0.001,hypertension,0.198520539556691,True,10,False,False
+SVM,4,1,1,0.001,heart_disease,0.1394344963888579,True,10,False,False
+SVM,4,1,1,0.001,avg_glucose_level,0.13030305883213933,True,10,False,False
+SVM,4,1,1,0.001,bmi,0.016000925886947175,True,10,False,False
+SVM,4,1,1,0.001,gender_Male,0.035709390837736076,True,10,False,False
+SVM,4,1,1,0.001,gender_Other,0.0,False,10,False,False
+SVM,4,1,1,0.001,ever_married_Yes,0.0,False,10,False,False
+SVM,4,1,1,0.001,work_type_Never_worked,0.0,False,10,False,False
+SVM,4,1,1,0.001,work_type_Private,0.03421079048003211,True,10,False,False
+SVM,4,1,1,0.001,work_type_Self-employed,0.0,False,10,False,False
+SVM,4,1,1,0.001,work_type_children,0.0,False,10,False,False
+SVM,4,1,1,0.001,Residence_type_Urban,0.03837090872320401,True,10,False,False
+SVM,4,1,1,0.001,smoking_status_never smoked,0.037059058079247566,True,10,False,False
+SVM,4,1,1,0.001,smoking_status_smokes,0.16024125321663382,True,10,False,False
+SVM,4,1,1,0.01,age,1.3690712239220113,True,10,False,True
+SVM,4,1,1,0.01,hypertension,0.198520539556691,True,10,False,True
+SVM,4,1,1,0.01,heart_disease,0.1394344963888579,True,10,False,True
+SVM,4,1,1,0.01,avg_glucose_level,0.13030305883213933,True,10,False,True
+SVM,4,1,1,0.01,bmi,0.016000925886947175,True,10,False,True
+SVM,4,1,1,0.01,gender_Male,0.035709390837736076,True,10,False,True
+SVM,4,1,1,0.01,gender_Other,0.0,False,10,False,True
+SVM,4,1,1,0.01,ever_married_Yes,0.0,False,10,False,True
+SVM,4,1,1,0.01,work_type_Never_worked,0.0,False,10,False,True
+SVM,4,1,1,0.01,work_type_Private,0.03421079048003211,True,10,False,True
+SVM,4,1,1,0.01,work_type_Self-employed,0.0,False,10,False,True
+SVM,4,1,1,0.01,work_type_children,0.0,False,10,False,True
+SVM,4,1,1,0.01,Residence_type_Urban,0.03837090872320401,True,10,False,True
+SVM,4,1,1,0.01,smoking_status_never smoked,0.037059058079247566,True,10,False,True
+SVM,4,1,1,0.01,smoking_status_smokes,0.16024125321663382,True,10,False,True
+SVM,4,1,1,0.05,age,1.3690712239220113,True,5,False,False
+SVM,4,1,1,0.05,hypertension,0.198520539556691,True,5,False,False
+SVM,4,1,1,0.05,heart_disease,0.1394344963888579,True,5,False,False
+SVM,4,1,1,0.05,avg_glucose_level,0.13030305883213933,True,5,False,False
+SVM,4,1,1,0.05,bmi,0.016000925886947175,False,5,False,False
+SVM,4,1,1,0.05,gender_Male,0.035709390837736076,False,5,False,False
+SVM,4,1,1,0.05,gender_Other,0.0,False,5,False,False
+SVM,4,1,1,0.05,ever_married_Yes,0.0,False,5,False,False
+SVM,4,1,1,0.05,work_type_Never_worked,0.0,False,5,False,False
+SVM,4,1,1,0.05,work_type_Private,0.03421079048003211,False,5,False,False
+SVM,4,1,1,0.05,work_type_Self-employed,0.0,False,5,False,False
+SVM,4,1,1,0.05,work_type_children,0.0,False,5,False,False
+SVM,4,1,1,0.05,Residence_type_Urban,0.03837090872320401,False,5,False,False
+SVM,4,1,1,0.05,smoking_status_never smoked,0.037059058079247566,False,5,False,False
+SVM,4,1,1,0.05,smoking_status_smokes,0.16024125321663382,True,5,False,False
+MLP,4,1,1,0.001,age,0.8929792386507416,True,4,False,False
+MLP,4,1,1,0.001,hypertension,0.07181486610780619,True,4,False,False
+MLP,4,1,1,0.001,heart_disease,0.08354363508544309,True,4,False,False
+MLP,4,1,1,0.001,avg_glucose_level,0.019282379466233915,True,4,False,False
+MLP,4,1,1,0.001,bmi,0.0,False,4,False,False
+MLP,4,1,1,0.001,gender_Male,0.0,False,4,False,False
+MLP,4,1,1,0.001,gender_Other,0.0,False,4,False,False
+MLP,4,1,1,0.001,ever_married_Yes,0.0,False,4,False,False
+MLP,4,1,1,0.001,work_type_Never_worked,0.0,False,4,False,False
+MLP,4,1,1,0.001,work_type_Private,0.0,False,4,False,False
+MLP,4,1,1,0.001,work_type_Self-employed,0.0,False,4,False,False
+MLP,4,1,1,0.001,work_type_children,0.0,False,4,False,False
+MLP,4,1,1,0.001,Residence_type_Urban,0.0,False,4,False,False
+MLP,4,1,1,0.001,smoking_status_never smoked,0.0,False,4,False,False
+MLP,4,1,1,0.001,smoking_status_smokes,0.0,False,4,False,False
+MLP,4,1,1,0.01,age,0.8929792386507416,True,4,False,True
+MLP,4,1,1,0.01,hypertension,0.07181486610780619,True,4,False,True
+MLP,4,1,1,0.01,heart_disease,0.08354363508544309,True,4,False,True
+MLP,4,1,1,0.01,avg_glucose_level,0.019282379466233915,True,4,False,True
+MLP,4,1,1,0.01,bmi,0.0,False,4,False,True
+MLP,4,1,1,0.01,gender_Male,0.0,False,4,False,True
+MLP,4,1,1,0.01,gender_Other,0.0,False,4,False,True
+MLP,4,1,1,0.01,ever_married_Yes,0.0,False,4,False,True
+MLP,4,1,1,0.01,work_type_Never_worked,0.0,False,4,False,True
+MLP,4,1,1,0.01,work_type_Private,0.0,False,4,False,True
+MLP,4,1,1,0.01,work_type_Self-employed,0.0,False,4,False,True
+MLP,4,1,1,0.01,work_type_children,0.0,False,4,False,True
+MLP,4,1,1,0.01,Residence_type_Urban,0.0,False,4,False,True
+MLP,4,1,1,0.01,smoking_status_never smoked,0.0,False,4,False,True
+MLP,4,1,1,0.01,smoking_status_smokes,0.0,False,4,False,True
+MLP,4,1,1,0.05,age,0.8929792386507416,True,3,False,False
+MLP,4,1,1,0.05,hypertension,0.07181486610780619,True,3,False,False
+MLP,4,1,1,0.05,heart_disease,0.08354363508544309,True,3,False,False
+MLP,4,1,1,0.05,avg_glucose_level,0.019282379466233915,False,3,False,False
+MLP,4,1,1,0.05,bmi,0.0,False,3,False,False
+MLP,4,1,1,0.05,gender_Male,0.0,False,3,False,False
+MLP,4,1,1,0.05,gender_Other,0.0,False,3,False,False
+MLP,4,1,1,0.05,ever_married_Yes,0.0,False,3,False,False
+MLP,4,1,1,0.05,work_type_Never_worked,0.0,False,3,False,False
+MLP,4,1,1,0.05,work_type_Private,0.0,False,3,False,False
+MLP,4,1,1,0.05,work_type_Self-employed,0.0,False,3,False,False
+MLP,4,1,1,0.05,work_type_children,0.0,False,3,False,False
+MLP,4,1,1,0.05,Residence_type_Urban,0.0,False,3,False,False
+MLP,4,1,1,0.05,smoking_status_never smoked,0.0,False,3,False,False
+MLP,4,1,1,0.05,smoking_status_smokes,0.0,False,3,False,False
+CatBoost,4,1,1,0.001,age,1.4511684207203701,True,15,False,False
+CatBoost,4,1,1,0.001,hypertension,0.21459331954062333,True,15,False,False
+CatBoost,4,1,1,0.001,heart_disease,0.14588284974476706,True,15,False,False
+CatBoost,4,1,1,0.001,avg_glucose_level,0.14112947036998624,True,15,False,False
+CatBoost,4,1,1,0.001,bmi,0.05161660419998755,True,15,False,False
+CatBoost,4,1,1,0.001,gender_Male,0.05974186680332288,True,15,False,False
+CatBoost,4,1,1,0.001,gender_Other,0.05410176434049524,True,15,False,False
+CatBoost,4,1,1,0.001,ever_married_Yes,0.013909312119459305,True,15,False,False
+CatBoost,4,1,1,0.001,work_type_Never_worked,0.19160211727588666,True,15,False,False
+CatBoost,4,1,1,0.001,work_type_Private,0.11468127392464787,True,15,False,False
+CatBoost,4,1,1,0.001,work_type_Self-employed,0.06259420601319639,True,15,False,False
+CatBoost,4,1,1,0.001,work_type_children,0.401294124493917,True,15,False,False
+CatBoost,4,1,1,0.001,Residence_type_Urban,0.07197304316121268,True,15,False,False
+CatBoost,4,1,1,0.001,smoking_status_never smoked,0.04675936574432637,True,15,False,False
+CatBoost,4,1,1,0.001,smoking_status_smokes,0.19543595546192966,True,15,False,False
+CatBoost,4,1,1,0.01,age,1.4511684207203701,True,15,False,True
+CatBoost,4,1,1,0.01,hypertension,0.21459331954062333,True,15,False,True
+CatBoost,4,1,1,0.01,heart_disease,0.14588284974476706,True,15,False,True
+CatBoost,4,1,1,0.01,avg_glucose_level,0.14112947036998624,True,15,False,True
+CatBoost,4,1,1,0.01,bmi,0.05161660419998755,True,15,False,True
+CatBoost,4,1,1,0.01,gender_Male,0.05974186680332288,True,15,False,True
+CatBoost,4,1,1,0.01,gender_Other,0.05410176434049524,True,15,False,True
+CatBoost,4,1,1,0.01,ever_married_Yes,0.013909312119459305,True,15,False,True
+CatBoost,4,1,1,0.01,work_type_Never_worked,0.19160211727588666,True,15,False,True
+CatBoost,4,1,1,0.01,work_type_Private,0.11468127392464787,True,15,False,True
+CatBoost,4,1,1,0.01,work_type_Self-employed,0.06259420601319639,True,15,False,True
+CatBoost,4,1,1,0.01,work_type_children,0.401294124493917,True,15,False,True
+CatBoost,4,1,1,0.01,Residence_type_Urban,0.07197304316121268,True,15,False,True
+CatBoost,4,1,1,0.01,smoking_status_never smoked,0.04675936574432637,True,15,False,True
+CatBoost,4,1,1,0.01,smoking_status_smokes,0.19543595546192966,True,15,False,True
+CatBoost,4,1,1,0.05,age,1.4511684207203701,True,13,False,False
+CatBoost,4,1,1,0.05,hypertension,0.21459331954062333,True,13,False,False
+CatBoost,4,1,1,0.05,heart_disease,0.14588284974476706,True,13,False,False
+CatBoost,4,1,1,0.05,avg_glucose_level,0.14112947036998624,True,13,False,False
+CatBoost,4,1,1,0.05,bmi,0.05161660419998755,True,13,False,False
+CatBoost,4,1,1,0.05,gender_Male,0.05974186680332288,True,13,False,False
+CatBoost,4,1,1,0.05,gender_Other,0.05410176434049524,True,13,False,False
+CatBoost,4,1,1,0.05,ever_married_Yes,0.013909312119459305,False,13,False,False
+CatBoost,4,1,1,0.05,work_type_Never_worked,0.19160211727588666,True,13,False,False
+CatBoost,4,1,1,0.05,work_type_Private,0.11468127392464787,True,13,False,False
+CatBoost,4,1,1,0.05,work_type_Self-employed,0.06259420601319639,True,13,False,False
+CatBoost,4,1,1,0.05,work_type_children,0.401294124493917,True,13,False,False
+CatBoost,4,1,1,0.05,Residence_type_Urban,0.07197304316121268,True,13,False,False
+CatBoost,4,1,1,0.05,smoking_status_never smoked,0.04675936574432637,False,13,False,False
+CatBoost,4,1,1,0.05,smoking_status_smokes,0.19543595546192966,True,13,False,False
+Logistic Regression,4,1,2,0.001,age,1.4457624675337457,True,15,False,False
+Logistic Regression,4,1,2,0.001,hypertension,0.19499638468547362,True,15,False,False
+Logistic Regression,4,1,2,0.001,heart_disease,0.1429651490995207,True,15,False,False
+Logistic Regression,4,1,2,0.001,avg_glucose_level,0.19096965393088478,True,15,False,False
+Logistic Regression,4,1,2,0.001,bmi,0.03234094573922547,True,15,False,False
+Logistic Regression,4,1,2,0.001,gender_Male,0.02385133889531093,True,15,False,False
+Logistic Regression,4,1,2,0.001,gender_Other,0.07866527623376647,True,15,False,False
+Logistic Regression,4,1,2,0.001,ever_married_Yes,0.013533724873248538,True,15,False,False
+Logistic Regression,4,1,2,0.001,work_type_Never_worked,0.359319494762963,True,15,False,False
+Logistic Regression,4,1,2,0.001,work_type_Private,0.08175826552099046,True,15,False,False
+Logistic Regression,4,1,2,0.001,work_type_Self-employed,0.10463353112910964,True,15,False,False
+Logistic Regression,4,1,2,0.001,work_type_children,0.7353741916754235,True,15,False,False
+Logistic Regression,4,1,2,0.001,Residence_type_Urban,0.07390061041647898,True,15,False,False
+Logistic Regression,4,1,2,0.001,smoking_status_never smoked,0.035534760161855,True,15,False,False
+Logistic Regression,4,1,2,0.001,smoking_status_smokes,0.14312837108571974,True,15,False,False
+Logistic Regression,4,1,2,0.01,age,1.4457624675337457,True,15,False,True
+Logistic Regression,4,1,2,0.01,hypertension,0.19499638468547362,True,15,False,True
+Logistic Regression,4,1,2,0.01,heart_disease,0.1429651490995207,True,15,False,True
+Logistic Regression,4,1,2,0.01,avg_glucose_level,0.19096965393088478,True,15,False,True
+Logistic Regression,4,1,2,0.01,bmi,0.03234094573922547,True,15,False,True
+Logistic Regression,4,1,2,0.01,gender_Male,0.02385133889531093,True,15,False,True
+Logistic Regression,4,1,2,0.01,gender_Other,0.07866527623376647,True,15,False,True
+Logistic Regression,4,1,2,0.01,ever_married_Yes,0.013533724873248538,True,15,False,True
+Logistic Regression,4,1,2,0.01,work_type_Never_worked,0.359319494762963,True,15,False,True
+Logistic Regression,4,1,2,0.01,work_type_Private,0.08175826552099046,True,15,False,True
+Logistic Regression,4,1,2,0.01,work_type_Self-employed,0.10463353112910964,True,15,False,True
+Logistic Regression,4,1,2,0.01,work_type_children,0.7353741916754235,True,15,False,True
+Logistic Regression,4,1,2,0.01,Residence_type_Urban,0.07390061041647898,True,15,False,True
+Logistic Regression,4,1,2,0.01,smoking_status_never smoked,0.035534760161855,True,15,False,True
+Logistic Regression,4,1,2,0.01,smoking_status_smokes,0.14312837108571974,True,15,False,True
+Logistic Regression,4,1,2,0.05,age,1.4457624675337457,True,11,False,False
+Logistic Regression,4,1,2,0.05,hypertension,0.19499638468547362,True,11,False,False
+Logistic Regression,4,1,2,0.05,heart_disease,0.1429651490995207,True,11,False,False
+Logistic Regression,4,1,2,0.05,avg_glucose_level,0.19096965393088478,True,11,False,False
+Logistic Regression,4,1,2,0.05,bmi,0.03234094573922547,False,11,False,False
+Logistic Regression,4,1,2,0.05,gender_Male,0.02385133889531093,False,11,False,False
+Logistic Regression,4,1,2,0.05,gender_Other,0.07866527623376647,True,11,False,False
+Logistic Regression,4,1,2,0.05,ever_married_Yes,0.013533724873248538,False,11,False,False
+Logistic Regression,4,1,2,0.05,work_type_Never_worked,0.359319494762963,True,11,False,False
+Logistic Regression,4,1,2,0.05,work_type_Private,0.08175826552099046,True,11,False,False
+Logistic Regression,4,1,2,0.05,work_type_Self-employed,0.10463353112910964,True,11,False,False
+Logistic Regression,4,1,2,0.05,work_type_children,0.7353741916754235,True,11,False,False
+Logistic Regression,4,1,2,0.05,Residence_type_Urban,0.07390061041647898,True,11,False,False
+Logistic Regression,4,1,2,0.05,smoking_status_never smoked,0.035534760161855,False,11,False,False
+Logistic Regression,4,1,2,0.05,smoking_status_smokes,0.14312837108571974,True,11,False,False
+Random Forest,4,1,2,0.001,age,1.4457624675337457,True,15,False,False
+Random Forest,4,1,2,0.001,hypertension,0.19499638468547362,True,15,False,False
+Random Forest,4,1,2,0.001,heart_disease,0.1429651490995207,True,15,False,False
+Random Forest,4,1,2,0.001,avg_glucose_level,0.19096965393088478,True,15,False,False
+Random Forest,4,1,2,0.001,bmi,0.03234094573922547,True,15,False,False
+Random Forest,4,1,2,0.001,gender_Male,0.02385133889531093,True,15,False,False
+Random Forest,4,1,2,0.001,gender_Other,0.07866527623376647,True,15,False,False
+Random Forest,4,1,2,0.001,ever_married_Yes,0.013533724873248538,True,15,False,False
+Random Forest,4,1,2,0.001,work_type_Never_worked,0.359319494762963,True,15,False,False
+Random Forest,4,1,2,0.001,work_type_Private,0.08175826552099046,True,15,False,False
+Random Forest,4,1,2,0.001,work_type_Self-employed,0.10463353112910964,True,15,False,False
+Random Forest,4,1,2,0.001,work_type_children,0.7353741916754235,True,15,False,False
+Random Forest,4,1,2,0.001,Residence_type_Urban,0.07390061041647898,True,15,False,False
+Random Forest,4,1,2,0.001,smoking_status_never smoked,0.035534760161855,True,15,False,False
+Random Forest,4,1,2,0.001,smoking_status_smokes,0.14312837108571974,True,15,False,False
+Random Forest,4,1,2,0.01,age,1.4457624675337457,True,15,False,True
+Random Forest,4,1,2,0.01,hypertension,0.19499638468547362,True,15,False,True
+Random Forest,4,1,2,0.01,heart_disease,0.1429651490995207,True,15,False,True
+Random Forest,4,1,2,0.01,avg_glucose_level,0.19096965393088478,True,15,False,True
+Random Forest,4,1,2,0.01,bmi,0.03234094573922547,True,15,False,True
+Random Forest,4,1,2,0.01,gender_Male,0.02385133889531093,True,15,False,True
+Random Forest,4,1,2,0.01,gender_Other,0.07866527623376647,True,15,False,True
+Random Forest,4,1,2,0.01,ever_married_Yes,0.013533724873248538,True,15,False,True
+Random Forest,4,1,2,0.01,work_type_Never_worked,0.359319494762963,True,15,False,True
+Random Forest,4,1,2,0.01,work_type_Private,0.08175826552099046,True,15,False,True
+Random Forest,4,1,2,0.01,work_type_Self-employed,0.10463353112910964,True,15,False,True
+Random Forest,4,1,2,0.01,work_type_children,0.7353741916754235,True,15,False,True
+Random Forest,4,1,2,0.01,Residence_type_Urban,0.07390061041647898,True,15,False,True
+Random Forest,4,1,2,0.01,smoking_status_never smoked,0.035534760161855,True,15,False,True
+Random Forest,4,1,2,0.01,smoking_status_smokes,0.14312837108571974,True,15,False,True
+Random Forest,4,1,2,0.05,age,1.4457624675337457,True,11,False,False
+Random Forest,4,1,2,0.05,hypertension,0.19499638468547362,True,11,False,False
+Random Forest,4,1,2,0.05,heart_disease,0.1429651490995207,True,11,False,False
+Random Forest,4,1,2,0.05,avg_glucose_level,0.19096965393088478,True,11,False,False
+Random Forest,4,1,2,0.05,bmi,0.03234094573922547,False,11,False,False
+Random Forest,4,1,2,0.05,gender_Male,0.02385133889531093,False,11,False,False
+Random Forest,4,1,2,0.05,gender_Other,0.07866527623376647,True,11,False,False
+Random Forest,4,1,2,0.05,ever_married_Yes,0.013533724873248538,False,11,False,False
+Random Forest,4,1,2,0.05,work_type_Never_worked,0.359319494762963,True,11,False,False
+Random Forest,4,1,2,0.05,work_type_Private,0.08175826552099046,True,11,False,False
+Random Forest,4,1,2,0.05,work_type_Self-employed,0.10463353112910964,True,11,False,False
+Random Forest,4,1,2,0.05,work_type_children,0.7353741916754235,True,11,False,False
+Random Forest,4,1,2,0.05,Residence_type_Urban,0.07390061041647898,True,11,False,False
+Random Forest,4,1,2,0.05,smoking_status_never smoked,0.035534760161855,False,11,False,False
+Random Forest,4,1,2,0.05,smoking_status_smokes,0.14312837108571974,True,11,False,False
+XGBoost,4,1,2,0.001,age,1.3759652798875976,True,8,False,False
+XGBoost,4,1,2,0.001,hypertension,0.1772449534374185,True,8,False,False
+XGBoost,4,1,2,0.001,heart_disease,0.1374341114538663,True,8,False,False
+XGBoost,4,1,2,0.001,avg_glucose_level,0.1656510049422654,True,8,False,False
+XGBoost,4,1,2,0.001,bmi,0.00010208643452229683,False,8,False,False
+XGBoost,4,1,2,0.001,gender_Male,0.0005347729335765454,False,8,False,False
+XGBoost,4,1,2,0.001,gender_Other,0.0,False,8,False,False
+XGBoost,4,1,2,0.001,ever_married_Yes,0.0,False,8,False,False
+XGBoost,4,1,2,0.001,work_type_Never_worked,0.0,False,8,False,False
+XGBoost,4,1,2,0.001,work_type_Private,0.0,False,8,False,False
+XGBoost,4,1,2,0.001,work_type_Self-employed,0.03500464581496634,True,8,False,False
+XGBoost,4,1,2,0.001,work_type_children,0.0,False,8,False,False
+XGBoost,4,1,2,0.001,Residence_type_Urban,0.03828281869465195,True,8,False,False
+XGBoost,4,1,2,0.001,smoking_status_never smoked,0.02412608874849633,True,8,False,False
+XGBoost,4,1,2,0.001,smoking_status_smokes,0.1093605458305426,True,8,False,False
+XGBoost,4,1,2,0.01,age,1.3759652798875976,True,8,False,True
+XGBoost,4,1,2,0.01,hypertension,0.1772449534374185,True,8,False,True
+XGBoost,4,1,2,0.01,heart_disease,0.1374341114538663,True,8,False,True
+XGBoost,4,1,2,0.01,avg_glucose_level,0.1656510049422654,True,8,False,True
+XGBoost,4,1,2,0.01,bmi,0.00010208643452229683,False,8,False,True
+XGBoost,4,1,2,0.01,gender_Male,0.0005347729335765454,False,8,False,True
+XGBoost,4,1,2,0.01,gender_Other,0.0,False,8,False,True
+XGBoost,4,1,2,0.01,ever_married_Yes,0.0,False,8,False,True
+XGBoost,4,1,2,0.01,work_type_Never_worked,0.0,False,8,False,True
+XGBoost,4,1,2,0.01,work_type_Private,0.0,False,8,False,True
+XGBoost,4,1,2,0.01,work_type_Self-employed,0.03500464581496634,True,8,False,True
+XGBoost,4,1,2,0.01,work_type_children,0.0,False,8,False,True
+XGBoost,4,1,2,0.01,Residence_type_Urban,0.03828281869465195,True,8,False,True
+XGBoost,4,1,2,0.01,smoking_status_never smoked,0.02412608874849633,True,8,False,True
+XGBoost,4,1,2,0.01,smoking_status_smokes,0.1093605458305426,True,8,False,True
+XGBoost,4,1,2,0.05,age,1.3759652798875976,True,5,False,False
+XGBoost,4,1,2,0.05,hypertension,0.1772449534374185,True,5,False,False
+XGBoost,4,1,2,0.05,heart_disease,0.1374341114538663,True,5,False,False
+XGBoost,4,1,2,0.05,avg_glucose_level,0.1656510049422654,True,5,False,False
+XGBoost,4,1,2,0.05,bmi,0.00010208643452229683,False,5,False,False
+XGBoost,4,1,2,0.05,gender_Male,0.0005347729335765454,False,5,False,False
+XGBoost,4,1,2,0.05,gender_Other,0.0,False,5,False,False
+XGBoost,4,1,2,0.05,ever_married_Yes,0.0,False,5,False,False
+XGBoost,4,1,2,0.05,work_type_Never_worked,0.0,False,5,False,False
+XGBoost,4,1,2,0.05,work_type_Private,0.0,False,5,False,False
+XGBoost,4,1,2,0.05,work_type_Self-employed,0.03500464581496634,False,5,False,False
+XGBoost,4,1,2,0.05,work_type_children,0.0,False,5,False,False
+XGBoost,4,1,2,0.05,Residence_type_Urban,0.03828281869465195,False,5,False,False
+XGBoost,4,1,2,0.05,smoking_status_never smoked,0.02412608874849633,False,5,False,False
+XGBoost,4,1,2,0.05,smoking_status_smokes,0.1093605458305426,True,5,False,False
+KNN,4,1,2,0.001,age,0.9110516530207462,True,4,False,False
+KNN,4,1,2,0.001,hypertension,0.06169297199993666,True,4,False,False
+KNN,4,1,2,0.001,heart_disease,0.0803946053441083,True,4,False,False
+KNN,4,1,2,0.001,avg_glucose_level,0.04487637737683033,True,4,False,False
+KNN,4,1,2,0.001,bmi,0.0,False,4,False,False
+KNN,4,1,2,0.001,gender_Male,0.0,False,4,False,False
+KNN,4,1,2,0.001,gender_Other,0.0,False,4,False,False
+KNN,4,1,2,0.001,ever_married_Yes,0.0,False,4,False,False
+KNN,4,1,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+KNN,4,1,2,0.001,work_type_Private,0.0,False,4,False,False
+KNN,4,1,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+KNN,4,1,2,0.001,work_type_children,0.0,False,4,False,False
+KNN,4,1,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+KNN,4,1,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+KNN,4,1,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+KNN,4,1,2,0.01,age,0.9110516530207462,True,4,False,True
+KNN,4,1,2,0.01,hypertension,0.06169297199993666,True,4,False,True
+KNN,4,1,2,0.01,heart_disease,0.0803946053441083,True,4,False,True
+KNN,4,1,2,0.01,avg_glucose_level,0.04487637737683033,True,4,False,True
+KNN,4,1,2,0.01,bmi,0.0,False,4,False,True
+KNN,4,1,2,0.01,gender_Male,0.0,False,4,False,True
+KNN,4,1,2,0.01,gender_Other,0.0,False,4,False,True
+KNN,4,1,2,0.01,ever_married_Yes,0.0,False,4,False,True
+KNN,4,1,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+KNN,4,1,2,0.01,work_type_Private,0.0,False,4,False,True
+KNN,4,1,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+KNN,4,1,2,0.01,work_type_children,0.0,False,4,False,True
+KNN,4,1,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+KNN,4,1,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+KNN,4,1,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+KNN,4,1,2,0.05,age,0.9110516530207462,True,3,False,False
+KNN,4,1,2,0.05,hypertension,0.06169297199993666,True,3,False,False
+KNN,4,1,2,0.05,heart_disease,0.0803946053441083,True,3,False,False
+KNN,4,1,2,0.05,avg_glucose_level,0.04487637737683033,False,3,False,False
+KNN,4,1,2,0.05,bmi,0.0,False,3,False,False
+KNN,4,1,2,0.05,gender_Male,0.0,False,3,False,False
+KNN,4,1,2,0.05,gender_Other,0.0,False,3,False,False
+KNN,4,1,2,0.05,ever_married_Yes,0.0,False,3,False,False
+KNN,4,1,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+KNN,4,1,2,0.05,work_type_Private,0.0,False,3,False,False
+KNN,4,1,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+KNN,4,1,2,0.05,work_type_children,0.0,False,3,False,False
+KNN,4,1,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+KNN,4,1,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+KNN,4,1,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+SVM,4,1,2,0.001,age,0.9110516530207462,True,4,False,False
+SVM,4,1,2,0.001,hypertension,0.06169297199993666,True,4,False,False
+SVM,4,1,2,0.001,heart_disease,0.0803946053441083,True,4,False,False
+SVM,4,1,2,0.001,avg_glucose_level,0.04487637737683033,True,4,False,False
+SVM,4,1,2,0.001,bmi,0.0,False,4,False,False
+SVM,4,1,2,0.001,gender_Male,0.0,False,4,False,False
+SVM,4,1,2,0.001,gender_Other,0.0,False,4,False,False
+SVM,4,1,2,0.001,ever_married_Yes,0.0,False,4,False,False
+SVM,4,1,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+SVM,4,1,2,0.001,work_type_Private,0.0,False,4,False,False
+SVM,4,1,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+SVM,4,1,2,0.001,work_type_children,0.0,False,4,False,False
+SVM,4,1,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+SVM,4,1,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+SVM,4,1,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+SVM,4,1,2,0.01,age,0.9110516530207462,True,4,False,True
+SVM,4,1,2,0.01,hypertension,0.06169297199993666,True,4,False,True
+SVM,4,1,2,0.01,heart_disease,0.0803946053441083,True,4,False,True
+SVM,4,1,2,0.01,avg_glucose_level,0.04487637737683033,True,4,False,True
+SVM,4,1,2,0.01,bmi,0.0,False,4,False,True
+SVM,4,1,2,0.01,gender_Male,0.0,False,4,False,True
+SVM,4,1,2,0.01,gender_Other,0.0,False,4,False,True
+SVM,4,1,2,0.01,ever_married_Yes,0.0,False,4,False,True
+SVM,4,1,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+SVM,4,1,2,0.01,work_type_Private,0.0,False,4,False,True
+SVM,4,1,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+SVM,4,1,2,0.01,work_type_children,0.0,False,4,False,True
+SVM,4,1,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+SVM,4,1,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+SVM,4,1,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+SVM,4,1,2,0.05,age,0.9110516530207462,True,3,False,False
+SVM,4,1,2,0.05,hypertension,0.06169297199993666,True,3,False,False
+SVM,4,1,2,0.05,heart_disease,0.0803946053441083,True,3,False,False
+SVM,4,1,2,0.05,avg_glucose_level,0.04487637737683033,False,3,False,False
+SVM,4,1,2,0.05,bmi,0.0,False,3,False,False
+SVM,4,1,2,0.05,gender_Male,0.0,False,3,False,False
+SVM,4,1,2,0.05,gender_Other,0.0,False,3,False,False
+SVM,4,1,2,0.05,ever_married_Yes,0.0,False,3,False,False
+SVM,4,1,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+SVM,4,1,2,0.05,work_type_Private,0.0,False,3,False,False
+SVM,4,1,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+SVM,4,1,2,0.05,work_type_children,0.0,False,3,False,False
+SVM,4,1,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+SVM,4,1,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+SVM,4,1,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+MLP,4,1,2,0.001,age,0.9110516530207462,True,4,False,False
+MLP,4,1,2,0.001,hypertension,0.06169297199993666,True,4,False,False
+MLP,4,1,2,0.001,heart_disease,0.0803946053441083,True,4,False,False
+MLP,4,1,2,0.001,avg_glucose_level,0.04487637737683033,True,4,False,False
+MLP,4,1,2,0.001,bmi,0.0,False,4,False,False
+MLP,4,1,2,0.001,gender_Male,0.0,False,4,False,False
+MLP,4,1,2,0.001,gender_Other,0.0,False,4,False,False
+MLP,4,1,2,0.001,ever_married_Yes,0.0,False,4,False,False
+MLP,4,1,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+MLP,4,1,2,0.001,work_type_Private,0.0,False,4,False,False
+MLP,4,1,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+MLP,4,1,2,0.001,work_type_children,0.0,False,4,False,False
+MLP,4,1,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+MLP,4,1,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+MLP,4,1,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+MLP,4,1,2,0.01,age,0.9110516530207462,True,4,False,True
+MLP,4,1,2,0.01,hypertension,0.06169297199993666,True,4,False,True
+MLP,4,1,2,0.01,heart_disease,0.0803946053441083,True,4,False,True
+MLP,4,1,2,0.01,avg_glucose_level,0.04487637737683033,True,4,False,True
+MLP,4,1,2,0.01,bmi,0.0,False,4,False,True
+MLP,4,1,2,0.01,gender_Male,0.0,False,4,False,True
+MLP,4,1,2,0.01,gender_Other,0.0,False,4,False,True
+MLP,4,1,2,0.01,ever_married_Yes,0.0,False,4,False,True
+MLP,4,1,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+MLP,4,1,2,0.01,work_type_Private,0.0,False,4,False,True
+MLP,4,1,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+MLP,4,1,2,0.01,work_type_children,0.0,False,4,False,True
+MLP,4,1,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+MLP,4,1,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+MLP,4,1,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+MLP,4,1,2,0.05,age,0.9110516530207462,True,3,False,False
+MLP,4,1,2,0.05,hypertension,0.06169297199993666,True,3,False,False
+MLP,4,1,2,0.05,heart_disease,0.0803946053441083,True,3,False,False
+MLP,4,1,2,0.05,avg_glucose_level,0.04487637737683033,False,3,False,False
+MLP,4,1,2,0.05,bmi,0.0,False,3,False,False
+MLP,4,1,2,0.05,gender_Male,0.0,False,3,False,False
+MLP,4,1,2,0.05,gender_Other,0.0,False,3,False,False
+MLP,4,1,2,0.05,ever_married_Yes,0.0,False,3,False,False
+MLP,4,1,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+MLP,4,1,2,0.05,work_type_Private,0.0,False,3,False,False
+MLP,4,1,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+MLP,4,1,2,0.05,work_type_children,0.0,False,3,False,False
+MLP,4,1,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+MLP,4,1,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+MLP,4,1,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+CatBoost,4,1,2,0.001,age,1.4395532972036649,True,15,False,False
+CatBoost,4,1,2,0.001,hypertension,0.1932596913676018,True,15,False,False
+CatBoost,4,1,2,0.001,heart_disease,0.1423425446151531,True,15,False,False
+CatBoost,4,1,2,0.001,avg_glucose_level,0.1881524807023269,True,15,False,False
+CatBoost,4,1,2,0.001,bmi,0.028505610450222343,True,15,False,False
+CatBoost,4,1,2,0.001,gender_Male,0.021258315781788738,True,15,False,False
+CatBoost,4,1,2,0.001,gender_Other,0.007290797725372552,True,15,False,False
+CatBoost,4,1,2,0.001,ever_married_Yes,0.006976812662435676,True,15,False,False
+CatBoost,4,1,2,0.001,work_type_Never_worked,0.06505318848879188,True,15,False,False
+CatBoost,4,1,2,0.001,work_type_Private,0.07436825803772086,True,15,False,False
+CatBoost,4,1,2,0.001,work_type_Self-employed,0.09834563226590406,True,15,False,False
+CatBoost,4,1,2,0.001,work_type_children,0.10928909135428964,True,15,False,False
+CatBoost,4,1,2,0.001,Residence_type_Urban,0.07036936702543542,True,15,False,False
+CatBoost,4,1,2,0.001,smoking_status_never smoked,0.03412103918279972,True,15,False,False
+CatBoost,4,1,2,0.001,smoking_status_smokes,0.1403092993024715,True,15,False,False
+CatBoost,4,1,2,0.01,age,1.4395532972036649,True,13,False,True
+CatBoost,4,1,2,0.01,hypertension,0.1932596913676018,True,13,False,True
+CatBoost,4,1,2,0.01,heart_disease,0.1423425446151531,True,13,False,True
+CatBoost,4,1,2,0.01,avg_glucose_level,0.1881524807023269,True,13,False,True
+CatBoost,4,1,2,0.01,bmi,0.028505610450222343,True,13,False,True
+CatBoost,4,1,2,0.01,gender_Male,0.021258315781788738,True,13,False,True
+CatBoost,4,1,2,0.01,gender_Other,0.007290797725372552,False,13,False,True
+CatBoost,4,1,2,0.01,ever_married_Yes,0.006976812662435676,False,13,False,True
+CatBoost,4,1,2,0.01,work_type_Never_worked,0.06505318848879188,True,13,False,True
+CatBoost,4,1,2,0.01,work_type_Private,0.07436825803772086,True,13,False,True
+CatBoost,4,1,2,0.01,work_type_Self-employed,0.09834563226590406,True,13,False,True
+CatBoost,4,1,2,0.01,work_type_children,0.10928909135428964,True,13,False,True
+CatBoost,4,1,2,0.01,Residence_type_Urban,0.07036936702543542,True,13,False,True
+CatBoost,4,1,2,0.01,smoking_status_never smoked,0.03412103918279972,True,13,False,True
+CatBoost,4,1,2,0.01,smoking_status_smokes,0.1403092993024715,True,13,False,True
+CatBoost,4,1,2,0.05,age,1.4395532972036649,True,10,False,False
+CatBoost,4,1,2,0.05,hypertension,0.1932596913676018,True,10,False,False
+CatBoost,4,1,2,0.05,heart_disease,0.1423425446151531,True,10,False,False
+CatBoost,4,1,2,0.05,avg_glucose_level,0.1881524807023269,True,10,False,False
+CatBoost,4,1,2,0.05,bmi,0.028505610450222343,False,10,False,False
+CatBoost,4,1,2,0.05,gender_Male,0.021258315781788738,False,10,False,False
+CatBoost,4,1,2,0.05,gender_Other,0.007290797725372552,False,10,False,False
+CatBoost,4,1,2,0.05,ever_married_Yes,0.006976812662435676,False,10,False,False
+CatBoost,4,1,2,0.05,work_type_Never_worked,0.06505318848879188,True,10,False,False
+CatBoost,4,1,2,0.05,work_type_Private,0.07436825803772086,True,10,False,False
+CatBoost,4,1,2,0.05,work_type_Self-employed,0.09834563226590406,True,10,False,False
+CatBoost,4,1,2,0.05,work_type_children,0.10928909135428964,True,10,False,False
+CatBoost,4,1,2,0.05,Residence_type_Urban,0.07036936702543542,True,10,False,False
+CatBoost,4,1,2,0.05,smoking_status_never smoked,0.03412103918279972,False,10,False,False
+CatBoost,4,1,2,0.05,smoking_status_smokes,0.1403092993024715,True,10,False,False
+Logistic Regression,4,1,3,0.001,age,1.3562146023111274,True,12,False,False
+Logistic Regression,4,1,3,0.001,hypertension,0.16092542767543047,True,12,False,False
+Logistic Regression,4,1,3,0.001,heart_disease,0.16636298543580108,True,12,False,False
+Logistic Regression,4,1,3,0.001,avg_glucose_level,0.1774059139102798,True,12,False,False
+Logistic Regression,4,1,3,0.001,bmi,0.007410160176290226,True,12,False,False
+Logistic Regression,4,1,3,0.001,gender_Male,0.0,False,12,False,False
+Logistic Regression,4,1,3,0.001,gender_Other,0.009183589335587598,True,12,False,False
+Logistic Regression,4,1,3,0.001,ever_married_Yes,0.030402803056398687,True,12,False,False
+Logistic Regression,4,1,3,0.001,work_type_Never_worked,0.08595288859255605,True,12,False,False
+Logistic Regression,4,1,3,0.001,work_type_Private,0.0,False,12,False,False
+Logistic Regression,4,1,3,0.001,work_type_Self-employed,0.007111867371164818,True,12,False,False
+Logistic Regression,4,1,3,0.001,work_type_children,0.14593186849927484,True,12,False,False
+Logistic Regression,4,1,3,0.001,Residence_type_Urban,0.037339928631430486,True,12,False,False
+Logistic Regression,4,1,3,0.001,smoking_status_never smoked,0.0,False,12,False,False
+Logistic Regression,4,1,3,0.001,smoking_status_smokes,0.12911353492748728,True,12,False,False
+Logistic Regression,4,1,3,0.01,age,1.3562146023111274,True,9,False,True
+Logistic Regression,4,1,3,0.01,hypertension,0.16092542767543047,True,9,False,True
+Logistic Regression,4,1,3,0.01,heart_disease,0.16636298543580108,True,9,False,True
+Logistic Regression,4,1,3,0.01,avg_glucose_level,0.1774059139102798,True,9,False,True
+Logistic Regression,4,1,3,0.01,bmi,0.007410160176290226,False,9,False,True
+Logistic Regression,4,1,3,0.01,gender_Male,0.0,False,9,False,True
+Logistic Regression,4,1,3,0.01,gender_Other,0.009183589335587598,False,9,False,True
+Logistic Regression,4,1,3,0.01,ever_married_Yes,0.030402803056398687,True,9,False,True
+Logistic Regression,4,1,3,0.01,work_type_Never_worked,0.08595288859255605,True,9,False,True
+Logistic Regression,4,1,3,0.01,work_type_Private,0.0,False,9,False,True
+Logistic Regression,4,1,3,0.01,work_type_Self-employed,0.007111867371164818,False,9,False,True
+Logistic Regression,4,1,3,0.01,work_type_children,0.14593186849927484,True,9,False,True
+Logistic Regression,4,1,3,0.01,Residence_type_Urban,0.037339928631430486,True,9,False,True
+Logistic Regression,4,1,3,0.01,smoking_status_never smoked,0.0,False,9,False,True
+Logistic Regression,4,1,3,0.01,smoking_status_smokes,0.12911353492748728,True,9,False,True
+Logistic Regression,4,1,3,0.05,age,1.3562146023111274,True,7,False,False
+Logistic Regression,4,1,3,0.05,hypertension,0.16092542767543047,True,7,False,False
+Logistic Regression,4,1,3,0.05,heart_disease,0.16636298543580108,True,7,False,False
+Logistic Regression,4,1,3,0.05,avg_glucose_level,0.1774059139102798,True,7,False,False
+Logistic Regression,4,1,3,0.05,bmi,0.007410160176290226,False,7,False,False
+Logistic Regression,4,1,3,0.05,gender_Male,0.0,False,7,False,False
+Logistic Regression,4,1,3,0.05,gender_Other,0.009183589335587598,False,7,False,False
+Logistic Regression,4,1,3,0.05,ever_married_Yes,0.030402803056398687,False,7,False,False
+Logistic Regression,4,1,3,0.05,work_type_Never_worked,0.08595288859255605,True,7,False,False
+Logistic Regression,4,1,3,0.05,work_type_Private,0.0,False,7,False,False
+Logistic Regression,4,1,3,0.05,work_type_Self-employed,0.007111867371164818,False,7,False,False
+Logistic Regression,4,1,3,0.05,work_type_children,0.14593186849927484,True,7,False,False
+Logistic Regression,4,1,3,0.05,Residence_type_Urban,0.037339928631430486,False,7,False,False
+Logistic Regression,4,1,3,0.05,smoking_status_never smoked,0.0,False,7,False,False
+Logistic Regression,4,1,3,0.05,smoking_status_smokes,0.12911353492748728,True,7,False,False
+Random Forest,4,1,3,0.001,age,1.3611620477279165,True,12,False,False
+Random Forest,4,1,3,0.001,hypertension,0.16221740923331562,True,12,False,False
+Random Forest,4,1,3,0.001,heart_disease,0.16702162014138652,True,12,False,False
+Random Forest,4,1,3,0.001,avg_glucose_level,0.17841280177415741,True,12,False,False
+Random Forest,4,1,3,0.001,bmi,0.010188920146586703,True,12,False,False
+Random Forest,4,1,3,0.001,gender_Male,0.0,False,12,False,False
+Random Forest,4,1,3,0.001,gender_Other,0.04172581584907953,True,12,False,False
+Random Forest,4,1,3,0.001,ever_married_Yes,0.03411290325845908,True,12,False,False
+Random Forest,4,1,3,0.001,work_type_Never_worked,0.22946009585907903,True,12,False,False
+Random Forest,4,1,3,0.001,work_type_Private,0.0009976620191637893,False,12,False,False
+Random Forest,4,1,3,0.001,work_type_Self-employed,0.008075105791559315,True,12,False,False
+Random Forest,4,1,3,0.001,work_type_children,0.44917121124163517,True,12,False,False
+Random Forest,4,1,3,0.001,Residence_type_Urban,0.04035616891492598,True,12,False,False
+Random Forest,4,1,3,0.001,smoking_status_never smoked,9.917374879987636e-05,False,12,False,False
+Random Forest,4,1,3,0.001,smoking_status_smokes,0.13245599066518127,True,12,False,False
+Random Forest,4,1,3,0.01,age,1.3611620477279165,True,11,False,True
+Random Forest,4,1,3,0.01,hypertension,0.16221740923331562,True,11,False,True
+Random Forest,4,1,3,0.01,heart_disease,0.16702162014138652,True,11,False,True
+Random Forest,4,1,3,0.01,avg_glucose_level,0.17841280177415741,True,11,False,True
+Random Forest,4,1,3,0.01,bmi,0.010188920146586703,True,11,False,True
+Random Forest,4,1,3,0.01,gender_Male,0.0,False,11,False,True
+Random Forest,4,1,3,0.01,gender_Other,0.04172581584907953,True,11,False,True
+Random Forest,4,1,3,0.01,ever_married_Yes,0.03411290325845908,True,11,False,True
+Random Forest,4,1,3,0.01,work_type_Never_worked,0.22946009585907903,True,11,False,True
+Random Forest,4,1,3,0.01,work_type_Private,0.0009976620191637893,False,11,False,True
+Random Forest,4,1,3,0.01,work_type_Self-employed,0.008075105791559315,False,11,False,True
+Random Forest,4,1,3,0.01,work_type_children,0.44917121124163517,True,11,False,True
+Random Forest,4,1,3,0.01,Residence_type_Urban,0.04035616891492598,True,11,False,True
+Random Forest,4,1,3,0.01,smoking_status_never smoked,9.917374879987636e-05,False,11,False,True
+Random Forest,4,1,3,0.01,smoking_status_smokes,0.13245599066518127,True,11,False,True
+Random Forest,4,1,3,0.05,age,1.3611620477279165,True,7,False,False
+Random Forest,4,1,3,0.05,hypertension,0.16221740923331562,True,7,False,False
+Random Forest,4,1,3,0.05,heart_disease,0.16702162014138652,True,7,False,False
+Random Forest,4,1,3,0.05,avg_glucose_level,0.17841280177415741,True,7,False,False
+Random Forest,4,1,3,0.05,bmi,0.010188920146586703,False,7,False,False
+Random Forest,4,1,3,0.05,gender_Male,0.0,False,7,False,False
+Random Forest,4,1,3,0.05,gender_Other,0.04172581584907953,False,7,False,False
+Random Forest,4,1,3,0.05,ever_married_Yes,0.03411290325845908,False,7,False,False
+Random Forest,4,1,3,0.05,work_type_Never_worked,0.22946009585907903,True,7,False,False
+Random Forest,4,1,3,0.05,work_type_Private,0.0009976620191637893,False,7,False,False
+Random Forest,4,1,3,0.05,work_type_Self-employed,0.008075105791559315,False,7,False,False
+Random Forest,4,1,3,0.05,work_type_children,0.44917121124163517,True,7,False,False
+Random Forest,4,1,3,0.05,Residence_type_Urban,0.04035616891492598,False,7,False,False
+Random Forest,4,1,3,0.05,smoking_status_never smoked,9.917374879987636e-05,False,7,False,False
+Random Forest,4,1,3,0.05,smoking_status_smokes,0.13245599066518127,True,7,False,False
+XGBoost,4,1,3,0.001,age,1.2978935877949507,True,6,False,False
+XGBoost,4,1,3,0.001,hypertension,0.14690301944667172,True,6,False,False
+XGBoost,4,1,3,0.001,heart_disease,0.16061665404206982,True,6,False,False
+XGBoost,4,1,3,0.001,avg_glucose_level,0.16488483299271695,True,6,False,False
+XGBoost,4,1,3,0.001,bmi,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,gender_Male,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,gender_Other,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,ever_married_Yes,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,work_type_Never_worked,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,work_type_Private,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,work_type_Self-employed,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,work_type_children,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,Residence_type_Urban,0.008574784993599656,True,6,False,False
+XGBoost,4,1,3,0.001,smoking_status_never smoked,0.0,False,6,False,False
+XGBoost,4,1,3,0.001,smoking_status_smokes,0.09518813397054907,True,6,False,False
+XGBoost,4,1,3,0.01,age,1.2978935877949507,True,5,False,True
+XGBoost,4,1,3,0.01,hypertension,0.14690301944667172,True,5,False,True
+XGBoost,4,1,3,0.01,heart_disease,0.16061665404206982,True,5,False,True
+XGBoost,4,1,3,0.01,avg_glucose_level,0.16488483299271695,True,5,False,True
+XGBoost,4,1,3,0.01,bmi,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,gender_Male,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,gender_Other,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,ever_married_Yes,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,work_type_Never_worked,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,work_type_Private,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,work_type_Self-employed,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,work_type_children,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,Residence_type_Urban,0.008574784993599656,False,5,False,True
+XGBoost,4,1,3,0.01,smoking_status_never smoked,0.0,False,5,False,True
+XGBoost,4,1,3,0.01,smoking_status_smokes,0.09518813397054907,True,5,False,True
+XGBoost,4,1,3,0.05,age,1.2978935877949507,True,5,False,False
+XGBoost,4,1,3,0.05,hypertension,0.14690301944667172,True,5,False,False
+XGBoost,4,1,3,0.05,heart_disease,0.16061665404206982,True,5,False,False
+XGBoost,4,1,3,0.05,avg_glucose_level,0.16488483299271695,True,5,False,False
+XGBoost,4,1,3,0.05,bmi,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,gender_Male,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,gender_Other,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,ever_married_Yes,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,work_type_Never_worked,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,work_type_Private,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,work_type_Self-employed,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,work_type_children,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,Residence_type_Urban,0.008574784993599656,False,5,False,False
+XGBoost,4,1,3,0.05,smoking_status_never smoked,0.0,False,5,False,False
+XGBoost,4,1,3,0.05,smoking_status_smokes,0.09518813397054907,True,5,False,False
+KNN,4,1,3,0.001,age,0.8691892435019967,True,4,False,False
+KNN,4,1,3,0.001,hypertension,0.03144233171111906,True,4,False,False
+KNN,4,1,3,0.001,heart_disease,0.10306953338258729,True,4,False,False
+KNN,4,1,3,0.001,avg_glucose_level,0.052385752153810625,True,4,False,False
+KNN,4,1,3,0.001,bmi,0.0,False,4,False,False
+KNN,4,1,3,0.001,gender_Male,0.0,False,4,False,False
+KNN,4,1,3,0.001,gender_Other,0.0,False,4,False,False
+KNN,4,1,3,0.001,ever_married_Yes,0.0,False,4,False,False
+KNN,4,1,3,0.001,work_type_Never_worked,0.0,False,4,False,False
+KNN,4,1,3,0.001,work_type_Private,0.0,False,4,False,False
+KNN,4,1,3,0.001,work_type_Self-employed,0.0,False,4,False,False
+KNN,4,1,3,0.001,work_type_children,0.0,False,4,False,False
+KNN,4,1,3,0.001,Residence_type_Urban,0.0,False,4,False,False
+KNN,4,1,3,0.001,smoking_status_never smoked,0.0,False,4,False,False
+KNN,4,1,3,0.001,smoking_status_smokes,0.0,False,4,False,False
+KNN,4,1,3,0.01,age,0.8691892435019967,True,4,False,True
+KNN,4,1,3,0.01,hypertension,0.03144233171111906,True,4,False,True
+KNN,4,1,3,0.01,heart_disease,0.10306953338258729,True,4,False,True
+KNN,4,1,3,0.01,avg_glucose_level,0.052385752153810625,True,4,False,True
+KNN,4,1,3,0.01,bmi,0.0,False,4,False,True
+KNN,4,1,3,0.01,gender_Male,0.0,False,4,False,True
+KNN,4,1,3,0.01,gender_Other,0.0,False,4,False,True
+KNN,4,1,3,0.01,ever_married_Yes,0.0,False,4,False,True
+KNN,4,1,3,0.01,work_type_Never_worked,0.0,False,4,False,True
+KNN,4,1,3,0.01,work_type_Private,0.0,False,4,False,True
+KNN,4,1,3,0.01,work_type_Self-employed,0.0,False,4,False,True
+KNN,4,1,3,0.01,work_type_children,0.0,False,4,False,True
+KNN,4,1,3,0.01,Residence_type_Urban,0.0,False,4,False,True
+KNN,4,1,3,0.01,smoking_status_never smoked,0.0,False,4,False,True
+KNN,4,1,3,0.01,smoking_status_smokes,0.0,False,4,False,True
+KNN,4,1,3,0.05,age,0.8691892435019967,True,3,False,False
+KNN,4,1,3,0.05,hypertension,0.03144233171111906,False,3,False,False
+KNN,4,1,3,0.05,heart_disease,0.10306953338258729,True,3,False,False
+KNN,4,1,3,0.05,avg_glucose_level,0.052385752153810625,True,3,False,False
+KNN,4,1,3,0.05,bmi,0.0,False,3,False,False
+KNN,4,1,3,0.05,gender_Male,0.0,False,3,False,False
+KNN,4,1,3,0.05,gender_Other,0.0,False,3,False,False
+KNN,4,1,3,0.05,ever_married_Yes,0.0,False,3,False,False
+KNN,4,1,3,0.05,work_type_Never_worked,0.0,False,3,False,False
+KNN,4,1,3,0.05,work_type_Private,0.0,False,3,False,False
+KNN,4,1,3,0.05,work_type_Self-employed,0.0,False,3,False,False
+KNN,4,1,3,0.05,work_type_children,0.0,False,3,False,False
+KNN,4,1,3,0.05,Residence_type_Urban,0.0,False,3,False,False
+KNN,4,1,3,0.05,smoking_status_never smoked,0.0,False,3,False,False
+KNN,4,1,3,0.05,smoking_status_smokes,0.0,False,3,False,False
+SVM,4,1,3,0.001,age,1.2978935877949507,True,6,False,False
+SVM,4,1,3,0.001,hypertension,0.14690301944667172,True,6,False,False
+SVM,4,1,3,0.001,heart_disease,0.16061665404206982,True,6,False,False
+SVM,4,1,3,0.001,avg_glucose_level,0.16488483299271695,True,6,False,False
+SVM,4,1,3,0.001,bmi,0.0,False,6,False,False
+SVM,4,1,3,0.001,gender_Male,0.0,False,6,False,False
+SVM,4,1,3,0.001,gender_Other,0.0,False,6,False,False
+SVM,4,1,3,0.001,ever_married_Yes,0.0,False,6,False,False
+SVM,4,1,3,0.001,work_type_Never_worked,0.0,False,6,False,False
+SVM,4,1,3,0.001,work_type_Private,0.0,False,6,False,False
+SVM,4,1,3,0.001,work_type_Self-employed,0.0,False,6,False,False
+SVM,4,1,3,0.001,work_type_children,0.0,False,6,False,False
+SVM,4,1,3,0.001,Residence_type_Urban,0.008574784993599656,True,6,False,False
+SVM,4,1,3,0.001,smoking_status_never smoked,0.0,False,6,False,False
+SVM,4,1,3,0.001,smoking_status_smokes,0.09518813397054907,True,6,False,False
+SVM,4,1,3,0.01,age,1.2978935877949507,True,5,False,True
+SVM,4,1,3,0.01,hypertension,0.14690301944667172,True,5,False,True
+SVM,4,1,3,0.01,heart_disease,0.16061665404206982,True,5,False,True
+SVM,4,1,3,0.01,avg_glucose_level,0.16488483299271695,True,5,False,True
+SVM,4,1,3,0.01,bmi,0.0,False,5,False,True
+SVM,4,1,3,0.01,gender_Male,0.0,False,5,False,True
+SVM,4,1,3,0.01,gender_Other,0.0,False,5,False,True
+SVM,4,1,3,0.01,ever_married_Yes,0.0,False,5,False,True
+SVM,4,1,3,0.01,work_type_Never_worked,0.0,False,5,False,True
+SVM,4,1,3,0.01,work_type_Private,0.0,False,5,False,True
+SVM,4,1,3,0.01,work_type_Self-employed,0.0,False,5,False,True
+SVM,4,1,3,0.01,work_type_children,0.0,False,5,False,True
+SVM,4,1,3,0.01,Residence_type_Urban,0.008574784993599656,False,5,False,True
+SVM,4,1,3,0.01,smoking_status_never smoked,0.0,False,5,False,True
+SVM,4,1,3,0.01,smoking_status_smokes,0.09518813397054907,True,5,False,True
+SVM,4,1,3,0.05,age,1.2978935877949507,True,5,False,False
+SVM,4,1,3,0.05,hypertension,0.14690301944667172,True,5,False,False
+SVM,4,1,3,0.05,heart_disease,0.16061665404206982,True,5,False,False
+SVM,4,1,3,0.05,avg_glucose_level,0.16488483299271695,True,5,False,False
+SVM,4,1,3,0.05,bmi,0.0,False,5,False,False
+SVM,4,1,3,0.05,gender_Male,0.0,False,5,False,False
+SVM,4,1,3,0.05,gender_Other,0.0,False,5,False,False
+SVM,4,1,3,0.05,ever_married_Yes,0.0,False,5,False,False
+SVM,4,1,3,0.05,work_type_Never_worked,0.0,False,5,False,False
+SVM,4,1,3,0.05,work_type_Private,0.0,False,5,False,False
+SVM,4,1,3,0.05,work_type_Self-employed,0.0,False,5,False,False
+SVM,4,1,3,0.05,work_type_children,0.0,False,5,False,False
+SVM,4,1,3,0.05,Residence_type_Urban,0.008574784993599656,False,5,False,False
+SVM,4,1,3,0.05,smoking_status_never smoked,0.0,False,5,False,False
+SVM,4,1,3,0.05,smoking_status_smokes,0.09518813397054907,True,5,False,False
+MLP,4,1,3,0.001,age,0.8691892435019967,True,4,False,False
+MLP,4,1,3,0.001,hypertension,0.03144233171111906,True,4,False,False
+MLP,4,1,3,0.001,heart_disease,0.10306953338258729,True,4,False,False
+MLP,4,1,3,0.001,avg_glucose_level,0.052385752153810625,True,4,False,False
+MLP,4,1,3,0.001,bmi,0.0,False,4,False,False
+MLP,4,1,3,0.001,gender_Male,0.0,False,4,False,False
+MLP,4,1,3,0.001,gender_Other,0.0,False,4,False,False
+MLP,4,1,3,0.001,ever_married_Yes,0.0,False,4,False,False
+MLP,4,1,3,0.001,work_type_Never_worked,0.0,False,4,False,False
+MLP,4,1,3,0.001,work_type_Private,0.0,False,4,False,False
+MLP,4,1,3,0.001,work_type_Self-employed,0.0,False,4,False,False
+MLP,4,1,3,0.001,work_type_children,0.0,False,4,False,False
+MLP,4,1,3,0.001,Residence_type_Urban,0.0,False,4,False,False
+MLP,4,1,3,0.001,smoking_status_never smoked,0.0,False,4,False,False
+MLP,4,1,3,0.001,smoking_status_smokes,0.0,False,4,False,False
+MLP,4,1,3,0.01,age,0.8691892435019967,True,4,False,True
+MLP,4,1,3,0.01,hypertension,0.03144233171111906,True,4,False,True
+MLP,4,1,3,0.01,heart_disease,0.10306953338258729,True,4,False,True
+MLP,4,1,3,0.01,avg_glucose_level,0.052385752153810625,True,4,False,True
+MLP,4,1,3,0.01,bmi,0.0,False,4,False,True
+MLP,4,1,3,0.01,gender_Male,0.0,False,4,False,True
+MLP,4,1,3,0.01,gender_Other,0.0,False,4,False,True
+MLP,4,1,3,0.01,ever_married_Yes,0.0,False,4,False,True
+MLP,4,1,3,0.01,work_type_Never_worked,0.0,False,4,False,True
+MLP,4,1,3,0.01,work_type_Private,0.0,False,4,False,True
+MLP,4,1,3,0.01,work_type_Self-employed,0.0,False,4,False,True
+MLP,4,1,3,0.01,work_type_children,0.0,False,4,False,True
+MLP,4,1,3,0.01,Residence_type_Urban,0.0,False,4,False,True
+MLP,4,1,3,0.01,smoking_status_never smoked,0.0,False,4,False,True
+MLP,4,1,3,0.01,smoking_status_smokes,0.0,False,4,False,True
+MLP,4,1,3,0.05,age,0.8691892435019967,True,3,False,False
+MLP,4,1,3,0.05,hypertension,0.03144233171111906,False,3,False,False
+MLP,4,1,3,0.05,heart_disease,0.10306953338258729,True,3,False,False
+MLP,4,1,3,0.05,avg_glucose_level,0.052385752153810625,True,3,False,False
+MLP,4,1,3,0.05,bmi,0.0,False,3,False,False
+MLP,4,1,3,0.05,gender_Male,0.0,False,3,False,False
+MLP,4,1,3,0.05,gender_Other,0.0,False,3,False,False
+MLP,4,1,3,0.05,ever_married_Yes,0.0,False,3,False,False
+MLP,4,1,3,0.05,work_type_Never_worked,0.0,False,3,False,False
+MLP,4,1,3,0.05,work_type_Private,0.0,False,3,False,False
+MLP,4,1,3,0.05,work_type_Self-employed,0.0,False,3,False,False
+MLP,4,1,3,0.05,work_type_children,0.0,False,3,False,False
+MLP,4,1,3,0.05,Residence_type_Urban,0.0,False,3,False,False
+MLP,4,1,3,0.05,smoking_status_never smoked,0.0,False,3,False,False
+MLP,4,1,3,0.05,smoking_status_smokes,0.0,False,3,False,False
+CatBoost,4,1,3,0.001,age,1.3562146023111274,True,12,False,False
+CatBoost,4,1,3,0.001,hypertension,0.16092542767543047,True,12,False,False
+CatBoost,4,1,3,0.001,heart_disease,0.16636298543580108,True,12,False,False
+CatBoost,4,1,3,0.001,avg_glucose_level,0.1774059139102798,True,12,False,False
+CatBoost,4,1,3,0.001,bmi,0.007410160176290226,True,12,False,False
+CatBoost,4,1,3,0.001,gender_Male,0.0,False,12,False,False
+CatBoost,4,1,3,0.001,gender_Other,0.009183589335587598,True,12,False,False
+CatBoost,4,1,3,0.001,ever_married_Yes,0.030402803056398687,True,12,False,False
+CatBoost,4,1,3,0.001,work_type_Never_worked,0.08595288859255605,True,12,False,False
+CatBoost,4,1,3,0.001,work_type_Private,0.0,False,12,False,False
+CatBoost,4,1,3,0.001,work_type_Self-employed,0.007111867371164818,True,12,False,False
+CatBoost,4,1,3,0.001,work_type_children,0.14593186849927484,True,12,False,False
+CatBoost,4,1,3,0.001,Residence_type_Urban,0.037339928631430486,True,12,False,False
+CatBoost,4,1,3,0.001,smoking_status_never smoked,0.0,False,12,False,False
+CatBoost,4,1,3,0.001,smoking_status_smokes,0.12911353492748728,True,12,False,False
+CatBoost,4,1,3,0.01,age,1.3562146023111274,True,9,False,True
+CatBoost,4,1,3,0.01,hypertension,0.16092542767543047,True,9,False,True
+CatBoost,4,1,3,0.01,heart_disease,0.16636298543580108,True,9,False,True
+CatBoost,4,1,3,0.01,avg_glucose_level,0.1774059139102798,True,9,False,True
+CatBoost,4,1,3,0.01,bmi,0.007410160176290226,False,9,False,True
+CatBoost,4,1,3,0.01,gender_Male,0.0,False,9,False,True
+CatBoost,4,1,3,0.01,gender_Other,0.009183589335587598,False,9,False,True
+CatBoost,4,1,3,0.01,ever_married_Yes,0.030402803056398687,True,9,False,True
+CatBoost,4,1,3,0.01,work_type_Never_worked,0.08595288859255605,True,9,False,True
+CatBoost,4,1,3,0.01,work_type_Private,0.0,False,9,False,True
+CatBoost,4,1,3,0.01,work_type_Self-employed,0.007111867371164818,False,9,False,True
+CatBoost,4,1,3,0.01,work_type_children,0.14593186849927484,True,9,False,True
+CatBoost,4,1,3,0.01,Residence_type_Urban,0.037339928631430486,True,9,False,True
+CatBoost,4,1,3,0.01,smoking_status_never smoked,0.0,False,9,False,True
+CatBoost,4,1,3,0.01,smoking_status_smokes,0.12911353492748728,True,9,False,True
+CatBoost,4,1,3,0.05,age,1.3562146023111274,True,7,False,False
+CatBoost,4,1,3,0.05,hypertension,0.16092542767543047,True,7,False,False
+CatBoost,4,1,3,0.05,heart_disease,0.16636298543580108,True,7,False,False
+CatBoost,4,1,3,0.05,avg_glucose_level,0.1774059139102798,True,7,False,False
+CatBoost,4,1,3,0.05,bmi,0.007410160176290226,False,7,False,False
+CatBoost,4,1,3,0.05,gender_Male,0.0,False,7,False,False
+CatBoost,4,1,3,0.05,gender_Other,0.009183589335587598,False,7,False,False
+CatBoost,4,1,3,0.05,ever_married_Yes,0.030402803056398687,False,7,False,False
+CatBoost,4,1,3,0.05,work_type_Never_worked,0.08595288859255605,True,7,False,False
+CatBoost,4,1,3,0.05,work_type_Private,0.0,False,7,False,False
+CatBoost,4,1,3,0.05,work_type_Self-employed,0.007111867371164818,False,7,False,False
+CatBoost,4,1,3,0.05,work_type_children,0.14593186849927484,True,7,False,False
+CatBoost,4,1,3,0.05,Residence_type_Urban,0.037339928631430486,False,7,False,False
+CatBoost,4,1,3,0.05,smoking_status_never smoked,0.0,False,7,False,False
+CatBoost,4,1,3,0.05,smoking_status_smokes,0.12911353492748728,True,7,False,False
+Logistic Regression,4,1,4,0.001,age,1.3665001631214377,True,6,False,False
+Logistic Regression,4,1,4,0.001,hypertension,0.17033363770307158,True,6,False,False
+Logistic Regression,4,1,4,0.001,heart_disease,0.15322625938041895,True,6,False,False
+Logistic Regression,4,1,4,0.001,avg_glucose_level,0.16938277460760082,True,6,False,False
+Logistic Regression,4,1,4,0.001,bmi,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,gender_Male,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,gender_Other,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,ever_married_Yes,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,work_type_Never_worked,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,work_type_Private,0.0023864703233947154,True,6,False,False
+Logistic Regression,4,1,4,0.001,work_type_Self-employed,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,work_type_children,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,Residence_type_Urban,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,smoking_status_never smoked,0.0,False,6,False,False
+Logistic Regression,4,1,4,0.001,smoking_status_smokes,0.05347126482535787,True,6,False,False
+Logistic Regression,4,1,4,0.01,age,1.3665001631214377,True,5,False,True
+Logistic Regression,4,1,4,0.01,hypertension,0.17033363770307158,True,5,False,True
+Logistic Regression,4,1,4,0.01,heart_disease,0.15322625938041895,True,5,False,True
+Logistic Regression,4,1,4,0.01,avg_glucose_level,0.16938277460760082,True,5,False,True
+Logistic Regression,4,1,4,0.01,bmi,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,gender_Male,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,gender_Other,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,ever_married_Yes,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,work_type_Never_worked,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,work_type_Private,0.0023864703233947154,False,5,False,True
+Logistic Regression,4,1,4,0.01,work_type_Self-employed,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,work_type_children,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,Residence_type_Urban,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,smoking_status_never smoked,0.0,False,5,False,True
+Logistic Regression,4,1,4,0.01,smoking_status_smokes,0.05347126482535787,True,5,False,True
+Logistic Regression,4,1,4,0.05,age,1.3665001631214377,True,5,False,False
+Logistic Regression,4,1,4,0.05,hypertension,0.17033363770307158,True,5,False,False
+Logistic Regression,4,1,4,0.05,heart_disease,0.15322625938041895,True,5,False,False
+Logistic Regression,4,1,4,0.05,avg_glucose_level,0.16938277460760082,True,5,False,False
+Logistic Regression,4,1,4,0.05,bmi,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,gender_Male,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,gender_Other,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,ever_married_Yes,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,work_type_Never_worked,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,work_type_Private,0.0023864703233947154,False,5,False,False
+Logistic Regression,4,1,4,0.05,work_type_Self-employed,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,work_type_children,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,Residence_type_Urban,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,smoking_status_never smoked,0.0,False,5,False,False
+Logistic Regression,4,1,4,0.05,smoking_status_smokes,0.05347126482535787,True,5,False,False
+Random Forest,4,1,4,0.001,age,1.458117232810569,True,15,False,False
+Random Forest,4,1,4,0.001,hypertension,0.1837356072267482,True,15,False,False
+Random Forest,4,1,4,0.001,heart_disease,0.16451362486507093,True,15,False,False
+Random Forest,4,1,4,0.001,avg_glucose_level,0.17871772992716378,True,15,False,False
+Random Forest,4,1,4,0.001,bmi,0.03187175748816345,True,15,False,False
+Random Forest,4,1,4,0.001,gender_Male,0.020765290470154997,True,15,False,False
+Random Forest,4,1,4,0.001,gender_Other,0.03979165876024139,True,15,False,False
+Random Forest,4,1,4,0.001,ever_married_Yes,0.02259592373841495,True,15,False,False
+Random Forest,4,1,4,0.001,work_type_Never_worked,0.21361855710345787,True,15,False,False
+Random Forest,4,1,4,0.001,work_type_Private,0.05221412361007468,True,15,False,False
+Random Forest,4,1,4,0.001,work_type_Self-employed,0.030682091312932626,True,15,False,False
+Random Forest,4,1,4,0.001,work_type_children,0.43895871654126134,True,15,False,False
+Random Forest,4,1,4,0.001,Residence_type_Urban,0.023677939447812425,True,15,False,False
+Random Forest,4,1,4,0.001,smoking_status_never smoked,0.005912945884375224,True,15,False,False
+Random Forest,4,1,4,0.001,smoking_status_smokes,0.09940745939663627,True,15,False,False
+Random Forest,4,1,4,0.01,age,1.458117232810569,True,14,False,True
+Random Forest,4,1,4,0.01,hypertension,0.1837356072267482,True,14,False,True
+Random Forest,4,1,4,0.01,heart_disease,0.16451362486507093,True,14,False,True
+Random Forest,4,1,4,0.01,avg_glucose_level,0.17871772992716378,True,14,False,True
+Random Forest,4,1,4,0.01,bmi,0.03187175748816345,True,14,False,True
+Random Forest,4,1,4,0.01,gender_Male,0.020765290470154997,True,14,False,True
+Random Forest,4,1,4,0.01,gender_Other,0.03979165876024139,True,14,False,True
+Random Forest,4,1,4,0.01,ever_married_Yes,0.02259592373841495,True,14,False,True
+Random Forest,4,1,4,0.01,work_type_Never_worked,0.21361855710345787,True,14,False,True
+Random Forest,4,1,4,0.01,work_type_Private,0.05221412361007468,True,14,False,True
+Random Forest,4,1,4,0.01,work_type_Self-employed,0.030682091312932626,True,14,False,True
+Random Forest,4,1,4,0.01,work_type_children,0.43895871654126134,True,14,False,True
+Random Forest,4,1,4,0.01,Residence_type_Urban,0.023677939447812425,True,14,False,True
+Random Forest,4,1,4,0.01,smoking_status_never smoked,0.005912945884375224,False,14,False,True
+Random Forest,4,1,4,0.01,smoking_status_smokes,0.09940745939663627,True,14,False,True
+Random Forest,4,1,4,0.05,age,1.458117232810569,True,8,False,False
+Random Forest,4,1,4,0.05,hypertension,0.1837356072267482,True,8,False,False
+Random Forest,4,1,4,0.05,heart_disease,0.16451362486507093,True,8,False,False
+Random Forest,4,1,4,0.05,avg_glucose_level,0.17871772992716378,True,8,False,False
+Random Forest,4,1,4,0.05,bmi,0.03187175748816345,False,8,False,False
+Random Forest,4,1,4,0.05,gender_Male,0.020765290470154997,False,8,False,False
+Random Forest,4,1,4,0.05,gender_Other,0.03979165876024139,False,8,False,False
+Random Forest,4,1,4,0.05,ever_married_Yes,0.02259592373841495,False,8,False,False
+Random Forest,4,1,4,0.05,work_type_Never_worked,0.21361855710345787,True,8,False,False
+Random Forest,4,1,4,0.05,work_type_Private,0.05221412361007468,True,8,False,False
+Random Forest,4,1,4,0.05,work_type_Self-employed,0.030682091312932626,False,8,False,False
+Random Forest,4,1,4,0.05,work_type_children,0.43895871654126134,True,8,False,False
+Random Forest,4,1,4,0.05,Residence_type_Urban,0.023677939447812425,False,8,False,False
+Random Forest,4,1,4,0.05,smoking_status_never smoked,0.005912945884375224,False,8,False,False
+Random Forest,4,1,4,0.05,smoking_status_smokes,0.09940745939663627,True,8,False,False
+XGBoost,4,1,4,0.001,age,1.3665001631214377,True,6,False,False
+XGBoost,4,1,4,0.001,hypertension,0.17033363770307158,True,6,False,False
+XGBoost,4,1,4,0.001,heart_disease,0.15322625938041895,True,6,False,False
+XGBoost,4,1,4,0.001,avg_glucose_level,0.16938277460760082,True,6,False,False
+XGBoost,4,1,4,0.001,bmi,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,gender_Male,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,gender_Other,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,ever_married_Yes,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,work_type_Never_worked,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,work_type_Private,0.0023864703233947154,True,6,False,False
+XGBoost,4,1,4,0.001,work_type_Self-employed,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,work_type_children,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,Residence_type_Urban,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,smoking_status_never smoked,0.0,False,6,False,False
+XGBoost,4,1,4,0.001,smoking_status_smokes,0.05347126482535787,True,6,False,False
+XGBoost,4,1,4,0.01,age,1.3665001631214377,True,5,False,True
+XGBoost,4,1,4,0.01,hypertension,0.17033363770307158,True,5,False,True
+XGBoost,4,1,4,0.01,heart_disease,0.15322625938041895,True,5,False,True
+XGBoost,4,1,4,0.01,avg_glucose_level,0.16938277460760082,True,5,False,True
+XGBoost,4,1,4,0.01,bmi,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,gender_Male,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,gender_Other,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,ever_married_Yes,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,work_type_Never_worked,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,work_type_Private,0.0023864703233947154,False,5,False,True
+XGBoost,4,1,4,0.01,work_type_Self-employed,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,work_type_children,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,Residence_type_Urban,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,smoking_status_never smoked,0.0,False,5,False,True
+XGBoost,4,1,4,0.01,smoking_status_smokes,0.05347126482535787,True,5,False,True
+XGBoost,4,1,4,0.05,age,1.3665001631214377,True,5,False,False
+XGBoost,4,1,4,0.05,hypertension,0.17033363770307158,True,5,False,False
+XGBoost,4,1,4,0.05,heart_disease,0.15322625938041895,True,5,False,False
+XGBoost,4,1,4,0.05,avg_glucose_level,0.16938277460760082,True,5,False,False
+XGBoost,4,1,4,0.05,bmi,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,gender_Male,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,gender_Other,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,ever_married_Yes,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,work_type_Never_worked,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,work_type_Private,0.0023864703233947154,False,5,False,False
+XGBoost,4,1,4,0.05,work_type_Self-employed,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,work_type_children,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,Residence_type_Urban,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,smoking_status_never smoked,0.0,False,5,False,False
+XGBoost,4,1,4,0.05,smoking_status_smokes,0.05347126482535787,True,5,False,False
+KNN,4,1,4,0.001,age,0.9108611689473941,True,4,False,False
+KNN,4,1,4,0.001,hypertension,0.05646190990283764,True,4,False,False
+KNN,4,1,4,0.001,heart_disease,0.08550310562168635,True,4,False,False
+KNN,4,1,4,0.001,avg_glucose_level,0.05523691671642592,True,4,False,False
+KNN,4,1,4,0.001,bmi,0.0,False,4,False,False
+KNN,4,1,4,0.001,gender_Male,0.0,False,4,False,False
+KNN,4,1,4,0.001,gender_Other,0.0,False,4,False,False
+KNN,4,1,4,0.001,ever_married_Yes,0.0,False,4,False,False
+KNN,4,1,4,0.001,work_type_Never_worked,0.0,False,4,False,False
+KNN,4,1,4,0.001,work_type_Private,0.0,False,4,False,False
+KNN,4,1,4,0.001,work_type_Self-employed,0.0,False,4,False,False
+KNN,4,1,4,0.001,work_type_children,0.0,False,4,False,False
+KNN,4,1,4,0.001,Residence_type_Urban,0.0,False,4,False,False
+KNN,4,1,4,0.001,smoking_status_never smoked,0.0,False,4,False,False
+KNN,4,1,4,0.001,smoking_status_smokes,0.0,False,4,False,False
+KNN,4,1,4,0.01,age,0.9108611689473941,True,4,False,True
+KNN,4,1,4,0.01,hypertension,0.05646190990283764,True,4,False,True
+KNN,4,1,4,0.01,heart_disease,0.08550310562168635,True,4,False,True
+KNN,4,1,4,0.01,avg_glucose_level,0.05523691671642592,True,4,False,True
+KNN,4,1,4,0.01,bmi,0.0,False,4,False,True
+KNN,4,1,4,0.01,gender_Male,0.0,False,4,False,True
+KNN,4,1,4,0.01,gender_Other,0.0,False,4,False,True
+KNN,4,1,4,0.01,ever_married_Yes,0.0,False,4,False,True
+KNN,4,1,4,0.01,work_type_Never_worked,0.0,False,4,False,True
+KNN,4,1,4,0.01,work_type_Private,0.0,False,4,False,True
+KNN,4,1,4,0.01,work_type_Self-employed,0.0,False,4,False,True
+KNN,4,1,4,0.01,work_type_children,0.0,False,4,False,True
+KNN,4,1,4,0.01,Residence_type_Urban,0.0,False,4,False,True
+KNN,4,1,4,0.01,smoking_status_never smoked,0.0,False,4,False,True
+KNN,4,1,4,0.01,smoking_status_smokes,0.0,False,4,False,True
+KNN,4,1,4,0.05,age,0.9108611689473941,True,4,False,False
+KNN,4,1,4,0.05,hypertension,0.05646190990283764,True,4,False,False
+KNN,4,1,4,0.05,heart_disease,0.08550310562168635,True,4,False,False
+KNN,4,1,4,0.05,avg_glucose_level,0.05523691671642592,True,4,False,False
+KNN,4,1,4,0.05,bmi,0.0,False,4,False,False
+KNN,4,1,4,0.05,gender_Male,0.0,False,4,False,False
+KNN,4,1,4,0.05,gender_Other,0.0,False,4,False,False
+KNN,4,1,4,0.05,ever_married_Yes,0.0,False,4,False,False
+KNN,4,1,4,0.05,work_type_Never_worked,0.0,False,4,False,False
+KNN,4,1,4,0.05,work_type_Private,0.0,False,4,False,False
+KNN,4,1,4,0.05,work_type_Self-employed,0.0,False,4,False,False
+KNN,4,1,4,0.05,work_type_children,0.0,False,4,False,False
+KNN,4,1,4,0.05,Residence_type_Urban,0.0,False,4,False,False
+KNN,4,1,4,0.05,smoking_status_never smoked,0.0,False,4,False,False
+KNN,4,1,4,0.05,smoking_status_smokes,0.0,False,4,False,False
+SVM,4,1,4,0.001,age,1.3665001631214377,True,6,False,False
+SVM,4,1,4,0.001,hypertension,0.17033363770307158,True,6,False,False
+SVM,4,1,4,0.001,heart_disease,0.15322625938041895,True,6,False,False
+SVM,4,1,4,0.001,avg_glucose_level,0.16938277460760082,True,6,False,False
+SVM,4,1,4,0.001,bmi,0.0,False,6,False,False
+SVM,4,1,4,0.001,gender_Male,0.0,False,6,False,False
+SVM,4,1,4,0.001,gender_Other,0.0,False,6,False,False
+SVM,4,1,4,0.001,ever_married_Yes,0.0,False,6,False,False
+SVM,4,1,4,0.001,work_type_Never_worked,0.0,False,6,False,False
+SVM,4,1,4,0.001,work_type_Private,0.0023864703233947154,True,6,False,False
+SVM,4,1,4,0.001,work_type_Self-employed,0.0,False,6,False,False
+SVM,4,1,4,0.001,work_type_children,0.0,False,6,False,False
+SVM,4,1,4,0.001,Residence_type_Urban,0.0,False,6,False,False
+SVM,4,1,4,0.001,smoking_status_never smoked,0.0,False,6,False,False
+SVM,4,1,4,0.001,smoking_status_smokes,0.05347126482535787,True,6,False,False
+SVM,4,1,4,0.01,age,1.3665001631214377,True,5,False,True
+SVM,4,1,4,0.01,hypertension,0.17033363770307158,True,5,False,True
+SVM,4,1,4,0.01,heart_disease,0.15322625938041895,True,5,False,True
+SVM,4,1,4,0.01,avg_glucose_level,0.16938277460760082,True,5,False,True
+SVM,4,1,4,0.01,bmi,0.0,False,5,False,True
+SVM,4,1,4,0.01,gender_Male,0.0,False,5,False,True
+SVM,4,1,4,0.01,gender_Other,0.0,False,5,False,True
+SVM,4,1,4,0.01,ever_married_Yes,0.0,False,5,False,True
+SVM,4,1,4,0.01,work_type_Never_worked,0.0,False,5,False,True
+SVM,4,1,4,0.01,work_type_Private,0.0023864703233947154,False,5,False,True
+SVM,4,1,4,0.01,work_type_Self-employed,0.0,False,5,False,True
+SVM,4,1,4,0.01,work_type_children,0.0,False,5,False,True
+SVM,4,1,4,0.01,Residence_type_Urban,0.0,False,5,False,True
+SVM,4,1,4,0.01,smoking_status_never smoked,0.0,False,5,False,True
+SVM,4,1,4,0.01,smoking_status_smokes,0.05347126482535787,True,5,False,True
+SVM,4,1,4,0.05,age,1.3665001631214377,True,5,False,False
+SVM,4,1,4,0.05,hypertension,0.17033363770307158,True,5,False,False
+SVM,4,1,4,0.05,heart_disease,0.15322625938041895,True,5,False,False
+SVM,4,1,4,0.05,avg_glucose_level,0.16938277460760082,True,5,False,False
+SVM,4,1,4,0.05,bmi,0.0,False,5,False,False
+SVM,4,1,4,0.05,gender_Male,0.0,False,5,False,False
+SVM,4,1,4,0.05,gender_Other,0.0,False,5,False,False
+SVM,4,1,4,0.05,ever_married_Yes,0.0,False,5,False,False
+SVM,4,1,4,0.05,work_type_Never_worked,0.0,False,5,False,False
+SVM,4,1,4,0.05,work_type_Private,0.0023864703233947154,False,5,False,False
+SVM,4,1,4,0.05,work_type_Self-employed,0.0,False,5,False,False
+SVM,4,1,4,0.05,work_type_children,0.0,False,5,False,False
+SVM,4,1,4,0.05,Residence_type_Urban,0.0,False,5,False,False
+SVM,4,1,4,0.05,smoking_status_never smoked,0.0,False,5,False,False
+SVM,4,1,4,0.05,smoking_status_smokes,0.05347126482535787,True,5,False,False
+MLP,4,1,4,0.001,age,0.9108611689473941,True,4,False,False
+MLP,4,1,4,0.001,hypertension,0.05646190990283764,True,4,False,False
+MLP,4,1,4,0.001,heart_disease,0.08550310562168635,True,4,False,False
+MLP,4,1,4,0.001,avg_glucose_level,0.05523691671642592,True,4,False,False
+MLP,4,1,4,0.001,bmi,0.0,False,4,False,False
+MLP,4,1,4,0.001,gender_Male,0.0,False,4,False,False
+MLP,4,1,4,0.001,gender_Other,0.0,False,4,False,False
+MLP,4,1,4,0.001,ever_married_Yes,0.0,False,4,False,False
+MLP,4,1,4,0.001,work_type_Never_worked,0.0,False,4,False,False
+MLP,4,1,4,0.001,work_type_Private,0.0,False,4,False,False
+MLP,4,1,4,0.001,work_type_Self-employed,0.0,False,4,False,False
+MLP,4,1,4,0.001,work_type_children,0.0,False,4,False,False
+MLP,4,1,4,0.001,Residence_type_Urban,0.0,False,4,False,False
+MLP,4,1,4,0.001,smoking_status_never smoked,0.0,False,4,False,False
+MLP,4,1,4,0.001,smoking_status_smokes,0.0,False,4,False,False
+MLP,4,1,4,0.01,age,0.9108611689473941,True,4,False,True
+MLP,4,1,4,0.01,hypertension,0.05646190990283764,True,4,False,True
+MLP,4,1,4,0.01,heart_disease,0.08550310562168635,True,4,False,True
+MLP,4,1,4,0.01,avg_glucose_level,0.05523691671642592,True,4,False,True
+MLP,4,1,4,0.01,bmi,0.0,False,4,False,True
+MLP,4,1,4,0.01,gender_Male,0.0,False,4,False,True
+MLP,4,1,4,0.01,gender_Other,0.0,False,4,False,True
+MLP,4,1,4,0.01,ever_married_Yes,0.0,False,4,False,True
+MLP,4,1,4,0.01,work_type_Never_worked,0.0,False,4,False,True
+MLP,4,1,4,0.01,work_type_Private,0.0,False,4,False,True
+MLP,4,1,4,0.01,work_type_Self-employed,0.0,False,4,False,True
+MLP,4,1,4,0.01,work_type_children,0.0,False,4,False,True
+MLP,4,1,4,0.01,Residence_type_Urban,0.0,False,4,False,True
+MLP,4,1,4,0.01,smoking_status_never smoked,0.0,False,4,False,True
+MLP,4,1,4,0.01,smoking_status_smokes,0.0,False,4,False,True
+MLP,4,1,4,0.05,age,0.9108611689473941,True,4,False,False
+MLP,4,1,4,0.05,hypertension,0.05646190990283764,True,4,False,False
+MLP,4,1,4,0.05,heart_disease,0.08550310562168635,True,4,False,False
+MLP,4,1,4,0.05,avg_glucose_level,0.05523691671642592,True,4,False,False
+MLP,4,1,4,0.05,bmi,0.0,False,4,False,False
+MLP,4,1,4,0.05,gender_Male,0.0,False,4,False,False
+MLP,4,1,4,0.05,gender_Other,0.0,False,4,False,False
+MLP,4,1,4,0.05,ever_married_Yes,0.0,False,4,False,False
+MLP,4,1,4,0.05,work_type_Never_worked,0.0,False,4,False,False
+MLP,4,1,4,0.05,work_type_Private,0.0,False,4,False,False
+MLP,4,1,4,0.05,work_type_Self-employed,0.0,False,4,False,False
+MLP,4,1,4,0.05,work_type_children,0.0,False,4,False,False
+MLP,4,1,4,0.05,Residence_type_Urban,0.0,False,4,False,False
+MLP,4,1,4,0.05,smoking_status_never smoked,0.0,False,4,False,False
+MLP,4,1,4,0.05,smoking_status_smokes,0.0,False,4,False,False
+CatBoost,4,1,4,0.001,age,1.4482335058370936,True,14,False,False
+CatBoost,4,1,4,0.001,hypertension,0.1825489140708098,True,14,False,False
+CatBoost,4,1,4,0.001,heart_disease,0.1630744152712247,True,14,False,False
+CatBoost,4,1,4,0.001,avg_glucose_level,0.17805512011417332,True,14,False,False
+CatBoost,4,1,4,0.001,bmi,0.028369698470438007,True,14,False,False
+CatBoost,4,1,4,0.001,gender_Male,0.018825375850143534,True,14,False,False
+CatBoost,4,1,4,0.001,gender_Other,0.011676472228542407,True,14,False,False
+CatBoost,4,1,4,0.001,ever_married_Yes,0.01597701017652429,True,14,False,False
+CatBoost,4,1,4,0.001,work_type_Never_worked,0.07295911062898974,True,14,False,False
+CatBoost,4,1,4,0.001,work_type_Private,0.04199572646843435,True,14,False,False
+CatBoost,4,1,4,0.001,work_type_Self-employed,0.021374652420780488,True,14,False,False
+CatBoost,4,1,4,0.001,work_type_children,0.13148716549783449,True,14,False,False
+CatBoost,4,1,4,0.001,Residence_type_Urban,0.02117137450059112,True,14,False,False
+CatBoost,4,1,4,0.001,smoking_status_never smoked,0.0008293056187385812,False,14,False,False
+CatBoost,4,1,4,0.001,smoking_status_smokes,0.09286908339661129,True,14,False,False
+CatBoost,4,1,4,0.01,age,1.4482335058370936,True,14,False,True
+CatBoost,4,1,4,0.01,hypertension,0.1825489140708098,True,14,False,True
+CatBoost,4,1,4,0.01,heart_disease,0.1630744152712247,True,14,False,True
+CatBoost,4,1,4,0.01,avg_glucose_level,0.17805512011417332,True,14,False,True
+CatBoost,4,1,4,0.01,bmi,0.028369698470438007,True,14,False,True
+CatBoost,4,1,4,0.01,gender_Male,0.018825375850143534,True,14,False,True
+CatBoost,4,1,4,0.01,gender_Other,0.011676472228542407,True,14,False,True
+CatBoost,4,1,4,0.01,ever_married_Yes,0.01597701017652429,True,14,False,True
+CatBoost,4,1,4,0.01,work_type_Never_worked,0.07295911062898974,True,14,False,True
+CatBoost,4,1,4,0.01,work_type_Private,0.04199572646843435,True,14,False,True
+CatBoost,4,1,4,0.01,work_type_Self-employed,0.021374652420780488,True,14,False,True
+CatBoost,4,1,4,0.01,work_type_children,0.13148716549783449,True,14,False,True
+CatBoost,4,1,4,0.01,Residence_type_Urban,0.02117137450059112,True,14,False,True
+CatBoost,4,1,4,0.01,smoking_status_never smoked,0.0008293056187385812,False,14,False,True
+CatBoost,4,1,4,0.01,smoking_status_smokes,0.09286908339661129,True,14,False,True
+CatBoost,4,1,4,0.05,age,1.4482335058370936,True,7,False,False
+CatBoost,4,1,4,0.05,hypertension,0.1825489140708098,True,7,False,False
+CatBoost,4,1,4,0.05,heart_disease,0.1630744152712247,True,7,False,False
+CatBoost,4,1,4,0.05,avg_glucose_level,0.17805512011417332,True,7,False,False
+CatBoost,4,1,4,0.05,bmi,0.028369698470438007,False,7,False,False
+CatBoost,4,1,4,0.05,gender_Male,0.018825375850143534,False,7,False,False
+CatBoost,4,1,4,0.05,gender_Other,0.011676472228542407,False,7,False,False
+CatBoost,4,1,4,0.05,ever_married_Yes,0.01597701017652429,False,7,False,False
+CatBoost,4,1,4,0.05,work_type_Never_worked,0.07295911062898974,True,7,False,False
+CatBoost,4,1,4,0.05,work_type_Private,0.04199572646843435,False,7,False,False
+CatBoost,4,1,4,0.05,work_type_Self-employed,0.021374652420780488,False,7,False,False
+CatBoost,4,1,4,0.05,work_type_children,0.13148716549783449,True,7,False,False
+CatBoost,4,1,4,0.05,Residence_type_Urban,0.02117137450059112,False,7,False,False
+CatBoost,4,1,4,0.05,smoking_status_never smoked,0.0008293056187385812,False,7,False,False
+CatBoost,4,1,4,0.05,smoking_status_smokes,0.09286908339661129,True,7,False,False
+Logistic Regression,4,2,1,0.001,age,1.373657787659314,True,8,False,False
+Logistic Regression,4,2,1,0.001,hypertension,0.16597000289268876,True,8,False,False
+Logistic Regression,4,2,1,0.001,heart_disease,0.12146847120192016,True,8,False,False
+Logistic Regression,4,2,1,0.001,avg_glucose_level,0.14414125439928968,True,8,False,False
+Logistic Regression,4,2,1,0.001,bmi,0.0,False,8,False,False
+Logistic Regression,4,2,1,0.001,gender_Male,0.0,False,8,False,False
+Logistic Regression,4,2,1,0.001,gender_Other,0.0,False,8,False,False
+Logistic Regression,4,2,1,0.001,ever_married_Yes,0.0,False,8,False,False
+Logistic Regression,4,2,1,0.001,work_type_Never_worked,0.0,False,8,False,False
+Logistic Regression,4,2,1,0.001,work_type_Private,0.0,False,8,False,False
+Logistic Regression,4,2,1,0.001,work_type_Self-employed,0.03307649940561778,True,8,False,False
+Logistic Regression,4,2,1,0.001,work_type_children,0.0,False,8,False,False
+Logistic Regression,4,2,1,0.001,Residence_type_Urban,0.06127602648145191,True,8,False,False
+Logistic Regression,4,2,1,0.001,smoking_status_never smoked,0.02247220959452526,True,8,False,False
+Logistic Regression,4,2,1,0.001,smoking_status_smokes,0.1414136831231258,True,8,False,False
+Logistic Regression,4,2,1,0.01,age,1.373657787659314,True,8,False,True
+Logistic Regression,4,2,1,0.01,hypertension,0.16597000289268876,True,8,False,True
+Logistic Regression,4,2,1,0.01,heart_disease,0.12146847120192016,True,8,False,True
+Logistic Regression,4,2,1,0.01,avg_glucose_level,0.14414125439928968,True,8,False,True
+Logistic Regression,4,2,1,0.01,bmi,0.0,False,8,False,True
+Logistic Regression,4,2,1,0.01,gender_Male,0.0,False,8,False,True
+Logistic Regression,4,2,1,0.01,gender_Other,0.0,False,8,False,True
+Logistic Regression,4,2,1,0.01,ever_married_Yes,0.0,False,8,False,True
+Logistic Regression,4,2,1,0.01,work_type_Never_worked,0.0,False,8,False,True
+Logistic Regression,4,2,1,0.01,work_type_Private,0.0,False,8,False,True
+Logistic Regression,4,2,1,0.01,work_type_Self-employed,0.03307649940561778,True,8,False,True
+Logistic Regression,4,2,1,0.01,work_type_children,0.0,False,8,False,True
+Logistic Regression,4,2,1,0.01,Residence_type_Urban,0.06127602648145191,True,8,False,True
+Logistic Regression,4,2,1,0.01,smoking_status_never smoked,0.02247220959452526,True,8,False,True
+Logistic Regression,4,2,1,0.01,smoking_status_smokes,0.1414136831231258,True,8,False,True
+Logistic Regression,4,2,1,0.05,age,1.373657787659314,True,6,False,False
+Logistic Regression,4,2,1,0.05,hypertension,0.16597000289268876,True,6,False,False
+Logistic Regression,4,2,1,0.05,heart_disease,0.12146847120192016,True,6,False,False
+Logistic Regression,4,2,1,0.05,avg_glucose_level,0.14414125439928968,True,6,False,False
+Logistic Regression,4,2,1,0.05,bmi,0.0,False,6,False,False
+Logistic Regression,4,2,1,0.05,gender_Male,0.0,False,6,False,False
+Logistic Regression,4,2,1,0.05,gender_Other,0.0,False,6,False,False
+Logistic Regression,4,2,1,0.05,ever_married_Yes,0.0,False,6,False,False
+Logistic Regression,4,2,1,0.05,work_type_Never_worked,0.0,False,6,False,False
+Logistic Regression,4,2,1,0.05,work_type_Private,0.0,False,6,False,False
+Logistic Regression,4,2,1,0.05,work_type_Self-employed,0.03307649940561778,False,6,False,False
+Logistic Regression,4,2,1,0.05,work_type_children,0.0,False,6,False,False
+Logistic Regression,4,2,1,0.05,Residence_type_Urban,0.06127602648145191,True,6,False,False
+Logistic Regression,4,2,1,0.05,smoking_status_never smoked,0.02247220959452526,False,6,False,False
+Logistic Regression,4,2,1,0.05,smoking_status_smokes,0.1414136831231258,True,6,False,False
+Random Forest,4,2,1,0.001,age,1.373657787659314,True,8,False,False
+Random Forest,4,2,1,0.001,hypertension,0.16597000289268876,True,8,False,False
+Random Forest,4,2,1,0.001,heart_disease,0.12146847120192016,True,8,False,False
+Random Forest,4,2,1,0.001,avg_glucose_level,0.14414125439928968,True,8,False,False
+Random Forest,4,2,1,0.001,bmi,0.0,False,8,False,False
+Random Forest,4,2,1,0.001,gender_Male,0.0,False,8,False,False
+Random Forest,4,2,1,0.001,gender_Other,0.0,False,8,False,False
+Random Forest,4,2,1,0.001,ever_married_Yes,0.0,False,8,False,False
+Random Forest,4,2,1,0.001,work_type_Never_worked,0.0,False,8,False,False
+Random Forest,4,2,1,0.001,work_type_Private,0.0,False,8,False,False
+Random Forest,4,2,1,0.001,work_type_Self-employed,0.03307649940561778,True,8,False,False
+Random Forest,4,2,1,0.001,work_type_children,0.0,False,8,False,False
+Random Forest,4,2,1,0.001,Residence_type_Urban,0.06127602648145191,True,8,False,False
+Random Forest,4,2,1,0.001,smoking_status_never smoked,0.02247220959452526,True,8,False,False
+Random Forest,4,2,1,0.001,smoking_status_smokes,0.1414136831231258,True,8,False,False
+Random Forest,4,2,1,0.01,age,1.373657787659314,True,8,False,True
+Random Forest,4,2,1,0.01,hypertension,0.16597000289268876,True,8,False,True
+Random Forest,4,2,1,0.01,heart_disease,0.12146847120192016,True,8,False,True
+Random Forest,4,2,1,0.01,avg_glucose_level,0.14414125439928968,True,8,False,True
+Random Forest,4,2,1,0.01,bmi,0.0,False,8,False,True
+Random Forest,4,2,1,0.01,gender_Male,0.0,False,8,False,True
+Random Forest,4,2,1,0.01,gender_Other,0.0,False,8,False,True
+Random Forest,4,2,1,0.01,ever_married_Yes,0.0,False,8,False,True
+Random Forest,4,2,1,0.01,work_type_Never_worked,0.0,False,8,False,True
+Random Forest,4,2,1,0.01,work_type_Private,0.0,False,8,False,True
+Random Forest,4,2,1,0.01,work_type_Self-employed,0.03307649940561778,True,8,False,True
+Random Forest,4,2,1,0.01,work_type_children,0.0,False,8,False,True
+Random Forest,4,2,1,0.01,Residence_type_Urban,0.06127602648145191,True,8,False,True
+Random Forest,4,2,1,0.01,smoking_status_never smoked,0.02247220959452526,True,8,False,True
+Random Forest,4,2,1,0.01,smoking_status_smokes,0.1414136831231258,True,8,False,True
+Random Forest,4,2,1,0.05,age,1.373657787659314,True,6,False,False
+Random Forest,4,2,1,0.05,hypertension,0.16597000289268876,True,6,False,False
+Random Forest,4,2,1,0.05,heart_disease,0.12146847120192016,True,6,False,False
+Random Forest,4,2,1,0.05,avg_glucose_level,0.14414125439928968,True,6,False,False
+Random Forest,4,2,1,0.05,bmi,0.0,False,6,False,False
+Random Forest,4,2,1,0.05,gender_Male,0.0,False,6,False,False
+Random Forest,4,2,1,0.05,gender_Other,0.0,False,6,False,False
+Random Forest,4,2,1,0.05,ever_married_Yes,0.0,False,6,False,False
+Random Forest,4,2,1,0.05,work_type_Never_worked,0.0,False,6,False,False
+Random Forest,4,2,1,0.05,work_type_Private,0.0,False,6,False,False
+Random Forest,4,2,1,0.05,work_type_Self-employed,0.03307649940561778,False,6,False,False
+Random Forest,4,2,1,0.05,work_type_children,0.0,False,6,False,False
+Random Forest,4,2,1,0.05,Residence_type_Urban,0.06127602648145191,True,6,False,False
+Random Forest,4,2,1,0.05,smoking_status_never smoked,0.02247220959452526,False,6,False,False
+Random Forest,4,2,1,0.05,smoking_status_smokes,0.1414136831231258,True,6,False,False
+XGBoost,4,2,1,0.001,age,1.373657787659314,True,8,False,False
+XGBoost,4,2,1,0.001,hypertension,0.16597000289268876,True,8,False,False
+XGBoost,4,2,1,0.001,heart_disease,0.12146847120192016,True,8,False,False
+XGBoost,4,2,1,0.001,avg_glucose_level,0.14414125439928968,True,8,False,False
+XGBoost,4,2,1,0.001,bmi,0.0,False,8,False,False
+XGBoost,4,2,1,0.001,gender_Male,0.0,False,8,False,False
+XGBoost,4,2,1,0.001,gender_Other,0.0,False,8,False,False
+XGBoost,4,2,1,0.001,ever_married_Yes,0.0,False,8,False,False
+XGBoost,4,2,1,0.001,work_type_Never_worked,0.0,False,8,False,False
+XGBoost,4,2,1,0.001,work_type_Private,0.0,False,8,False,False
+XGBoost,4,2,1,0.001,work_type_Self-employed,0.03307649940561778,True,8,False,False
+XGBoost,4,2,1,0.001,work_type_children,0.0,False,8,False,False
+XGBoost,4,2,1,0.001,Residence_type_Urban,0.06127602648145191,True,8,False,False
+XGBoost,4,2,1,0.001,smoking_status_never smoked,0.02247220959452526,True,8,False,False
+XGBoost,4,2,1,0.001,smoking_status_smokes,0.1414136831231258,True,8,False,False
+XGBoost,4,2,1,0.01,age,1.373657787659314,True,8,False,True
+XGBoost,4,2,1,0.01,hypertension,0.16597000289268876,True,8,False,True
+XGBoost,4,2,1,0.01,heart_disease,0.12146847120192016,True,8,False,True
+XGBoost,4,2,1,0.01,avg_glucose_level,0.14414125439928968,True,8,False,True
+XGBoost,4,2,1,0.01,bmi,0.0,False,8,False,True
+XGBoost,4,2,1,0.01,gender_Male,0.0,False,8,False,True
+XGBoost,4,2,1,0.01,gender_Other,0.0,False,8,False,True
+XGBoost,4,2,1,0.01,ever_married_Yes,0.0,False,8,False,True
+XGBoost,4,2,1,0.01,work_type_Never_worked,0.0,False,8,False,True
+XGBoost,4,2,1,0.01,work_type_Private,0.0,False,8,False,True
+XGBoost,4,2,1,0.01,work_type_Self-employed,0.03307649940561778,True,8,False,True
+XGBoost,4,2,1,0.01,work_type_children,0.0,False,8,False,True
+XGBoost,4,2,1,0.01,Residence_type_Urban,0.06127602648145191,True,8,False,True
+XGBoost,4,2,1,0.01,smoking_status_never smoked,0.02247220959452526,True,8,False,True
+XGBoost,4,2,1,0.01,smoking_status_smokes,0.1414136831231258,True,8,False,True
+XGBoost,4,2,1,0.05,age,1.373657787659314,True,6,False,False
+XGBoost,4,2,1,0.05,hypertension,0.16597000289268876,True,6,False,False
+XGBoost,4,2,1,0.05,heart_disease,0.12146847120192016,True,6,False,False
+XGBoost,4,2,1,0.05,avg_glucose_level,0.14414125439928968,True,6,False,False
+XGBoost,4,2,1,0.05,bmi,0.0,False,6,False,False
+XGBoost,4,2,1,0.05,gender_Male,0.0,False,6,False,False
+XGBoost,4,2,1,0.05,gender_Other,0.0,False,6,False,False
+XGBoost,4,2,1,0.05,ever_married_Yes,0.0,False,6,False,False
+XGBoost,4,2,1,0.05,work_type_Never_worked,0.0,False,6,False,False
+XGBoost,4,2,1,0.05,work_type_Private,0.0,False,6,False,False
+XGBoost,4,2,1,0.05,work_type_Self-employed,0.03307649940561778,False,6,False,False
+XGBoost,4,2,1,0.05,work_type_children,0.0,False,6,False,False
+XGBoost,4,2,1,0.05,Residence_type_Urban,0.06127602648145191,True,6,False,False
+XGBoost,4,2,1,0.05,smoking_status_never smoked,0.02247220959452526,False,6,False,False
+XGBoost,4,2,1,0.05,smoking_status_smokes,0.1414136831231258,True,6,False,False
+KNN,4,2,1,0.001,age,0.915783967857385,True,4,False,False
+KNN,4,2,1,0.001,hypertension,0.04609581867461898,True,4,False,False
+KNN,4,2,1,0.001,heart_disease,0.06614295256844821,True,4,False,False
+KNN,4,2,1,0.001,avg_glucose_level,0.027420656546967518,True,4,False,False
+KNN,4,2,1,0.001,bmi,0.0,False,4,False,False
+KNN,4,2,1,0.001,gender_Male,0.0,False,4,False,False
+KNN,4,2,1,0.001,gender_Other,0.0,False,4,False,False
+KNN,4,2,1,0.001,ever_married_Yes,0.0,False,4,False,False
+KNN,4,2,1,0.001,work_type_Never_worked,0.0,False,4,False,False
+KNN,4,2,1,0.001,work_type_Private,0.0,False,4,False,False
+KNN,4,2,1,0.001,work_type_Self-employed,0.0,False,4,False,False
+KNN,4,2,1,0.001,work_type_children,0.0,False,4,False,False
+KNN,4,2,1,0.001,Residence_type_Urban,0.0,False,4,False,False
+KNN,4,2,1,0.001,smoking_status_never smoked,0.0,False,4,False,False
+KNN,4,2,1,0.001,smoking_status_smokes,0.0,False,4,False,False
+KNN,4,2,1,0.01,age,0.915783967857385,True,4,False,True
+KNN,4,2,1,0.01,hypertension,0.04609581867461898,True,4,False,True
+KNN,4,2,1,0.01,heart_disease,0.06614295256844821,True,4,False,True
+KNN,4,2,1,0.01,avg_glucose_level,0.027420656546967518,True,4,False,True
+KNN,4,2,1,0.01,bmi,0.0,False,4,False,True
+KNN,4,2,1,0.01,gender_Male,0.0,False,4,False,True
+KNN,4,2,1,0.01,gender_Other,0.0,False,4,False,True
+KNN,4,2,1,0.01,ever_married_Yes,0.0,False,4,False,True
+KNN,4,2,1,0.01,work_type_Never_worked,0.0,False,4,False,True
+KNN,4,2,1,0.01,work_type_Private,0.0,False,4,False,True
+KNN,4,2,1,0.01,work_type_Self-employed,0.0,False,4,False,True
+KNN,4,2,1,0.01,work_type_children,0.0,False,4,False,True
+KNN,4,2,1,0.01,Residence_type_Urban,0.0,False,4,False,True
+KNN,4,2,1,0.01,smoking_status_never smoked,0.0,False,4,False,True
+KNN,4,2,1,0.01,smoking_status_smokes,0.0,False,4,False,True
+KNN,4,2,1,0.05,age,0.915783967857385,True,2,False,False
+KNN,4,2,1,0.05,hypertension,0.04609581867461898,False,2,False,False
+KNN,4,2,1,0.05,heart_disease,0.06614295256844821,True,2,False,False
+KNN,4,2,1,0.05,avg_glucose_level,0.027420656546967518,False,2,False,False
+KNN,4,2,1,0.05,bmi,0.0,False,2,False,False
+KNN,4,2,1,0.05,gender_Male,0.0,False,2,False,False
+KNN,4,2,1,0.05,gender_Other,0.0,False,2,False,False
+KNN,4,2,1,0.05,ever_married_Yes,0.0,False,2,False,False
+KNN,4,2,1,0.05,work_type_Never_worked,0.0,False,2,False,False
+KNN,4,2,1,0.05,work_type_Private,0.0,False,2,False,False
+KNN,4,2,1,0.05,work_type_Self-employed,0.0,False,2,False,False
+KNN,4,2,1,0.05,work_type_children,0.0,False,2,False,False
+KNN,4,2,1,0.05,Residence_type_Urban,0.0,False,2,False,False
+KNN,4,2,1,0.05,smoking_status_never smoked,0.0,False,2,False,False
+KNN,4,2,1,0.05,smoking_status_smokes,0.0,False,2,False,False
+SVM,4,2,1,0.001,age,1.373657787659314,True,8,False,False
+SVM,4,2,1,0.001,hypertension,0.16597000289268876,True,8,False,False
+SVM,4,2,1,0.001,heart_disease,0.12146847120192016,True,8,False,False
+SVM,4,2,1,0.001,avg_glucose_level,0.14414125439928968,True,8,False,False
+SVM,4,2,1,0.001,bmi,0.0,False,8,False,False
+SVM,4,2,1,0.001,gender_Male,0.0,False,8,False,False
+SVM,4,2,1,0.001,gender_Other,0.0,False,8,False,False
+SVM,4,2,1,0.001,ever_married_Yes,0.0,False,8,False,False
+SVM,4,2,1,0.001,work_type_Never_worked,0.0,False,8,False,False
+SVM,4,2,1,0.001,work_type_Private,0.0,False,8,False,False
+SVM,4,2,1,0.001,work_type_Self-employed,0.03307649940561778,True,8,False,False
+SVM,4,2,1,0.001,work_type_children,0.0,False,8,False,False
+SVM,4,2,1,0.001,Residence_type_Urban,0.06127602648145191,True,8,False,False
+SVM,4,2,1,0.001,smoking_status_never smoked,0.02247220959452526,True,8,False,False
+SVM,4,2,1,0.001,smoking_status_smokes,0.1414136831231258,True,8,False,False
+SVM,4,2,1,0.01,age,1.373657787659314,True,8,False,True
+SVM,4,2,1,0.01,hypertension,0.16597000289268876,True,8,False,True
+SVM,4,2,1,0.01,heart_disease,0.12146847120192016,True,8,False,True
+SVM,4,2,1,0.01,avg_glucose_level,0.14414125439928968,True,8,False,True
+SVM,4,2,1,0.01,bmi,0.0,False,8,False,True
+SVM,4,2,1,0.01,gender_Male,0.0,False,8,False,True
+SVM,4,2,1,0.01,gender_Other,0.0,False,8,False,True
+SVM,4,2,1,0.01,ever_married_Yes,0.0,False,8,False,True
+SVM,4,2,1,0.01,work_type_Never_worked,0.0,False,8,False,True
+SVM,4,2,1,0.01,work_type_Private,0.0,False,8,False,True
+SVM,4,2,1,0.01,work_type_Self-employed,0.03307649940561778,True,8,False,True
+SVM,4,2,1,0.01,work_type_children,0.0,False,8,False,True
+SVM,4,2,1,0.01,Residence_type_Urban,0.06127602648145191,True,8,False,True
+SVM,4,2,1,0.01,smoking_status_never smoked,0.02247220959452526,True,8,False,True
+SVM,4,2,1,0.01,smoking_status_smokes,0.1414136831231258,True,8,False,True
+SVM,4,2,1,0.05,age,1.373657787659314,True,6,False,False
+SVM,4,2,1,0.05,hypertension,0.16597000289268876,True,6,False,False
+SVM,4,2,1,0.05,heart_disease,0.12146847120192016,True,6,False,False
+SVM,4,2,1,0.05,avg_glucose_level,0.14414125439928968,True,6,False,False
+SVM,4,2,1,0.05,bmi,0.0,False,6,False,False
+SVM,4,2,1,0.05,gender_Male,0.0,False,6,False,False
+SVM,4,2,1,0.05,gender_Other,0.0,False,6,False,False
+SVM,4,2,1,0.05,ever_married_Yes,0.0,False,6,False,False
+SVM,4,2,1,0.05,work_type_Never_worked,0.0,False,6,False,False
+SVM,4,2,1,0.05,work_type_Private,0.0,False,6,False,False
+SVM,4,2,1,0.05,work_type_Self-employed,0.03307649940561778,False,6,False,False
+SVM,4,2,1,0.05,work_type_children,0.0,False,6,False,False
+SVM,4,2,1,0.05,Residence_type_Urban,0.06127602648145191,True,6,False,False
+SVM,4,2,1,0.05,smoking_status_never smoked,0.02247220959452526,False,6,False,False
+SVM,4,2,1,0.05,smoking_status_smokes,0.1414136831231258,True,6,False,False
+MLP,4,2,1,0.001,age,0.915783967857385,True,4,False,False
+MLP,4,2,1,0.001,hypertension,0.04609581867461898,True,4,False,False
+MLP,4,2,1,0.001,heart_disease,0.06614295256844821,True,4,False,False
+MLP,4,2,1,0.001,avg_glucose_level,0.027420656546967518,True,4,False,False
+MLP,4,2,1,0.001,bmi,0.0,False,4,False,False
+MLP,4,2,1,0.001,gender_Male,0.0,False,4,False,False
+MLP,4,2,1,0.001,gender_Other,0.0,False,4,False,False
+MLP,4,2,1,0.001,ever_married_Yes,0.0,False,4,False,False
+MLP,4,2,1,0.001,work_type_Never_worked,0.0,False,4,False,False
+MLP,4,2,1,0.001,work_type_Private,0.0,False,4,False,False
+MLP,4,2,1,0.001,work_type_Self-employed,0.0,False,4,False,False
+MLP,4,2,1,0.001,work_type_children,0.0,False,4,False,False
+MLP,4,2,1,0.001,Residence_type_Urban,0.0,False,4,False,False
+MLP,4,2,1,0.001,smoking_status_never smoked,0.0,False,4,False,False
+MLP,4,2,1,0.001,smoking_status_smokes,0.0,False,4,False,False
+MLP,4,2,1,0.01,age,0.915783967857385,True,4,False,True
+MLP,4,2,1,0.01,hypertension,0.04609581867461898,True,4,False,True
+MLP,4,2,1,0.01,heart_disease,0.06614295256844821,True,4,False,True
+MLP,4,2,1,0.01,avg_glucose_level,0.027420656546967518,True,4,False,True
+MLP,4,2,1,0.01,bmi,0.0,False,4,False,True
+MLP,4,2,1,0.01,gender_Male,0.0,False,4,False,True
+MLP,4,2,1,0.01,gender_Other,0.0,False,4,False,True
+MLP,4,2,1,0.01,ever_married_Yes,0.0,False,4,False,True
+MLP,4,2,1,0.01,work_type_Never_worked,0.0,False,4,False,True
+MLP,4,2,1,0.01,work_type_Private,0.0,False,4,False,True
+MLP,4,2,1,0.01,work_type_Self-employed,0.0,False,4,False,True
+MLP,4,2,1,0.01,work_type_children,0.0,False,4,False,True
+MLP,4,2,1,0.01,Residence_type_Urban,0.0,False,4,False,True
+MLP,4,2,1,0.01,smoking_status_never smoked,0.0,False,4,False,True
+MLP,4,2,1,0.01,smoking_status_smokes,0.0,False,4,False,True
+MLP,4,2,1,0.05,age,0.915783967857385,True,2,False,False
+MLP,4,2,1,0.05,hypertension,0.04609581867461898,False,2,False,False
+MLP,4,2,1,0.05,heart_disease,0.06614295256844821,True,2,False,False
+MLP,4,2,1,0.05,avg_glucose_level,0.027420656546967518,False,2,False,False
+MLP,4,2,1,0.05,bmi,0.0,False,2,False,False
+MLP,4,2,1,0.05,gender_Male,0.0,False,2,False,False
+MLP,4,2,1,0.05,gender_Other,0.0,False,2,False,False
+MLP,4,2,1,0.05,ever_married_Yes,0.0,False,2,False,False
+MLP,4,2,1,0.05,work_type_Never_worked,0.0,False,2,False,False
+MLP,4,2,1,0.05,work_type_Private,0.0,False,2,False,False
+MLP,4,2,1,0.05,work_type_Self-employed,0.0,False,2,False,False
+MLP,4,2,1,0.05,work_type_children,0.0,False,2,False,False
+MLP,4,2,1,0.05,Residence_type_Urban,0.0,False,2,False,False
+MLP,4,2,1,0.05,smoking_status_never smoked,0.0,False,2,False,False
+MLP,4,2,1,0.05,smoking_status_smokes,0.0,False,2,False,False
+CatBoost,4,2,1,0.001,age,1.373657787659314,True,8,False,False
+CatBoost,4,2,1,0.001,hypertension,0.16597000289268876,True,8,False,False
+CatBoost,4,2,1,0.001,heart_disease,0.12146847120192016,True,8,False,False
+CatBoost,4,2,1,0.001,avg_glucose_level,0.14414125439928968,True,8,False,False
+CatBoost,4,2,1,0.001,bmi,0.0,False,8,False,False
+CatBoost,4,2,1,0.001,gender_Male,0.0,False,8,False,False
+CatBoost,4,2,1,0.001,gender_Other,0.0,False,8,False,False
+CatBoost,4,2,1,0.001,ever_married_Yes,0.0,False,8,False,False
+CatBoost,4,2,1,0.001,work_type_Never_worked,0.0,False,8,False,False
+CatBoost,4,2,1,0.001,work_type_Private,0.0,False,8,False,False
+CatBoost,4,2,1,0.001,work_type_Self-employed,0.03307649940561778,True,8,False,False
+CatBoost,4,2,1,0.001,work_type_children,0.0,False,8,False,False
+CatBoost,4,2,1,0.001,Residence_type_Urban,0.06127602648145191,True,8,False,False
+CatBoost,4,2,1,0.001,smoking_status_never smoked,0.02247220959452526,True,8,False,False
+CatBoost,4,2,1,0.001,smoking_status_smokes,0.1414136831231258,True,8,False,False
+CatBoost,4,2,1,0.01,age,1.373657787659314,True,8,False,True
+CatBoost,4,2,1,0.01,hypertension,0.16597000289268876,True,8,False,True
+CatBoost,4,2,1,0.01,heart_disease,0.12146847120192016,True,8,False,True
+CatBoost,4,2,1,0.01,avg_glucose_level,0.14414125439928968,True,8,False,True
+CatBoost,4,2,1,0.01,bmi,0.0,False,8,False,True
+CatBoost,4,2,1,0.01,gender_Male,0.0,False,8,False,True
+CatBoost,4,2,1,0.01,gender_Other,0.0,False,8,False,True
+CatBoost,4,2,1,0.01,ever_married_Yes,0.0,False,8,False,True
+CatBoost,4,2,1,0.01,work_type_Never_worked,0.0,False,8,False,True
+CatBoost,4,2,1,0.01,work_type_Private,0.0,False,8,False,True
+CatBoost,4,2,1,0.01,work_type_Self-employed,0.03307649940561778,True,8,False,True
+CatBoost,4,2,1,0.01,work_type_children,0.0,False,8,False,True
+CatBoost,4,2,1,0.01,Residence_type_Urban,0.06127602648145191,True,8,False,True
+CatBoost,4,2,1,0.01,smoking_status_never smoked,0.02247220959452526,True,8,False,True
+CatBoost,4,2,1,0.01,smoking_status_smokes,0.1414136831231258,True,8,False,True
+CatBoost,4,2,1,0.05,age,1.373657787659314,True,6,False,False
+CatBoost,4,2,1,0.05,hypertension,0.16597000289268876,True,6,False,False
+CatBoost,4,2,1,0.05,heart_disease,0.12146847120192016,True,6,False,False
+CatBoost,4,2,1,0.05,avg_glucose_level,0.14414125439928968,True,6,False,False
+CatBoost,4,2,1,0.05,bmi,0.0,False,6,False,False
+CatBoost,4,2,1,0.05,gender_Male,0.0,False,6,False,False
+CatBoost,4,2,1,0.05,gender_Other,0.0,False,6,False,False
+CatBoost,4,2,1,0.05,ever_married_Yes,0.0,False,6,False,False
+CatBoost,4,2,1,0.05,work_type_Never_worked,0.0,False,6,False,False
+CatBoost,4,2,1,0.05,work_type_Private,0.0,False,6,False,False
+CatBoost,4,2,1,0.05,work_type_Self-employed,0.03307649940561778,False,6,False,False
+CatBoost,4,2,1,0.05,work_type_children,0.0,False,6,False,False
+CatBoost,4,2,1,0.05,Residence_type_Urban,0.06127602648145191,True,6,False,False
+CatBoost,4,2,1,0.05,smoking_status_never smoked,0.02247220959452526,False,6,False,False
+CatBoost,4,2,1,0.05,smoking_status_smokes,0.1414136831231258,True,6,False,False
+Logistic Regression,4,2,2,0.001,age,0.9223499816111572,True,4,False,False
+Logistic Regression,4,2,2,0.001,hypertension,0.058809912926069546,True,4,False,False
+Logistic Regression,4,2,2,0.001,heart_disease,0.10067996329515924,True,4,False,False
+Logistic Regression,4,2,2,0.001,avg_glucose_level,0.014291129270834474,True,4,False,False
+Logistic Regression,4,2,2,0.001,bmi,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,gender_Male,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,gender_Other,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,ever_married_Yes,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,work_type_Private,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,work_type_children,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+Logistic Regression,4,2,2,0.01,age,0.9223499816111572,True,4,False,True
+Logistic Regression,4,2,2,0.01,hypertension,0.058809912926069546,True,4,False,True
+Logistic Regression,4,2,2,0.01,heart_disease,0.10067996329515924,True,4,False,True
+Logistic Regression,4,2,2,0.01,avg_glucose_level,0.014291129270834474,True,4,False,True
+Logistic Regression,4,2,2,0.01,bmi,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,gender_Male,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,gender_Other,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,ever_married_Yes,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,work_type_Private,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,work_type_children,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+Logistic Regression,4,2,2,0.05,age,0.9223499816111572,True,3,False,False
+Logistic Regression,4,2,2,0.05,hypertension,0.058809912926069546,True,3,False,False
+Logistic Regression,4,2,2,0.05,heart_disease,0.10067996329515924,True,3,False,False
+Logistic Regression,4,2,2,0.05,avg_glucose_level,0.014291129270834474,False,3,False,False
+Logistic Regression,4,2,2,0.05,bmi,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,gender_Male,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,gender_Other,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,ever_married_Yes,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,work_type_Private,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,work_type_children,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+Logistic Regression,4,2,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+Random Forest,4,2,2,0.001,age,1.4728360955246125,True,14,False,False
+Random Forest,4,2,2,0.001,hypertension,0.19114296808544923,True,14,False,False
+Random Forest,4,2,2,0.001,heart_disease,0.16389172471853494,True,14,False,False
+Random Forest,4,2,2,0.001,avg_glucose_level,0.14441752763640917,True,14,False,False
+Random Forest,4,2,2,0.001,bmi,0.018106676346041916,True,14,False,False
+Random Forest,4,2,2,0.001,gender_Male,0.07676270164655027,True,14,False,False
+Random Forest,4,2,2,0.001,gender_Other,0.014430172158962149,True,14,False,False
+Random Forest,4,2,2,0.001,ever_married_Yes,0.0126859426358263,True,14,False,False
+Random Forest,4,2,2,0.001,work_type_Never_worked,0.08028165716980161,True,14,False,False
+Random Forest,4,2,2,0.001,work_type_Private,0.02808452912015326,True,14,False,False
+Random Forest,4,2,2,0.001,work_type_Self-employed,0.01071080971347807,True,14,False,False
+Random Forest,4,2,2,0.001,work_type_children,0.12040663873915357,True,14,False,False
+Random Forest,4,2,2,0.001,Residence_type_Urban,0.06770409507928504,True,14,False,False
+Random Forest,4,2,2,0.001,smoking_status_never smoked,0.0,False,14,False,False
+Random Forest,4,2,2,0.001,smoking_status_smokes,0.06599003627909951,True,14,False,False
+Random Forest,4,2,2,0.01,age,1.4728360955246125,True,14,False,True
+Random Forest,4,2,2,0.01,hypertension,0.19114296808544923,True,14,False,True
+Random Forest,4,2,2,0.01,heart_disease,0.16389172471853494,True,14,False,True
+Random Forest,4,2,2,0.01,avg_glucose_level,0.14441752763640917,True,14,False,True
+Random Forest,4,2,2,0.01,bmi,0.018106676346041916,True,14,False,True
+Random Forest,4,2,2,0.01,gender_Male,0.07676270164655027,True,14,False,True
+Random Forest,4,2,2,0.01,gender_Other,0.014430172158962149,True,14,False,True
+Random Forest,4,2,2,0.01,ever_married_Yes,0.0126859426358263,True,14,False,True
+Random Forest,4,2,2,0.01,work_type_Never_worked,0.08028165716980161,True,14,False,True
+Random Forest,4,2,2,0.01,work_type_Private,0.02808452912015326,True,14,False,True
+Random Forest,4,2,2,0.01,work_type_Self-employed,0.01071080971347807,True,14,False,True
+Random Forest,4,2,2,0.01,work_type_children,0.12040663873915357,True,14,False,True
+Random Forest,4,2,2,0.01,Residence_type_Urban,0.06770409507928504,True,14,False,True
+Random Forest,4,2,2,0.01,smoking_status_never smoked,0.0,False,14,False,True
+Random Forest,4,2,2,0.01,smoking_status_smokes,0.06599003627909951,True,14,False,True
+Random Forest,4,2,2,0.05,age,1.4728360955246125,True,9,False,False
+Random Forest,4,2,2,0.05,hypertension,0.19114296808544923,True,9,False,False
+Random Forest,4,2,2,0.05,heart_disease,0.16389172471853494,True,9,False,False
+Random Forest,4,2,2,0.05,avg_glucose_level,0.14441752763640917,True,9,False,False
+Random Forest,4,2,2,0.05,bmi,0.018106676346041916,False,9,False,False
+Random Forest,4,2,2,0.05,gender_Male,0.07676270164655027,True,9,False,False
+Random Forest,4,2,2,0.05,gender_Other,0.014430172158962149,False,9,False,False
+Random Forest,4,2,2,0.05,ever_married_Yes,0.0126859426358263,False,9,False,False
+Random Forest,4,2,2,0.05,work_type_Never_worked,0.08028165716980161,True,9,False,False
+Random Forest,4,2,2,0.05,work_type_Private,0.02808452912015326,False,9,False,False
+Random Forest,4,2,2,0.05,work_type_Self-employed,0.01071080971347807,False,9,False,False
+Random Forest,4,2,2,0.05,work_type_children,0.12040663873915357,True,9,False,False
+Random Forest,4,2,2,0.05,Residence_type_Urban,0.06770409507928504,True,9,False,False
+Random Forest,4,2,2,0.05,smoking_status_never smoked,0.0,False,9,False,False
+Random Forest,4,2,2,0.05,smoking_status_smokes,0.06599003627909951,True,9,False,False
+XGBoost,4,2,2,0.001,age,0.9223499816111572,True,4,False,False
+XGBoost,4,2,2,0.001,hypertension,0.058809912926069546,True,4,False,False
+XGBoost,4,2,2,0.001,heart_disease,0.10067996329515924,True,4,False,False
+XGBoost,4,2,2,0.001,avg_glucose_level,0.014291129270834474,True,4,False,False
+XGBoost,4,2,2,0.001,bmi,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,gender_Male,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,gender_Other,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,ever_married_Yes,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,work_type_Private,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,work_type_children,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+XGBoost,4,2,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+XGBoost,4,2,2,0.01,age,0.9223499816111572,True,4,False,True
+XGBoost,4,2,2,0.01,hypertension,0.058809912926069546,True,4,False,True
+XGBoost,4,2,2,0.01,heart_disease,0.10067996329515924,True,4,False,True
+XGBoost,4,2,2,0.01,avg_glucose_level,0.014291129270834474,True,4,False,True
+XGBoost,4,2,2,0.01,bmi,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,gender_Male,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,gender_Other,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,ever_married_Yes,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,work_type_Private,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,work_type_children,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+XGBoost,4,2,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+XGBoost,4,2,2,0.05,age,0.9223499816111572,True,3,False,False
+XGBoost,4,2,2,0.05,hypertension,0.058809912926069546,True,3,False,False
+XGBoost,4,2,2,0.05,heart_disease,0.10067996329515924,True,3,False,False
+XGBoost,4,2,2,0.05,avg_glucose_level,0.014291129270834474,False,3,False,False
+XGBoost,4,2,2,0.05,bmi,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,gender_Male,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,gender_Other,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,ever_married_Yes,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,work_type_Private,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,work_type_children,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+XGBoost,4,2,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+KNN,4,2,2,0.001,age,0.9223499816111572,True,4,False,False
+KNN,4,2,2,0.001,hypertension,0.058809912926069546,True,4,False,False
+KNN,4,2,2,0.001,heart_disease,0.10067996329515924,True,4,False,False
+KNN,4,2,2,0.001,avg_glucose_level,0.014291129270834474,True,4,False,False
+KNN,4,2,2,0.001,bmi,0.0,False,4,False,False
+KNN,4,2,2,0.001,gender_Male,0.0,False,4,False,False
+KNN,4,2,2,0.001,gender_Other,0.0,False,4,False,False
+KNN,4,2,2,0.001,ever_married_Yes,0.0,False,4,False,False
+KNN,4,2,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+KNN,4,2,2,0.001,work_type_Private,0.0,False,4,False,False
+KNN,4,2,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+KNN,4,2,2,0.001,work_type_children,0.0,False,4,False,False
+KNN,4,2,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+KNN,4,2,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+KNN,4,2,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+KNN,4,2,2,0.01,age,0.9223499816111572,True,4,False,True
+KNN,4,2,2,0.01,hypertension,0.058809912926069546,True,4,False,True
+KNN,4,2,2,0.01,heart_disease,0.10067996329515924,True,4,False,True
+KNN,4,2,2,0.01,avg_glucose_level,0.014291129270834474,True,4,False,True
+KNN,4,2,2,0.01,bmi,0.0,False,4,False,True
+KNN,4,2,2,0.01,gender_Male,0.0,False,4,False,True
+KNN,4,2,2,0.01,gender_Other,0.0,False,4,False,True
+KNN,4,2,2,0.01,ever_married_Yes,0.0,False,4,False,True
+KNN,4,2,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+KNN,4,2,2,0.01,work_type_Private,0.0,False,4,False,True
+KNN,4,2,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+KNN,4,2,2,0.01,work_type_children,0.0,False,4,False,True
+KNN,4,2,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+KNN,4,2,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+KNN,4,2,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+KNN,4,2,2,0.05,age,0.9223499816111572,True,3,False,False
+KNN,4,2,2,0.05,hypertension,0.058809912926069546,True,3,False,False
+KNN,4,2,2,0.05,heart_disease,0.10067996329515924,True,3,False,False
+KNN,4,2,2,0.05,avg_glucose_level,0.014291129270834474,False,3,False,False
+KNN,4,2,2,0.05,bmi,0.0,False,3,False,False
+KNN,4,2,2,0.05,gender_Male,0.0,False,3,False,False
+KNN,4,2,2,0.05,gender_Other,0.0,False,3,False,False
+KNN,4,2,2,0.05,ever_married_Yes,0.0,False,3,False,False
+KNN,4,2,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+KNN,4,2,2,0.05,work_type_Private,0.0,False,3,False,False
+KNN,4,2,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+KNN,4,2,2,0.05,work_type_children,0.0,False,3,False,False
+KNN,4,2,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+KNN,4,2,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+KNN,4,2,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+SVM,4,2,2,0.001,age,0.9223499816111572,True,4,False,False
+SVM,4,2,2,0.001,hypertension,0.058809912926069546,True,4,False,False
+SVM,4,2,2,0.001,heart_disease,0.10067996329515924,True,4,False,False
+SVM,4,2,2,0.001,avg_glucose_level,0.014291129270834474,True,4,False,False
+SVM,4,2,2,0.001,bmi,0.0,False,4,False,False
+SVM,4,2,2,0.001,gender_Male,0.0,False,4,False,False
+SVM,4,2,2,0.001,gender_Other,0.0,False,4,False,False
+SVM,4,2,2,0.001,ever_married_Yes,0.0,False,4,False,False
+SVM,4,2,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+SVM,4,2,2,0.001,work_type_Private,0.0,False,4,False,False
+SVM,4,2,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+SVM,4,2,2,0.001,work_type_children,0.0,False,4,False,False
+SVM,4,2,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+SVM,4,2,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+SVM,4,2,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+SVM,4,2,2,0.01,age,0.9223499816111572,True,4,False,True
+SVM,4,2,2,0.01,hypertension,0.058809912926069546,True,4,False,True
+SVM,4,2,2,0.01,heart_disease,0.10067996329515924,True,4,False,True
+SVM,4,2,2,0.01,avg_glucose_level,0.014291129270834474,True,4,False,True
+SVM,4,2,2,0.01,bmi,0.0,False,4,False,True
+SVM,4,2,2,0.01,gender_Male,0.0,False,4,False,True
+SVM,4,2,2,0.01,gender_Other,0.0,False,4,False,True
+SVM,4,2,2,0.01,ever_married_Yes,0.0,False,4,False,True
+SVM,4,2,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+SVM,4,2,2,0.01,work_type_Private,0.0,False,4,False,True
+SVM,4,2,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+SVM,4,2,2,0.01,work_type_children,0.0,False,4,False,True
+SVM,4,2,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+SVM,4,2,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+SVM,4,2,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+SVM,4,2,2,0.05,age,0.9223499816111572,True,3,False,False
+SVM,4,2,2,0.05,hypertension,0.058809912926069546,True,3,False,False
+SVM,4,2,2,0.05,heart_disease,0.10067996329515924,True,3,False,False
+SVM,4,2,2,0.05,avg_glucose_level,0.014291129270834474,False,3,False,False
+SVM,4,2,2,0.05,bmi,0.0,False,3,False,False
+SVM,4,2,2,0.05,gender_Male,0.0,False,3,False,False
+SVM,4,2,2,0.05,gender_Other,0.0,False,3,False,False
+SVM,4,2,2,0.05,ever_married_Yes,0.0,False,3,False,False
+SVM,4,2,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+SVM,4,2,2,0.05,work_type_Private,0.0,False,3,False,False
+SVM,4,2,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+SVM,4,2,2,0.05,work_type_children,0.0,False,3,False,False
+SVM,4,2,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+SVM,4,2,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+SVM,4,2,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+MLP,4,2,2,0.001,age,0.9223499816111572,True,4,False,False
+MLP,4,2,2,0.001,hypertension,0.058809912926069546,True,4,False,False
+MLP,4,2,2,0.001,heart_disease,0.10067996329515924,True,4,False,False
+MLP,4,2,2,0.001,avg_glucose_level,0.014291129270834474,True,4,False,False
+MLP,4,2,2,0.001,bmi,0.0,False,4,False,False
+MLP,4,2,2,0.001,gender_Male,0.0,False,4,False,False
+MLP,4,2,2,0.001,gender_Other,0.0,False,4,False,False
+MLP,4,2,2,0.001,ever_married_Yes,0.0,False,4,False,False
+MLP,4,2,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+MLP,4,2,2,0.001,work_type_Private,0.0,False,4,False,False
+MLP,4,2,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+MLP,4,2,2,0.001,work_type_children,0.0,False,4,False,False
+MLP,4,2,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+MLP,4,2,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+MLP,4,2,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+MLP,4,2,2,0.01,age,0.9223499816111572,True,4,False,True
+MLP,4,2,2,0.01,hypertension,0.058809912926069546,True,4,False,True
+MLP,4,2,2,0.01,heart_disease,0.10067996329515924,True,4,False,True
+MLP,4,2,2,0.01,avg_glucose_level,0.014291129270834474,True,4,False,True
+MLP,4,2,2,0.01,bmi,0.0,False,4,False,True
+MLP,4,2,2,0.01,gender_Male,0.0,False,4,False,True
+MLP,4,2,2,0.01,gender_Other,0.0,False,4,False,True
+MLP,4,2,2,0.01,ever_married_Yes,0.0,False,4,False,True
+MLP,4,2,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+MLP,4,2,2,0.01,work_type_Private,0.0,False,4,False,True
+MLP,4,2,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+MLP,4,2,2,0.01,work_type_children,0.0,False,4,False,True
+MLP,4,2,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+MLP,4,2,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+MLP,4,2,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+MLP,4,2,2,0.05,age,0.9223499816111572,True,3,False,False
+MLP,4,2,2,0.05,hypertension,0.058809912926069546,True,3,False,False
+MLP,4,2,2,0.05,heart_disease,0.10067996329515924,True,3,False,False
+MLP,4,2,2,0.05,avg_glucose_level,0.014291129270834474,False,3,False,False
+MLP,4,2,2,0.05,bmi,0.0,False,3,False,False
+MLP,4,2,2,0.05,gender_Male,0.0,False,3,False,False
+MLP,4,2,2,0.05,gender_Other,0.0,False,3,False,False
+MLP,4,2,2,0.05,ever_married_Yes,0.0,False,3,False,False
+MLP,4,2,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+MLP,4,2,2,0.05,work_type_Private,0.0,False,3,False,False
+MLP,4,2,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+MLP,4,2,2,0.05,work_type_children,0.0,False,3,False,False
+MLP,4,2,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+MLP,4,2,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+MLP,4,2,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+CatBoost,4,2,2,0.001,age,0.9223499816111572,True,4,False,False
+CatBoost,4,2,2,0.001,hypertension,0.058809912926069546,True,4,False,False
+CatBoost,4,2,2,0.001,heart_disease,0.10067996329515924,True,4,False,False
+CatBoost,4,2,2,0.001,avg_glucose_level,0.014291129270834474,True,4,False,False
+CatBoost,4,2,2,0.001,bmi,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,gender_Male,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,gender_Other,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,ever_married_Yes,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,work_type_Never_worked,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,work_type_Private,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,work_type_Self-employed,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,work_type_children,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,Residence_type_Urban,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,smoking_status_never smoked,0.0,False,4,False,False
+CatBoost,4,2,2,0.001,smoking_status_smokes,0.0,False,4,False,False
+CatBoost,4,2,2,0.01,age,0.9223499816111572,True,4,False,True
+CatBoost,4,2,2,0.01,hypertension,0.058809912926069546,True,4,False,True
+CatBoost,4,2,2,0.01,heart_disease,0.10067996329515924,True,4,False,True
+CatBoost,4,2,2,0.01,avg_glucose_level,0.014291129270834474,True,4,False,True
+CatBoost,4,2,2,0.01,bmi,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,gender_Male,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,gender_Other,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,ever_married_Yes,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,work_type_Never_worked,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,work_type_Private,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,work_type_Self-employed,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,work_type_children,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,Residence_type_Urban,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,smoking_status_never smoked,0.0,False,4,False,True
+CatBoost,4,2,2,0.01,smoking_status_smokes,0.0,False,4,False,True
+CatBoost,4,2,2,0.05,age,0.9223499816111572,True,3,False,False
+CatBoost,4,2,2,0.05,hypertension,0.058809912926069546,True,3,False,False
+CatBoost,4,2,2,0.05,heart_disease,0.10067996329515924,True,3,False,False
+CatBoost,4,2,2,0.05,avg_glucose_level,0.014291129270834474,False,3,False,False
+CatBoost,4,2,2,0.05,bmi,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,gender_Male,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,gender_Other,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,ever_married_Yes,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,work_type_Never_worked,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,work_type_Private,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,work_type_Self-employed,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,work_type_children,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,Residence_type_Urban,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,smoking_status_never smoked,0.0,False,3,False,False
+CatBoost,4,2,2,0.05,smoking_status_smokes,0.0,False,3,False,False
+Logistic Regression,4,2,3,0.001,age,1.2963417475315695,True,7,False,False
+Logistic Regression,4,2,3,0.001,hypertension,0.18150081199606818,True,7,False,False
+Logistic Regression,4,2,3,0.001,heart_disease,0.1431514806981609,True,7,False,False
+Logistic Regression,4,2,3,0.001,avg_glucose_level,0.19812523427701192,True,7,False,False
+Logistic Regression,4,2,3,0.001,bmi,0.0,False,7,False,False
+Logistic Regression,4,2,3,0.001,gender_Male,0.009973833324734815,True,7,False,False
+Logistic Regression,4,2,3,0.001,gender_Other,0.0,False,7,False,False
+Logistic Regression,4,2,3,0.001,ever_married_Yes,0.0,False,7,False,False
+Logistic Regression,4,2,3,0.001,work_type_Never_worked,0.0,False,7,False,False
+Logistic Regression,4,2,3,0.001,work_type_Private,0.02481182554672838,True,7,False,False
+Logistic Regression,4,2,3,0.001,work_type_Self-employed,0.0,False,7,False,False
+Logistic Regression,4,2,3,0.001,work_type_children,0.0,False,7,False,False
+Logistic Regression,4,2,3,0.001,Residence_type_Urban,0.0,False,7,False,False
+Logistic Regression,4,2,3,0.001,smoking_status_never smoked,0.0,False,7,False,False
+Logistic Regression,4,2,3,0.001,smoking_status_smokes,0.14321162819079813,True,7,False,False
+Logistic Regression,4,2,3,0.01,age,1.2963417475315695,True,6,False,True
+Logistic Regression,4,2,3,0.01,hypertension,0.18150081199606818,True,6,False,True
+Logistic Regression,4,2,3,0.01,heart_disease,0.1431514806981609,True,6,False,True
+Logistic Regression,4,2,3,0.01,avg_glucose_level,0.19812523427701192,True,6,False,True
+Logistic Regression,4,2,3,0.01,bmi,0.0,False,6,False,True
+Logistic Regression,4,2,3,0.01,gender_Male,0.009973833324734815,False,6,False,True
+Logistic Regression,4,2,3,0.01,gender_Other,0.0,False,6,False,True
+Logistic Regression,4,2,3,0.01,ever_married_Yes,0.0,False,6,False,True
+Logistic Regression,4,2,3,0.01,work_type_Never_worked,0.0,False,6,False,True
+Logistic Regression,4,2,3,0.01,work_type_Private,0.02481182554672838,True,6,False,True
+Logistic Regression,4,2,3,0.01,work_type_Self-employed,0.0,False,6,False,True
+Logistic Regression,4,2,3,0.01,work_type_children,0.0,False,6,False,True
+Logistic Regression,4,2,3,0.01,Residence_type_Urban,0.0,False,6,False,True
+Logistic Regression,4,2,3,0.01,smoking_status_never smoked,0.0,False,6,False,True
+Logistic Regression,4,2,3,0.01,smoking_status_smokes,0.14321162819079813,True,6,False,True
+Logistic Regression,4,2,3,0.05,age,1.2963417475315695,True,5,False,False
+Logistic Regression,4,2,3,0.05,hypertension,0.18150081199606818,True,5,False,False
+Logistic Regression,4,2,3,0.05,heart_disease,0.1431514806981609,True,5,False,False
+Logistic Regression,4,2,3,0.05,avg_glucose_level,0.19812523427701192,True,5,False,False
+Logistic Regression,4,2,3,0.05,bmi,0.0,False,5,False,False
+Logistic Regression,4,2,3,0.05,gender_Male,0.009973833324734815,False,5,False,False
+Logistic Regression,4,2,3,0.05,gender_Other,0.0,False,5,False,False
+Logistic Regression,4,2,3,0.05,ever_married_Yes,0.0,False,5,False,False
+Logistic Regression,4,2,3,0.05,work_type_Never_worked,0.0,False,5,False,False
+Logistic Regression,4,2,3,0.05,work_type_Private,0.02481182554672838,False,5,False,False
+Logistic Regression,4,2,3,0.05,work_type_Self-employed,0.0,False,5,False,False
+Logistic Regression,4,2,3,0.05,work_type_children,0.0,False,5,False,False
+Logistic Regression,4,2,3,0.05,Residence_type_Urban,0.0,False,5,False,False
+Logistic Regression,4,2,3,0.05,smoking_status_never smoked,0.0,False,5,False,False
+Logistic Regression,4,2,3,0.05,smoking_status_smokes,0.14321162819079813,True,5,False,False
+Random Forest,4,2,3,0.001,age,1.384951746844579,True,15,False,False
+Random Forest,4,2,3,0.001,hypertension,0.1965734025517122,True,15,False,False
+Random Forest,4,2,3,0.001,heart_disease,0.14967360530957638,True,15,False,False
+Random Forest,4,2,3,0.001,avg_glucose_level,0.2106722271203134,True,15,False,False
+Random Forest,4,2,3,0.001,bmi,0.022092116721662183,True,15,False,False
+Random Forest,4,2,3,0.001,gender_Male,0.03839664523302617,True,15,False,False
+Random Forest,4,2,3,0.001,gender_Other,0.037571540439363,True,15,False,False
+Random Forest,4,2,3,0.001,ever_married_Yes,0.008553373959735239,True,15,False,False
+Random Forest,4,2,3,0.001,work_type_Never_worked,0.20565944496503297,True,15,False,False
+Random Forest,4,2,3,0.001,work_type_Private,0.050298246894823706,True,15,False,False
+Random Forest,4,2,3,0.001,work_type_Self-employed,0.0026564188573220903,True,15,False,False
+Random Forest,4,2,3,0.001,work_type_children,0.44329733108993424,True,15,False,False
+Random Forest,4,2,3,0.001,Residence_type_Urban,0.020413731395468378,True,15,False,False
+Random Forest,4,2,3,0.001,smoking_status_never smoked,0.03264713691334345,True,15,False,False
+Random Forest,4,2,3,0.001,smoking_status_smokes,0.1972180254929523,True,15,False,False
+Random Forest,4,2,3,0.01,age,1.384951746844579,True,13,False,True
+Random Forest,4,2,3,0.01,hypertension,0.1965734025517122,True,13,False,True
+Random Forest,4,2,3,0.01,heart_disease,0.14967360530957638,True,13,False,True
+Random Forest,4,2,3,0.01,avg_glucose_level,0.2106722271203134,True,13,False,True
+Random Forest,4,2,3,0.01,bmi,0.022092116721662183,True,13,False,True
+Random Forest,4,2,3,0.01,gender_Male,0.03839664523302617,True,13,False,True
+Random Forest,4,2,3,0.01,gender_Other,0.037571540439363,True,13,False,True
+Random Forest,4,2,3,0.01,ever_married_Yes,0.008553373959735239,False,13,False,True
+Random Forest,4,2,3,0.01,work_type_Never_worked,0.20565944496503297,True,13,False,True
+Random Forest,4,2,3,0.01,work_type_Private,0.050298246894823706,True,13,False,True
+Random Forest,4,2,3,0.01,work_type_Self-employed,0.0026564188573220903,False,13,False,True
+Random Forest,4,2,3,0.01,work_type_children,0.44329733108993424,True,13,False,True
+Random Forest,4,2,3,0.01,Residence_type_Urban,0.020413731395468378,True,13,False,True
+Random Forest,4,2,3,0.01,smoking_status_never smoked,0.03264713691334345,True,13,False,True
+Random Forest,4,2,3,0.01,smoking_status_smokes,0.1972180254929523,True,13,False,True
+Random Forest,4,2,3,0.05,age,1.384951746844579,True,8,False,False
+Random Forest,4,2,3,0.05,hypertension,0.1965734025517122,True,8,False,False
+Random Forest,4,2,3,0.05,heart_disease,0.14967360530957638,True,8,False,False
+Random Forest,4,2,3,0.05,avg_glucose_level,0.2106722271203134,True,8,False,False
+Random Forest,4,2,3,0.05,bmi,0.022092116721662183,False,8,False,False
+Random Forest,4,2,3,0.05,gender_Male,0.03839664523302617,False,8,False,False
+Random Forest,4,2,3,0.05,gender_Other,0.037571540439363,False,8,False,False
+Random Forest,4,2,3,0.05,ever_married_Yes,0.008553373959735239,False,8,False,False
+Random Forest,4,2,3,0.05,work_type_Never_worked,0.20565944496503297,True,8,False,False
+Random Forest,4,2,3,0.05,work_type_Private,0.050298246894823706,True,8,False,False
+Random Forest,4,2,3,0.05,work_type_Self-employed,0.0026564188573220903,False,8,False,False
+Random Forest,4,2,3,0.05,work_type_children,0.44329733108993424,True,8,False,False
+Random Forest,4,2,3,0.05,Residence_type_Urban,0.020413731395468378,False,8,False,False
+Random Forest,4,2,3,0.05,smoking_status_never smoked,0.03264713691334345,False,8,False,False
+Random Forest,4,2,3,0.05,smoking_status_smokes,0.1972180254929523,True,8,False,False
+XGBoost,4,2,3,0.001,age,1.2963417475315695,True,7,False,False
+XGBoost,4,2,3,0.001,hypertension,0.18150081199606818,True,7,False,False
+XGBoost,4,2,3,0.001,heart_disease,0.1431514806981609,True,7,False,False
+XGBoost,4,2,3,0.001,avg_glucose_level,0.19812523427701192,True,7,False,False
+XGBoost,4,2,3,0.001,bmi,0.0,False,7,False,False
+XGBoost,4,2,3,0.001,gender_Male,0.009973833324734815,True,7,False,False
+XGBoost,4,2,3,0.001,gender_Other,0.0,False,7,False,False
+XGBoost,4,2,3,0.001,ever_married_Yes,0.0,False,7,False,False
+XGBoost,4,2,3,0.001,work_type_Never_worked,0.0,False,7,False,False
+XGBoost,4,2,3,0.001,work_type_Private,0.02481182554672838,True,7,False,False
+XGBoost,4,2,3,0.001,work_type_Self-employed,0.0,False,7,False,False
+XGBoost,4,2,3,0.001,work_type_children,0.0,False,7,False,False
+XGBoost,4,2,3,0.001,Residence_type_Urban,0.0,False,7,False,False
+XGBoost,4,2,3,0.001,smoking_status_never smoked,0.0,False,7,False,False
+XGBoost,4,2,3,0.001,smoking_status_smokes,0.14321162819079813,True,7,False,False
+XGBoost,4,2,3,0.01,age,1.2963417475315695,True,6,False,True
+XGBoost,4,2,3,0.01,hypertension,0.18150081199606818,True,6,False,True
+XGBoost,4,2,3,0.01,heart_disease,0.1431514806981609,True,6,False,True
+XGBoost,4,2,3,0.01,avg_glucose_level,0.19812523427701192,True,6,False,True
+XGBoost,4,2,3,0.01,bmi,0.0,False,6,False,True
+XGBoost,4,2,3,0.01,gender_Male,0.009973833324734815,False,6,False,True
+XGBoost,4,2,3,0.01,gender_Other,0.0,False,6,False,True
+XGBoost,4,2,3,0.01,ever_married_Yes,0.0,False,6,False,True
+XGBoost,4,2,3,0.01,work_type_Never_worked,0.0,False,6,False,True
+XGBoost,4,2,3,0.01,work_type_Private,0.02481182554672838,True,6,False,True
+XGBoost,4,2,3,0.01,work_type_Self-employed,0.0,False,6,False,True
+XGBoost,4,2,3,0.01,work_type_children,0.0,False,6,False,True
+XGBoost,4,2,3,0.01,Residence_type_Urban,0.0,False,6,False,True
+XGBoost,4,2,3,0.01,smoking_status_never smoked,0.0,False,6,False,True
+XGBoost,4,2,3,0.01,smoking_status_smokes,0.14321162819079813,True,6,False,True
+XGBoost,4,2,3,0.05,age,1.2963417475315695,True,5,False,False
+XGBoost,4,2,3,0.05,hypertension,0.18150081199606818,True,5,False,False
+XGBoost,4,2,3,0.05,heart_disease,0.1431514806981609,True,5,False,False
+XGBoost,4,2,3,0.05,avg_glucose_level,0.19812523427701192,True,5,False,False
+XGBoost,4,2,3,0.05,bmi,0.0,False,5,False,False
+XGBoost,4,2,3,0.05,gender_Male,0.009973833324734815,False,5,False,False
+XGBoost,4,2,3,0.05,gender_Other,0.0,False,5,False,False
+XGBoost,4,2,3,0.05,ever_married_Yes,0.0,False,5,False,False
+XGBoost,4,2,3,0.05,work_type_Never_worked,0.0,False,5,False,False
+XGBoost,4,2,3,0.05,work_type_Private,0.02481182554672838,False,5,False,False
+XGBoost,4,2,3,0.05,work_type_Self-employed,0.0,False,5,False,False
+XGBoost,4,2,3,0.05,work_type_children,0.0,False,5,False,False
+XGBoost,4,2,3,0.05,Residence_type_Urban,0.0,False,5,False,False
+XGBoost,4,2,3,0.05,smoking_status_never smoked,0.0,False,5,False,False
+XGBoost,4,2,3,0.05,smoking_status_smokes,0.14321162819079813,True,5,False,False
+KNN,4,2,3,0.001,age,1.2963417475315695,True,7,False,False
+KNN,4,2,3,0.001,hypertension,0.18150081199606818,True,7,False,False
+KNN,4,2,3,0.001,heart_disease,0.1431514806981609,True,7,False,False
+KNN,4,2,3,0.001,avg_glucose_level,0.19812523427701192,True,7,False,False
+KNN,4,2,3,0.001,bmi,0.0,False,7,False,False
+KNN,4,2,3,0.001,gender_Male,0.009973833324734815,True,7,False,False
+KNN,4,2,3,0.001,gender_Other,0.0,False,7,False,False
+KNN,4,2,3,0.001,ever_married_Yes,0.0,False,7,False,False
+KNN,4,2,3,0.001,work_type_Never_worked,0.0,False,7,False,False
+KNN,4,2,3,0.001,work_type_Private,0.02481182554672838,True,7,False,False
+KNN,4,2,3,0.001,work_type_Self-employed,0.0,False,7,False,False
+KNN,4,2,3,0.001,work_type_children,0.0,False,7,False,False
+KNN,4,2,3,0.001,Residence_type_Urban,0.0,False,7,False,False
+KNN,4,2,3,0.001,smoking_status_never smoked,0.0,False,7,False,False
+KNN,4,2,3,0.001,smoking_status_smokes,0.14321162819079813,True,7,False,False
+KNN,4,2,3,0.01,age,1.2963417475315695,True,6,False,True
+KNN,4,2,3,0.01,hypertension,0.18150081199606818,True,6,False,True
+KNN,4,2,3,0.01,heart_disease,0.1431514806981609,True,6,False,True
+KNN,4,2,3,0.01,avg_glucose_level,0.19812523427701192,True,6,False,True
+KNN,4,2,3,0.01,bmi,0.0,False,6,False,True
+KNN,4,2,3,0.01,gender_Male,0.009973833324734815,False,6,False,True
+KNN,4,2,3,0.01,gender_Other,0.0,False,6,False,True
+KNN,4,2,3,0.01,ever_married_Yes,0.0,False,6,False,True
+KNN,4,2,3,0.01,work_type_Never_worked,0.0,False,6,False,True
+KNN,4,2,3,0.01,work_type_Private,0.02481182554672838,True,6,False,True
+KNN,4,2,3,0.01,work_type_Self-employed,0.0,False,6,False,True
+KNN,4,2,3,0.01,work_type_children,0.0,False,6,False,True
+KNN,4,2,3,0.01,Residence_type_Urban,0.0,False,6,False,True
+KNN,4,2,3,0.01,smoking_status_never smoked,0.0,False,6,False,True
+KNN,4,2,3,0.01,smoking_status_smokes,0.14321162819079813,True,6,False,True
+KNN,4,2,3,0.05,age,1.2963417475315695,True,5,False,False
+KNN,4,2,3,0.05,hypertension,0.18150081199606818,True,5,False,False
+KNN,4,2,3,0.05,heart_disease,0.1431514806981609,True,5,False,False
+KNN,4,2,3,0.05,avg_glucose_level,0.19812523427701192,True,5,False,False
+KNN,4,2,3,0.05,bmi,0.0,False,5,False,False
+KNN,4,2,3,0.05,gender_Male,0.009973833324734815,False,5,False,False
+KNN,4,2,3,0.05,gender_Other,0.0,False,5,False,False
+KNN,4,2,3,0.05,ever_married_Yes,0.0,False,5,False,False
+KNN,4,2,3,0.05,work_type_Never_worked,0.0,False,5,False,False
+KNN,4,2,3,0.05,work_type_Private,0.02481182554672838,False,5,False,False
+KNN,4,2,3,0.05,work_type_Self-employed,0.0,False,5,False,False
+KNN,4,2,3,0.05,work_type_children,0.0,False,5,False,False
+KNN,4,2,3,0.05,Residence_type_Urban,0.0,False,5,False,False
+KNN,4,2,3,0.05,smoking_status_never smoked,0.0,False,5,False,False
+KNN,4,2,3,0.05,smoking_status_smokes,0.14321162819079813,True,5,False,False
+SVM,4,2,3,0.001,age,1.2963417475315695,True,7,False,False
+SVM,4,2,3,0.001,hypertension,0.18150081199606818,True,7,False,False
+SVM,4,2,3,0.001,heart_disease,0.1431514806981609,True,7,False,False
+SVM,4,2,3,0.001,avg_glucose_level,0.19812523427701192,True,7,False,False
+SVM,4,2,3,0.001,bmi,0.0,False,7,False,False
+SVM,4,2,3,0.001,gender_Male,0.009973833324734815,True,7,False,False
+SVM,4,2,3,0.001,gender_Other,0.0,False,7,False,False
+SVM,4,2,3,0.001,ever_married_Yes,0.0,False,7,False,False
+SVM,4,2,3,0.001,work_type_Never_worked,0.0,False,7,False,False
+SVM,4,2,3,0.001,work_type_Private,0.02481182554672838,True,7,False,False
+SVM,4,2,3,0.001,work_type_Self-employed,0.0,False,7,False,False
+SVM,4,2,3,0.001,work_type_children,0.0,False,7,False,False
+SVM,4,2,3,0.001,Residence_type_Urban,0.0,False,7,False,False
+SVM,4,2,3,0.001,smoking_status_never smoked,0.0,False,7,False,False
+SVM,4,2,3,0.001,smoking_status_smokes,0.14321162819079813,True,7,False,False
+SVM,4,2,3,0.01,age,1.2963417475315695,True,6,False,True
+SVM,4,2,3,0.01,hypertension,0.18150081199606818,True,6,False,True
+SVM,4,2,3,0.01,heart_disease,0.1431514806981609,True,6,False,True
+SVM,4,2,3,0.01,avg_glucose_level,0.19812523427701192,True,6,False,True
+SVM,4,2,3,0.01,bmi,0.0,False,6,False,True
+SVM,4,2,3,0.01,gender_Male,0.009973833324734815,False,6,False,True
+SVM,4,2,3,0.01,gender_Other,0.0,False,6,False,True
+SVM,4,2,3,0.01,ever_married_Yes,0.0,False,6,False,True
+SVM,4,2,3,0.01,work_type_Never_worked,0.0,False,6,False,True
+SVM,4,2,3,0.01,work_type_Private,0.02481182554672838,True,6,False,True
+SVM,4,2,3,0.01,work_type_Self-employed,0.0,False,6,False,True
+SVM,4,2,3,0.01,work_type_children,0.0,False,6,False,True
+SVM,4,2,3,0.01,Residence_type_Urban,0.0,False,6,False,True
+SVM,4,2,3,0.01,smoking_status_never smoked,0.0,False,6,False,True
+SVM,4,2,3,0.01,smoking_status_smokes,0.14321162819079813,True,6,False,True
+SVM,4,2,3,0.05,age,1.2963417475315695,True,5,False,False
+SVM,4,2,3,0.05,hypertension,0.18150081199606818,True,5,False,False
+SVM,4,2,3,0.05,heart_disease,0.1431514806981609,True,5,False,False
+SVM,4,2,3,0.05,avg_glucose_level,0.19812523427701192,True,5,False,False
+SVM,4,2,3,0.05,bmi,0.0,False,5,False,False
+SVM,4,2,3,0.05,gender_Male,0.009973833324734815,False,5,False,False
+SVM,4,2,3,0.05,gender_Other,0.0,False,5,False,False
+SVM,4,2,3,0.05,ever_married_Yes,0.0,False,5,False,False
+SVM,4,2,3,0.05,work_type_Never_worked,0.0,False,5,False,False
+SVM,4,2,3,0.05,work_type_Private,0.02481182554672838,False,5,False,False
+SVM,4,2,3,0.05,work_type_Self-employed,0.0,False,5,False,False
+SVM,4,2,3,0.05,work_type_children,0.0,False,5,False,False
+SVM,4,2,3,0.05,Residence_type_Urban,0.0,False,5,False,False
+SVM,4,2,3,0.05,smoking_status_never smoked,0.0,False,5,False,False
+SVM,4,2,3,0.05,smoking_status_smokes,0.14321162819079813,True,5,False,False
+MLP,4,2,3,0.001,age,1.384951746844579,True,15,False,False
+MLP,4,2,3,0.001,hypertension,0.1965734025517122,True,15,False,False
+MLP,4,2,3,0.001,heart_disease,0.14967360530957638,True,15,False,False
+MLP,4,2,3,0.001,avg_glucose_level,0.2106722271203134,True,15,False,False
+MLP,4,2,3,0.001,bmi,0.022092116721662183,True,15,False,False
+MLP,4,2,3,0.001,gender_Male,0.03839664523302617,True,15,False,False
+MLP,4,2,3,0.001,gender_Other,0.037571540439363,True,15,False,False
+MLP,4,2,3,0.001,ever_married_Yes,0.008553373959735239,True,15,False,False
+MLP,4,2,3,0.001,work_type_Never_worked,0.20565944496503297,True,15,False,False
+MLP,4,2,3,0.001,work_type_Private,0.050298246894823706,True,15,False,False
+MLP,4,2,3,0.001,work_type_Self-employed,0.0026564188573220903,True,15,False,False
+MLP,4,2,3,0.001,work_type_children,0.44329733108993424,True,15,False,False
+MLP,4,2,3,0.001,Residence_type_Urban,0.020413731395468378,True,15,False,False
+MLP,4,2,3,0.001,smoking_status_never smoked,0.03264713691334345,True,15,False,False
+MLP,4,2,3,0.001,smoking_status_smokes,0.1972180254929523,True,15,False,False
+MLP,4,2,3,0.01,age,1.384951746844579,True,13,False,True
+MLP,4,2,3,0.01,hypertension,0.1965734025517122,True,13,False,True
+MLP,4,2,3,0.01,heart_disease,0.14967360530957638,True,13,False,True
+MLP,4,2,3,0.01,avg_glucose_level,0.2106722271203134,True,13,False,True
+MLP,4,2,3,0.01,bmi,0.022092116721662183,True,13,False,True
+MLP,4,2,3,0.01,gender_Male,0.03839664523302617,True,13,False,True
+MLP,4,2,3,0.01,gender_Other,0.037571540439363,True,13,False,True
+MLP,4,2,3,0.01,ever_married_Yes,0.008553373959735239,False,13,False,True
+MLP,4,2,3,0.01,work_type_Never_worked,0.20565944496503297,True,13,False,True
+MLP,4,2,3,0.01,work_type_Private,0.050298246894823706,True,13,False,True
+MLP,4,2,3,0.01,work_type_Self-employed,0.0026564188573220903,False,13,False,True
+MLP,4,2,3,0.01,work_type_children,0.44329733108993424,True,13,False,True
+MLP,4,2,3,0.01,Residence_type_Urban,0.020413731395468378,True,13,False,True
+MLP,4,2,3,0.01,smoking_status_never smoked,0.03264713691334345,True,13,False,True
+MLP,4,2,3,0.01,smoking_status_smokes,0.1972180254929523,True,13,False,True
+MLP,4,2,3,0.05,age,1.384951746844579,True,8,False,False
+MLP,4,2,3,0.05,hypertension,0.1965734025517122,True,8,False,False
+MLP,4,2,3,0.05,heart_disease,0.14967360530957638,True,8,False,False
+MLP,4,2,3,0.05,avg_glucose_level,0.2106722271203134,True,8,False,False
+MLP,4,2,3,0.05,bmi,0.022092116721662183,False,8,False,False
+MLP,4,2,3,0.05,gender_Male,0.03839664523302617,False,8,False,False
+MLP,4,2,3,0.05,gender_Other,0.037571540439363,False,8,False,False
+MLP,4,2,3,0.05,ever_married_Yes,0.008553373959735239,False,8,False,False
+MLP,4,2,3,0.05,work_type_Never_worked,0.20565944496503297,True,8,False,False
+MLP,4,2,3,0.05,work_type_Private,0.050298246894823706,True,8,False,False
+MLP,4,2,3,0.05,work_type_Self-employed,0.0026564188573220903,False,8,False,False
+MLP,4,2,3,0.05,work_type_children,0.44329733108993424,True,8,False,False
+MLP,4,2,3,0.05,Residence_type_Urban,0.020413731395468378,False,8,False,False
+MLP,4,2,3,0.05,smoking_status_never smoked,0.03264713691334345,False,8,False,False
+MLP,4,2,3,0.05,smoking_status_smokes,0.1972180254929523,True,8,False,False
+CatBoost,4,2,3,0.001,age,1.3760519695886366,True,14,False,False
+CatBoost,4,2,3,0.001,hypertension,0.19538291576493977,True,14,False,False
+CatBoost,4,2,3,0.001,heart_disease,0.1488173744347494,True,14,False,False
+CatBoost,4,2,3,0.001,avg_glucose_level,0.20947104954275422,True,14,False,False
+CatBoost,4,2,3,0.001,bmi,0.019325130061611035,True,14,False,False
+CatBoost,4,2,3,0.001,gender_Male,0.03507863287445285,True,14,False,False
+CatBoost,4,2,3,0.001,gender_Other,0.00465148530399623,True,14,False,False
+CatBoost,4,2,3,0.001,ever_married_Yes,0.0024114850607234086,True,14,False,False
+CatBoost,4,2,3,0.001,work_type_Never_worked,0.06902191299159133,True,14,False,False
+CatBoost,4,2,3,0.001,work_type_Private,0.050301948243374826,True,14,False,False
+CatBoost,4,2,3,0.001,work_type_Self-employed,0.0,False,14,False,False
+CatBoost,4,2,3,0.001,work_type_children,0.13589561662040814,True,14,False,False
+CatBoost,4,2,3,0.001,Residence_type_Urban,0.017964242813226592,True,14,False,False
+CatBoost,4,2,3,0.001,smoking_status_never smoked,0.026233635235755115,True,14,False,False
+CatBoost,4,2,3,0.001,smoking_status_smokes,0.19068235424425278,True,14,False,False
+CatBoost,4,2,3,0.01,age,1.3760519695886366,True,12,False,True
+CatBoost,4,2,3,0.01,hypertension,0.19538291576493977,True,12,False,True
+CatBoost,4,2,3,0.01,heart_disease,0.1488173744347494,True,12,False,True
+CatBoost,4,2,3,0.01,avg_glucose_level,0.20947104954275422,True,12,False,True
+CatBoost,4,2,3,0.01,bmi,0.019325130061611035,True,12,False,True
+CatBoost,4,2,3,0.01,gender_Male,0.03507863287445285,True,12,False,True
+CatBoost,4,2,3,0.01,gender_Other,0.00465148530399623,False,12,False,True
+CatBoost,4,2,3,0.01,ever_married_Yes,0.0024114850607234086,False,12,False,True
+CatBoost,4,2,3,0.01,work_type_Never_worked,0.06902191299159133,True,12,False,True
+CatBoost,4,2,3,0.01,work_type_Private,0.050301948243374826,True,12,False,True
+CatBoost,4,2,3,0.01,work_type_Self-employed,0.0,False,12,False,True
+CatBoost,4,2,3,0.01,work_type_children,0.13589561662040814,True,12,False,True
+CatBoost,4,2,3,0.01,Residence_type_Urban,0.017964242813226592,True,12,False,True
+CatBoost,4,2,3,0.01,smoking_status_never smoked,0.026233635235755115,True,12,False,True
+CatBoost,4,2,3,0.01,smoking_status_smokes,0.19068235424425278,True,12,False,True
+CatBoost,4,2,3,0.05,age,1.3760519695886366,True,8,False,False
+CatBoost,4,2,3,0.05,hypertension,0.19538291576493977,True,8,False,False
+CatBoost,4,2,3,0.05,heart_disease,0.1488173744347494,True,8,False,False
+CatBoost,4,2,3,0.05,avg_glucose_level,0.20947104954275422,True,8,False,False
+CatBoost,4,2,3,0.05,bmi,0.019325130061611035,False,8,False,False
+CatBoost,4,2,3,0.05,gender_Male,0.03507863287445285,False,8,False,False
+CatBoost,4,2,3,0.05,gender_Other,0.00465148530399623,False,8,False,False
+CatBoost,4,2,3,0.05,ever_married_Yes,0.0024114850607234086,False,8,False,False
+CatBoost,4,2,3,0.05,work_type_Never_worked,0.06902191299159133,True,8,False,False
+CatBoost,4,2,3,0.05,work_type_Private,0.050301948243374826,True,8,False,False
+CatBoost,4,2,3,0.05,work_type_Self-employed,0.0,False,8,False,False
+CatBoost,4,2,3,0.05,work_type_children,0.13589561662040814,True,8,False,False
+CatBoost,4,2,3,0.05,Residence_type_Urban,0.017964242813226592,False,8,False,False
+CatBoost,4,2,3,0.05,smoking_status_never smoked,0.026233635235755115,False,8,False,False
+CatBoost,4,2,3,0.05,smoking_status_smokes,0.19068235424425278,True,8,False,False
+Logistic Regression,4,2,4,0.001,age,1.386960822724075,True,14,False,False
+Logistic Regression,4,2,4,0.001,hypertension,0.18882442239478534,True,14,False,False
+Logistic Regression,4,2,4,0.001,heart_disease,0.17368355883076567,True,14,False,False
+Logistic Regression,4,2,4,0.001,avg_glucose_level,0.17259886224915022,True,14,False,False
+Logistic Regression,4,2,4,0.001,bmi,0.0009960929149684244,False,14,False,False
+Logistic Regression,4,2,4,0.001,gender_Male,0.039465583295745114,True,14,False,False
+Logistic Regression,4,2,4,0.001,gender_Other,0.0068586522674701075,True,14,False,False
+Logistic Regression,4,2,4,0.001,ever_married_Yes,0.11122188281941377,True,14,False,False
+Logistic Regression,4,2,4,0.001,work_type_Never_worked,0.07598524381325783,True,14,False,False
+Logistic Regression,4,2,4,0.001,work_type_Private,0.02801979664040974,True,14,False,False
+Logistic Regression,4,2,4,0.001,work_type_Self-employed,0.06026801666506781,True,14,False,False
+Logistic Regression,4,2,4,0.001,work_type_children,0.0924511555700161,True,14,False,False
+Logistic Regression,4,2,4,0.001,Residence_type_Urban,0.022266401857766228,True,14,False,False
+Logistic Regression,4,2,4,0.001,smoking_status_never smoked,0.06885446803881089,True,14,False,False
+Logistic Regression,4,2,4,0.001,smoking_status_smokes,0.11273447363210226,True,14,False,False
+Logistic Regression,4,2,4,0.01,age,1.386960822724075,True,13,False,True
+Logistic Regression,4,2,4,0.01,hypertension,0.18882442239478534,True,13,False,True
+Logistic Regression,4,2,4,0.01,heart_disease,0.17368355883076567,True,13,False,True
+Logistic Regression,4,2,4,0.01,avg_glucose_level,0.17259886224915022,True,13,False,True
+Logistic Regression,4,2,4,0.01,bmi,0.0009960929149684244,False,13,False,True
+Logistic Regression,4,2,4,0.01,gender_Male,0.039465583295745114,True,13,False,True
+Logistic Regression,4,2,4,0.01,gender_Other,0.0068586522674701075,False,13,False,True
+Logistic Regression,4,2,4,0.01,ever_married_Yes,0.11122188281941377,True,13,False,True
+Logistic Regression,4,2,4,0.01,work_type_Never_worked,0.07598524381325783,True,13,False,True
+Logistic Regression,4,2,4,0.01,work_type_Private,0.02801979664040974,True,13,False,True
+Logistic Regression,4,2,4,0.01,work_type_Self-employed,0.06026801666506781,True,13,False,True
+Logistic Regression,4,2,4,0.01,work_type_children,0.0924511555700161,True,13,False,True
+Logistic Regression,4,2,4,0.01,Residence_type_Urban,0.022266401857766228,True,13,False,True
+Logistic Regression,4,2,4,0.01,smoking_status_never smoked,0.06885446803881089,True,13,False,True
+Logistic Regression,4,2,4,0.01,smoking_status_smokes,0.11273447363210226,True,13,False,True
+Logistic Regression,4,2,4,0.05,age,1.386960822724075,True,10,False,False
+Logistic Regression,4,2,4,0.05,hypertension,0.18882442239478534,True,10,False,False
+Logistic Regression,4,2,4,0.05,heart_disease,0.17368355883076567,True,10,False,False
+Logistic Regression,4,2,4,0.05,avg_glucose_level,0.17259886224915022,True,10,False,False
+Logistic Regression,4,2,4,0.05,bmi,0.0009960929149684244,False,10,False,False
+Logistic Regression,4,2,4,0.05,gender_Male,0.039465583295745114,False,10,False,False
+Logistic Regression,4,2,4,0.05,gender_Other,0.0068586522674701075,False,10,False,False
+Logistic Regression,4,2,4,0.05,ever_married_Yes,0.11122188281941377,True,10,False,False
+Logistic Regression,4,2,4,0.05,work_type_Never_worked,0.07598524381325783,True,10,False,False
+Logistic Regression,4,2,4,0.05,work_type_Private,0.02801979664040974,False,10,False,False
+Logistic Regression,4,2,4,0.05,work_type_Self-employed,0.06026801666506781,True,10,False,False
+Logistic Regression,4,2,4,0.05,work_type_children,0.0924511555700161,True,10,False,False
+Logistic Regression,4,2,4,0.05,Residence_type_Urban,0.022266401857766228,False,10,False,False
+Logistic Regression,4,2,4,0.05,smoking_status_never smoked,0.06885446803881089,True,10,False,False
+Logistic Regression,4,2,4,0.05,smoking_status_smokes,0.11273447363210226,True,10,False,False
+Random Forest,4,2,4,0.001,age,1.3925093983300854,True,15,False,False
+Random Forest,4,2,4,0.001,hypertension,0.190197463580724,True,15,False,False
+Random Forest,4,2,4,0.001,heart_disease,0.17465307018622794,True,15,False,False
+Random Forest,4,2,4,0.001,avg_glucose_level,0.17392970406651306,True,15,False,False
+Random Forest,4,2,4,0.001,bmi,0.003972380900271038,True,15,False,False
+Random Forest,4,2,4,0.001,gender_Male,0.04305889129538864,True,15,False,False
+Random Forest,4,2,4,0.001,gender_Other,0.0395235753411984,True,15,False,False
+Random Forest,4,2,4,0.001,ever_married_Yes,0.11611107832838365,True,15,False,False
+Random Forest,4,2,4,0.001,work_type_Never_worked,0.22145931115334433,True,15,False,False
+Random Forest,4,2,4,0.001,work_type_Private,0.03484856681426384,True,15,False,False
+Random Forest,4,2,4,0.001,work_type_Self-employed,0.06640644240259223,True,15,False,False
+Random Forest,4,2,4,0.001,work_type_children,0.3941904930012488,True,15,False,False
+Random Forest,4,2,4,0.001,Residence_type_Urban,0.02559984681949404,True,15,False,False
+Random Forest,4,2,4,0.001,smoking_status_never smoked,0.07077506355293525,True,15,False,False
+Random Forest,4,2,4,0.001,smoking_status_smokes,0.1150535068699174,True,15,False,False
+Random Forest,4,2,4,0.01,age,1.3925093983300854,True,14,False,True
+Random Forest,4,2,4,0.01,hypertension,0.190197463580724,True,14,False,True
+Random Forest,4,2,4,0.01,heart_disease,0.17465307018622794,True,14,False,True
+Random Forest,4,2,4,0.01,avg_glucose_level,0.17392970406651306,True,14,False,True
+Random Forest,4,2,4,0.01,bmi,0.003972380900271038,False,14,False,True
+Random Forest,4,2,4,0.01,gender_Male,0.04305889129538864,True,14,False,True
+Random Forest,4,2,4,0.01,gender_Other,0.0395235753411984,True,14,False,True
+Random Forest,4,2,4,0.01,ever_married_Yes,0.11611107832838365,True,14,False,True
+Random Forest,4,2,4,0.01,work_type_Never_worked,0.22145931115334433,True,14,False,True
+Random Forest,4,2,4,0.01,work_type_Private,0.03484856681426384,True,14,False,True
+Random Forest,4,2,4,0.01,work_type_Self-employed,0.06640644240259223,True,14,False,True
+Random Forest,4,2,4,0.01,work_type_children,0.3941904930012488,True,14,False,True
+Random Forest,4,2,4,0.01,Residence_type_Urban,0.02559984681949404,True,14,False,True
+Random Forest,4,2,4,0.01,smoking_status_never smoked,0.07077506355293525,True,14,False,True
+Random Forest,4,2,4,0.01,smoking_status_smokes,0.1150535068699174,True,14,False,True
+Random Forest,4,2,4,0.05,age,1.3925093983300854,True,10,False,False
+Random Forest,4,2,4,0.05,hypertension,0.190197463580724,True,10,False,False
+Random Forest,4,2,4,0.05,heart_disease,0.17465307018622794,True,10,False,False
+Random Forest,4,2,4,0.05,avg_glucose_level,0.17392970406651306,True,10,False,False
+Random Forest,4,2,4,0.05,bmi,0.003972380900271038,False,10,False,False
+Random Forest,4,2,4,0.05,gender_Male,0.04305889129538864,False,10,False,False
+Random Forest,4,2,4,0.05,gender_Other,0.0395235753411984,False,10,False,False
+Random Forest,4,2,4,0.05,ever_married_Yes,0.11611107832838365,True,10,False,False
+Random Forest,4,2,4,0.05,work_type_Never_worked,0.22145931115334433,True,10,False,False
+Random Forest,4,2,4,0.05,work_type_Private,0.03484856681426384,False,10,False,False
+Random Forest,4,2,4,0.05,work_type_Self-employed,0.06640644240259223,True,10,False,False
+Random Forest,4,2,4,0.05,work_type_children,0.3941904930012488,True,10,False,False
+Random Forest,4,2,4,0.05,Residence_type_Urban,0.02559984681949404,False,10,False,False
+Random Forest,4,2,4,0.05,smoking_status_never smoked,0.07077506355293525,True,10,False,False
+Random Forest,4,2,4,0.05,smoking_status_smokes,0.1150535068699174,True,10,False,False
+XGBoost,4,2,4,0.001,age,1.3280255447820963,True,9,False,False
+XGBoost,4,2,4,0.001,hypertension,0.1737045804832608,True,9,False,False
+XGBoost,4,2,4,0.001,heart_disease,0.16382979568775988,True,9,False,False
+XGBoost,4,2,4,0.001,avg_glucose_level,0.15710991647219857,True,9,False,False
+XGBoost,4,2,4,0.001,bmi,0.0,False,9,False,False
+XGBoost,4,2,4,0.001,gender_Male,0.005064216021312145,True,9,False,False
+XGBoost,4,2,4,0.001,gender_Other,0.0,False,9,False,False
+XGBoost,4,2,4,0.001,ever_married_Yes,0.05298422960623382,True,9,False,False
+XGBoost,4,2,4,0.001,work_type_Never_worked,0.0,False,9,False,False
+XGBoost,4,2,4,0.001,work_type_Private,0.0,False,9,False,False
+XGBoost,4,2,4,0.001,work_type_Self-employed,0.025820978470734925,True,9,False,False
+XGBoost,4,2,4,0.001,work_type_children,0.0,False,9,False,False
+XGBoost,4,2,4,0.001,Residence_type_Urban,0.0,False,9,False,False
+XGBoost,4,2,4,0.001,smoking_status_never smoked,0.05008119695549612,True,9,False,False
+XGBoost,4,2,4,0.001,smoking_status_smokes,0.08716104449965051,True,9,False,False
+XGBoost,4,2,4,0.01,age,1.3280255447820963,True,8,False,True
+XGBoost,4,2,4,0.01,hypertension,0.1737045804832608,True,8,False,True
+XGBoost,4,2,4,0.01,heart_disease,0.16382979568775988,True,8,False,True
+XGBoost,4,2,4,0.01,avg_glucose_level,0.15710991647219857,True,8,False,True
+XGBoost,4,2,4,0.01,bmi,0.0,False,8,False,True
+XGBoost,4,2,4,0.01,gender_Male,0.005064216021312145,False,8,False,True
+XGBoost,4,2,4,0.01,gender_Other,0.0,False,8,False,True
+XGBoost,4,2,4,0.01,ever_married_Yes,0.05298422960623382,True,8,False,True
+XGBoost,4,2,4,0.01,work_type_Never_worked,0.0,False,8,False,True
+XGBoost,4,2,4,0.01,work_type_Private,0.0,False,8,False,True
+XGBoost,4,2,4,0.01,work_type_Self-employed,0.025820978470734925,True,8,False,True
+XGBoost,4,2,4,0.01,work_type_children,0.0,False,8,False,True
+XGBoost,4,2,4,0.01,Residence_type_Urban,0.0,False,8,False,True
+XGBoost,4,2,4,0.01,smoking_status_never smoked,0.05008119695549612,True,8,False,True
+XGBoost,4,2,4,0.01,smoking_status_smokes,0.08716104449965051,True,8,False,True
+XGBoost,4,2,4,0.05,age,1.3280255447820963,True,7,False,False
+XGBoost,4,2,4,0.05,hypertension,0.1737045804832608,True,7,False,False
+XGBoost,4,2,4,0.05,heart_disease,0.16382979568775988,True,7,False,False
+XGBoost,4,2,4,0.05,avg_glucose_level,0.15710991647219857,True,7,False,False
+XGBoost,4,2,4,0.05,bmi,0.0,False,7,False,False
+XGBoost,4,2,4,0.05,gender_Male,0.005064216021312145,False,7,False,False
+XGBoost,4,2,4,0.05,gender_Other,0.0,False,7,False,False
+XGBoost,4,2,4,0.05,ever_married_Yes,0.05298422960623382,True,7,False,False
+XGBoost,4,2,4,0.05,work_type_Never_worked,0.0,False,7,False,False
+XGBoost,4,2,4,0.05,work_type_Private,0.0,False,7,False,False
+XGBoost,4,2,4,0.05,work_type_Self-employed,0.025820978470734925,False,7,False,False
+XGBoost,4,2,4,0.05,work_type_children,0.0,False,7,False,False
+XGBoost,4,2,4,0.05,Residence_type_Urban,0.0,False,7,False,False
+XGBoost,4,2,4,0.05,smoking_status_never smoked,0.05008119695549612,True,7,False,False
+XGBoost,4,2,4,0.05,smoking_status_smokes,0.08716104449965051,True,7,False,False
+KNN,4,2,4,0.001,age,0.895024630863276,True,4,False,False
+KNN,4,2,4,0.001,hypertension,0.05489282596612647,True,4,False,False
+KNN,4,2,4,0.001,heart_disease,0.10044178869671236,True,4,False,False
+KNN,4,2,4,0.001,avg_glucose_level,0.04566912777905202,True,4,False,False
+KNN,4,2,4,0.001,bmi,0.0,False,4,False,False
+KNN,4,2,4,0.001,gender_Male,0.0,False,4,False,False
+KNN,4,2,4,0.001,gender_Other,0.0,False,4,False,False
+KNN,4,2,4,0.001,ever_married_Yes,0.0,False,4,False,False
+KNN,4,2,4,0.001,work_type_Never_worked,0.0,False,4,False,False
+KNN,4,2,4,0.001,work_type_Private,0.0,False,4,False,False
+KNN,4,2,4,0.001,work_type_Self-employed,0.0,False,4,False,False
+KNN,4,2,4,0.001,work_type_children,0.0,False,4,False,False
+KNN,4,2,4,0.001,Residence_type_Urban,0.0,False,4,False,False
+KNN,4,2,4,0.001,smoking_status_never smoked,0.0,False,4,False,False
+KNN,4,2,4,0.001,smoking_status_smokes,0.0,False,4,False,False
+KNN,4,2,4,0.01,age,0.895024630863276,True,4,False,True
+KNN,4,2,4,0.01,hypertension,0.05489282596612647,True,4,False,True
+KNN,4,2,4,0.01,heart_disease,0.10044178869671236,True,4,False,True
+KNN,4,2,4,0.01,avg_glucose_level,0.04566912777905202,True,4,False,True
+KNN,4,2,4,0.01,bmi,0.0,False,4,False,True
+KNN,4,2,4,0.01,gender_Male,0.0,False,4,False,True
+KNN,4,2,4,0.01,gender_Other,0.0,False,4,False,True
+KNN,4,2,4,0.01,ever_married_Yes,0.0,False,4,False,True
+KNN,4,2,4,0.01,work_type_Never_worked,0.0,False,4,False,True
+KNN,4,2,4,0.01,work_type_Private,0.0,False,4,False,True
+KNN,4,2,4,0.01,work_type_Self-employed,0.0,False,4,False,True
+KNN,4,2,4,0.01,work_type_children,0.0,False,4,False,True
+KNN,4,2,4,0.01,Residence_type_Urban,0.0,False,4,False,True
+KNN,4,2,4,0.01,smoking_status_never smoked,0.0,False,4,False,True
+KNN,4,2,4,0.01,smoking_status_smokes,0.0,False,4,False,True
+KNN,4,2,4,0.05,age,0.895024630863276,True,3,False,False
+KNN,4,2,4,0.05,hypertension,0.05489282596612647,True,3,False,False
+KNN,4,2,4,0.05,heart_disease,0.10044178869671236,True,3,False,False
+KNN,4,2,4,0.05,avg_glucose_level,0.04566912777905202,False,3,False,False
+KNN,4,2,4,0.05,bmi,0.0,False,3,False,False
+KNN,4,2,4,0.05,gender_Male,0.0,False,3,False,False
+KNN,4,2,4,0.05,gender_Other,0.0,False,3,False,False
+KNN,4,2,4,0.05,ever_married_Yes,0.0,False,3,False,False
+KNN,4,2,4,0.05,work_type_Never_worked,0.0,False,3,False,False
+KNN,4,2,4,0.05,work_type_Private,0.0,False,3,False,False
+KNN,4,2,4,0.05,work_type_Self-employed,0.0,False,3,False,False
+KNN,4,2,4,0.05,work_type_children,0.0,False,3,False,False
+KNN,4,2,4,0.05,Residence_type_Urban,0.0,False,3,False,False
+KNN,4,2,4,0.05,smoking_status_never smoked,0.0,False,3,False,False
+KNN,4,2,4,0.05,smoking_status_smokes,0.0,False,3,False,False
+SVM,4,2,4,0.001,age,1.3280255447820963,True,9,False,False
+SVM,4,2,4,0.001,hypertension,0.1737045804832608,True,9,False,False
+SVM,4,2,4,0.001,heart_disease,0.16382979568775988,True,9,False,False
+SVM,4,2,4,0.001,avg_glucose_level,0.15710991647219857,True,9,False,False
+SVM,4,2,4,0.001,bmi,0.0,False,9,False,False
+SVM,4,2,4,0.001,gender_Male,0.005064216021312145,True,9,False,False
+SVM,4,2,4,0.001,gender_Other,0.0,False,9,False,False
+SVM,4,2,4,0.001,ever_married_Yes,0.05298422960623382,True,9,False,False
+SVM,4,2,4,0.001,work_type_Never_worked,0.0,False,9,False,False
+SVM,4,2,4,0.001,work_type_Private,0.0,False,9,False,False
+SVM,4,2,4,0.001,work_type_Self-employed,0.025820978470734925,True,9,False,False
+SVM,4,2,4,0.001,work_type_children,0.0,False,9,False,False
+SVM,4,2,4,0.001,Residence_type_Urban,0.0,False,9,False,False
+SVM,4,2,4,0.001,smoking_status_never smoked,0.05008119695549612,True,9,False,False
+SVM,4,2,4,0.001,smoking_status_smokes,0.08716104449965051,True,9,False,False
+SVM,4,2,4,0.01,age,1.3280255447820963,True,8,False,True
+SVM,4,2,4,0.01,hypertension,0.1737045804832608,True,8,False,True
+SVM,4,2,4,0.01,heart_disease,0.16382979568775988,True,8,False,True
+SVM,4,2,4,0.01,avg_glucose_level,0.15710991647219857,True,8,False,True
+SVM,4,2,4,0.01,bmi,0.0,False,8,False,True
+SVM,4,2,4,0.01,gender_Male,0.005064216021312145,False,8,False,True
+SVM,4,2,4,0.01,gender_Other,0.0,False,8,False,True
+SVM,4,2,4,0.01,ever_married_Yes,0.05298422960623382,True,8,False,True
+SVM,4,2,4,0.01,work_type_Never_worked,0.0,False,8,False,True
+SVM,4,2,4,0.01,work_type_Private,0.0,False,8,False,True
+SVM,4,2,4,0.01,work_type_Self-employed,0.025820978470734925,True,8,False,True
+SVM,4,2,4,0.01,work_type_children,0.0,False,8,False,True
+SVM,4,2,4,0.01,Residence_type_Urban,0.0,False,8,False,True
+SVM,4,2,4,0.01,smoking_status_never smoked,0.05008119695549612,True,8,False,True
+SVM,4,2,4,0.01,smoking_status_smokes,0.08716104449965051,True,8,False,True
+SVM,4,2,4,0.05,age,1.3280255447820963,True,7,False,False
+SVM,4,2,4,0.05,hypertension,0.1737045804832608,True,7,False,False
+SVM,4,2,4,0.05,heart_disease,0.16382979568775988,True,7,False,False
+SVM,4,2,4,0.05,avg_glucose_level,0.15710991647219857,True,7,False,False
+SVM,4,2,4,0.05,bmi,0.0,False,7,False,False
+SVM,4,2,4,0.05,gender_Male,0.005064216021312145,False,7,False,False
+SVM,4,2,4,0.05,gender_Other,0.0,False,7,False,False
+SVM,4,2,4,0.05,ever_married_Yes,0.05298422960623382,True,7,False,False
+SVM,4,2,4,0.05,work_type_Never_worked,0.0,False,7,False,False
+SVM,4,2,4,0.05,work_type_Private,0.0,False,7,False,False
+SVM,4,2,4,0.05,work_type_Self-employed,0.025820978470734925,False,7,False,False
+SVM,4,2,4,0.05,work_type_children,0.0,False,7,False,False
+SVM,4,2,4,0.05,Residence_type_Urban,0.0,False,7,False,False
+SVM,4,2,4,0.05,smoking_status_never smoked,0.05008119695549612,True,7,False,False
+SVM,4,2,4,0.05,smoking_status_smokes,0.08716104449965051,True,7,False,False
+MLP,4,2,4,0.001,age,1.3925093983300854,True,15,False,False
+MLP,4,2,4,0.001,hypertension,0.190197463580724,True,15,False,False
+MLP,4,2,4,0.001,heart_disease,0.17465307018622794,True,15,False,False
+MLP,4,2,4,0.001,avg_glucose_level,0.17392970406651306,True,15,False,False
+MLP,4,2,4,0.001,bmi,0.003972380900271038,True,15,False,False
+MLP,4,2,4,0.001,gender_Male,0.04305889129538864,True,15,False,False
+MLP,4,2,4,0.001,gender_Other,0.0395235753411984,True,15,False,False
+MLP,4,2,4,0.001,ever_married_Yes,0.11611107832838365,True,15,False,False
+MLP,4,2,4,0.001,work_type_Never_worked,0.22145931115334433,True,15,False,False
+MLP,4,2,4,0.001,work_type_Private,0.03484856681426384,True,15,False,False
+MLP,4,2,4,0.001,work_type_Self-employed,0.06640644240259223,True,15,False,False
+MLP,4,2,4,0.001,work_type_children,0.3941904930012488,True,15,False,False
+MLP,4,2,4,0.001,Residence_type_Urban,0.02559984681949404,True,15,False,False
+MLP,4,2,4,0.001,smoking_status_never smoked,0.07077506355293525,True,15,False,False
+MLP,4,2,4,0.001,smoking_status_smokes,0.1150535068699174,True,15,False,False
+MLP,4,2,4,0.01,age,1.3925093983300854,True,14,False,True
+MLP,4,2,4,0.01,hypertension,0.190197463580724,True,14,False,True
+MLP,4,2,4,0.01,heart_disease,0.17465307018622794,True,14,False,True
+MLP,4,2,4,0.01,avg_glucose_level,0.17392970406651306,True,14,False,True
+MLP,4,2,4,0.01,bmi,0.003972380900271038,False,14,False,True
+MLP,4,2,4,0.01,gender_Male,0.04305889129538864,True,14,False,True
+MLP,4,2,4,0.01,gender_Other,0.0395235753411984,True,14,False,True
+MLP,4,2,4,0.01,ever_married_Yes,0.11611107832838365,True,14,False,True
+MLP,4,2,4,0.01,work_type_Never_worked,0.22145931115334433,True,14,False,True
+MLP,4,2,4,0.01,work_type_Private,0.03484856681426384,True,14,False,True
+MLP,4,2,4,0.01,work_type_Self-employed,0.06640644240259223,True,14,False,True
+MLP,4,2,4,0.01,work_type_children,0.3941904930012488,True,14,False,True
+MLP,4,2,4,0.01,Residence_type_Urban,0.02559984681949404,True,14,False,True
+MLP,4,2,4,0.01,smoking_status_never smoked,0.07077506355293525,True,14,False,True
+MLP,4,2,4,0.01,smoking_status_smokes,0.1150535068699174,True,14,False,True
+MLP,4,2,4,0.05,age,1.3925093983300854,True,10,False,False
+MLP,4,2,4,0.05,hypertension,0.190197463580724,True,10,False,False
+MLP,4,2,4,0.05,heart_disease,0.17465307018622794,True,10,False,False
+MLP,4,2,4,0.05,avg_glucose_level,0.17392970406651306,True,10,False,False
+MLP,4,2,4,0.05,bmi,0.003972380900271038,False,10,False,False
+MLP,4,2,4,0.05,gender_Male,0.04305889129538864,False,10,False,False
+MLP,4,2,4,0.05,gender_Other,0.0395235753411984,False,10,False,False
+MLP,4,2,4,0.05,ever_married_Yes,0.11611107832838365,True,10,False,False
+MLP,4,2,4,0.05,work_type_Never_worked,0.22145931115334433,True,10,False,False
+MLP,4,2,4,0.05,work_type_Private,0.03484856681426384,False,10,False,False
+MLP,4,2,4,0.05,work_type_Self-employed,0.06640644240259223,True,10,False,False
+MLP,4,2,4,0.05,work_type_children,0.3941904930012488,True,10,False,False
+MLP,4,2,4,0.05,Residence_type_Urban,0.02559984681949404,False,10,False,False
+MLP,4,2,4,0.05,smoking_status_never smoked,0.07077506355293525,True,10,False,False
+MLP,4,2,4,0.05,smoking_status_smokes,0.1150535068699174,True,10,False,False
+CatBoost,4,2,4,0.001,age,1.3280255447820963,True,9,False,False
+CatBoost,4,2,4,0.001,hypertension,0.1737045804832608,True,9,False,False
+CatBoost,4,2,4,0.001,heart_disease,0.16382979568775988,True,9,False,False
+CatBoost,4,2,4,0.001,avg_glucose_level,0.15710991647219857,True,9,False,False
+CatBoost,4,2,4,0.001,bmi,0.0,False,9,False,False
+CatBoost,4,2,4,0.001,gender_Male,0.005064216021312145,True,9,False,False
+CatBoost,4,2,4,0.001,gender_Other,0.0,False,9,False,False
+CatBoost,4,2,4,0.001,ever_married_Yes,0.05298422960623382,True,9,False,False
+CatBoost,4,2,4,0.001,work_type_Never_worked,0.0,False,9,False,False
+CatBoost,4,2,4,0.001,work_type_Private,0.0,False,9,False,False
+CatBoost,4,2,4,0.001,work_type_Self-employed,0.025820978470734925,True,9,False,False
+CatBoost,4,2,4,0.001,work_type_children,0.0,False,9,False,False
+CatBoost,4,2,4,0.001,Residence_type_Urban,0.0,False,9,False,False
+CatBoost,4,2,4,0.001,smoking_status_never smoked,0.05008119695549612,True,9,False,False
+CatBoost,4,2,4,0.001,smoking_status_smokes,0.08716104449965051,True,9,False,False
+CatBoost,4,2,4,0.01,age,1.3280255447820963,True,8,False,True
+CatBoost,4,2,4,0.01,hypertension,0.1737045804832608,True,8,False,True
+CatBoost,4,2,4,0.01,heart_disease,0.16382979568775988,True,8,False,True
+CatBoost,4,2,4,0.01,avg_glucose_level,0.15710991647219857,True,8,False,True
+CatBoost,4,2,4,0.01,bmi,0.0,False,8,False,True
+CatBoost,4,2,4,0.01,gender_Male,0.005064216021312145,False,8,False,True
+CatBoost,4,2,4,0.01,gender_Other,0.0,False,8,False,True
+CatBoost,4,2,4,0.01,ever_married_Yes,0.05298422960623382,True,8,False,True
+CatBoost,4,2,4,0.01,work_type_Never_worked,0.0,False,8,False,True
+CatBoost,4,2,4,0.01,work_type_Private,0.0,False,8,False,True
+CatBoost,4,2,4,0.01,work_type_Self-employed,0.025820978470734925,True,8,False,True
+CatBoost,4,2,4,0.01,work_type_children,0.0,False,8,False,True
+CatBoost,4,2,4,0.01,Residence_type_Urban,0.0,False,8,False,True
+CatBoost,4,2,4,0.01,smoking_status_never smoked,0.05008119695549612,True,8,False,True
+CatBoost,4,2,4,0.01,smoking_status_smokes,0.08716104449965051,True,8,False,True
+CatBoost,4,2,4,0.05,age,1.3280255447820963,True,7,False,False
+CatBoost,4,2,4,0.05,hypertension,0.1737045804832608,True,7,False,False
+CatBoost,4,2,4,0.05,heart_disease,0.16382979568775988,True,7,False,False
+CatBoost,4,2,4,0.05,avg_glucose_level,0.15710991647219857,True,7,False,False
+CatBoost,4,2,4,0.05,bmi,0.0,False,7,False,False
+CatBoost,4,2,4,0.05,gender_Male,0.005064216021312145,False,7,False,False
+CatBoost,4,2,4,0.05,gender_Other,0.0,False,7,False,False
+CatBoost,4,2,4,0.05,ever_married_Yes,0.05298422960623382,True,7,False,False
+CatBoost,4,2,4,0.05,work_type_Never_worked,0.0,False,7,False,False
+CatBoost,4,2,4,0.05,work_type_Private,0.0,False,7,False,False
+CatBoost,4,2,4,0.05,work_type_Self-employed,0.025820978470734925,False,7,False,False
+CatBoost,4,2,4,0.05,work_type_children,0.0,False,7,False,False
+CatBoost,4,2,4,0.05,Residence_type_Urban,0.0,False,7,False,False
+CatBoost,4,2,4,0.05,smoking_status_never smoked,0.05008119695549612,True,7,False,False
+CatBoost,4,2,4,0.05,smoking_status_smokes,0.08716104449965051,True,7,False,False

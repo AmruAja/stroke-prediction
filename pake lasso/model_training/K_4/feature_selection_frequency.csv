@@ -1,0 +1,106 @@
+Model,K,Feature,SelectionFrequency,NonzeroSelectionFrequency,FallbackFrequency,FitUseFrequency,OuterFits
+CatBoost,4,Residence_type_Urban,0.75,0.75,0.0,0.75,8
+CatBoost,4,age,1.0,1.0,0.0,1.0,8
+CatBoost,4,avg_glucose_level,1.0,1.0,0.0,1.0,8
+CatBoost,4,bmi,0.5,0.5,0.0,0.5,8
+CatBoost,4,ever_married_Yes,0.5,0.5,0.0,0.5,8
+CatBoost,4,gender_Male,0.5,0.5,0.0,0.5,8
+CatBoost,4,gender_Other,0.25,0.25,0.0,0.25,8
+CatBoost,4,heart_disease,1.0,1.0,0.0,1.0,8
+CatBoost,4,hypertension,1.0,1.0,0.0,1.0,8
+CatBoost,4,smoking_status_never smoked,0.625,0.625,0.0,0.625,8
+CatBoost,4,smoking_status_smokes,0.875,0.875,0.0,0.875,8
+CatBoost,4,work_type_Never_worked,0.625,0.625,0.0,0.625,8
+CatBoost,4,work_type_Private,0.5,0.5,0.0,0.5,8
+CatBoost,4,work_type_Self-employed,0.625,0.625,0.0,0.625,8
+CatBoost,4,work_type_children,0.625,0.625,0.0,0.625,8
+KNN,4,Residence_type_Urban,0.0,0.0,0.0,0.0,8
+KNN,4,age,1.0,1.0,0.0,1.0,8
+KNN,4,avg_glucose_level,1.0,1.0,0.0,1.0,8
+KNN,4,bmi,0.0,0.0,0.0,0.0,8
+KNN,4,ever_married_Yes,0.0,0.0,0.0,0.0,8
+KNN,4,gender_Male,0.0,0.0,0.0,0.0,8
+KNN,4,gender_Other,0.0,0.0,0.0,0.0,8
+KNN,4,heart_disease,1.0,1.0,0.0,1.0,8
+KNN,4,hypertension,1.0,1.0,0.0,1.0,8
+KNN,4,smoking_status_never smoked,0.0,0.0,0.0,0.0,8
+KNN,4,smoking_status_smokes,0.125,0.125,0.0,0.125,8
+KNN,4,work_type_Never_worked,0.0,0.0,0.0,0.0,8
+KNN,4,work_type_Private,0.125,0.125,0.0,0.125,8
+KNN,4,work_type_Self-employed,0.0,0.0,0.0,0.0,8
+KNN,4,work_type_children,0.0,0.0,0.0,0.0,8
+Logistic Regression,4,Residence_type_Urban,0.625,0.625,0.0,0.625,8
+Logistic Regression,4,age,1.0,1.0,0.0,1.0,8
+Logistic Regression,4,avg_glucose_level,1.0,1.0,0.0,1.0,8
+Logistic Regression,4,bmi,0.25,0.25,0.0,0.25,8
+Logistic Regression,4,ever_married_Yes,0.375,0.375,0.0,0.375,8
+Logistic Regression,4,gender_Male,0.375,0.375,0.0,0.375,8
+Logistic Regression,4,gender_Other,0.125,0.125,0.0,0.125,8
+Logistic Regression,4,heart_disease,1.0,1.0,0.0,1.0,8
+Logistic Regression,4,hypertension,1.0,1.0,0.0,1.0,8
+Logistic Regression,4,smoking_status_never smoked,0.5,0.5,0.0,0.5,8
+Logistic Regression,4,smoking_status_smokes,0.875,0.875,0.0,0.875,8
+Logistic Regression,4,work_type_Never_worked,0.375,0.375,0.0,0.375,8
+Logistic Regression,4,work_type_Private,0.5,0.5,0.0,0.5,8
+Logistic Regression,4,work_type_Self-employed,0.375,0.375,0.0,0.375,8
+Logistic Regression,4,work_type_children,0.375,0.375,0.0,0.375,8
+MLP,4,Residence_type_Urban,0.25,0.25,0.0,0.25,8
+MLP,4,age,1.0,1.0,0.0,1.0,8
+MLP,4,avg_glucose_level,1.0,1.0,0.0,1.0,8
+MLP,4,bmi,0.125,0.125,0.0,0.125,8
+MLP,4,ever_married_Yes,0.125,0.125,0.0,0.125,8
+MLP,4,gender_Male,0.25,0.25,0.0,0.25,8
+MLP,4,gender_Other,0.25,0.25,0.0,0.25,8
+MLP,4,heart_disease,1.0,1.0,0.0,1.0,8
+MLP,4,hypertension,1.0,1.0,0.0,1.0,8
+MLP,4,smoking_status_never smoked,0.25,0.25,0.0,0.25,8
+MLP,4,smoking_status_smokes,0.25,0.25,0.0,0.25,8
+MLP,4,work_type_Never_worked,0.25,0.25,0.0,0.25,8
+MLP,4,work_type_Private,0.25,0.25,0.0,0.25,8
+MLP,4,work_type_Self-employed,0.125,0.125,0.0,0.125,8
+MLP,4,work_type_children,0.25,0.25,0.0,0.25,8
+Random Forest,4,Residence_type_Urban,1.0,1.0,0.0,1.0,8
+Random Forest,4,age,1.0,1.0,0.0,1.0,8
+Random Forest,4,avg_glucose_level,1.0,1.0,0.0,1.0,8
+Random Forest,4,bmi,0.75,0.75,0.0,0.75,8
+Random Forest,4,ever_married_Yes,0.75,0.75,0.0,0.75,8
+Random Forest,4,gender_Male,0.75,0.75,0.0,0.75,8
+Random Forest,4,gender_Other,0.875,0.875,0.0,0.875,8
+Random Forest,4,heart_disease,1.0,1.0,0.0,1.0,8
+Random Forest,4,hypertension,1.0,1.0,0.0,1.0,8
+Random Forest,4,smoking_status_never smoked,0.625,0.625,0.0,0.625,8
+Random Forest,4,smoking_status_smokes,1.0,1.0,0.0,1.0,8
+Random Forest,4,work_type_Never_worked,0.875,0.875,0.0,0.875,8
+Random Forest,4,work_type_Private,0.75,0.75,0.0,0.75,8
+Random Forest,4,work_type_Self-employed,0.75,0.75,0.0,0.75,8
+Random Forest,4,work_type_children,0.875,0.875,0.0,0.875,8
+SVM,4,Residence_type_Urban,0.25,0.25,0.0,0.25,8
+SVM,4,age,1.0,1.0,0.0,1.0,8
+SVM,4,avg_glucose_level,1.0,1.0,0.0,1.0,8
+SVM,4,bmi,0.125,0.125,0.0,0.125,8
+SVM,4,ever_married_Yes,0.125,0.125,0.0,0.125,8
+SVM,4,gender_Male,0.125,0.125,0.0,0.125,8
+SVM,4,gender_Other,0.0,0.0,0.0,0.0,8
+SVM,4,heart_disease,1.0,1.0,0.0,1.0,8
+SVM,4,hypertension,1.0,1.0,0.0,1.0,8
+SVM,4,smoking_status_never smoked,0.375,0.375,0.0,0.375,8
+SVM,4,smoking_status_smokes,0.75,0.75,0.0,0.75,8
+SVM,4,work_type_Never_worked,0.0,0.0,0.0,0.0,8
+SVM,4,work_type_Private,0.25,0.25,0.0,0.25,8
+SVM,4,work_type_Self-employed,0.25,0.25,0.0,0.25,8
+SVM,4,work_type_children,0.0,0.0,0.0,0.0,8
+XGBoost,4,Residence_type_Urban,0.375,0.375,0.0,0.375,8
+XGBoost,4,age,1.0,1.0,0.0,1.0,8
+XGBoost,4,avg_glucose_level,1.0,1.0,0.0,1.0,8
+XGBoost,4,bmi,0.125,0.125,0.0,0.125,8
+XGBoost,4,ever_married_Yes,0.125,0.125,0.0,0.125,8
+XGBoost,4,gender_Male,0.125,0.125,0.0,0.125,8
+XGBoost,4,gender_Other,0.125,0.125,0.0,0.125,8
+XGBoost,4,heart_disease,1.0,1.0,0.0,1.0,8
+XGBoost,4,hypertension,1.0,1.0,0.0,1.0,8
+XGBoost,4,smoking_status_never smoked,0.5,0.5,0.0,0.5,8
+XGBoost,4,smoking_status_smokes,0.875,0.875,0.0,0.875,8
+XGBoost,4,work_type_Never_worked,0.125,0.125,0.0,0.125,8
+XGBoost,4,work_type_Private,0.25,0.25,0.0,0.25,8
+XGBoost,4,work_type_Self-employed,0.5,0.5,0.0,0.5,8
+XGBoost,4,work_type_children,0.125,0.125,0.0,0.125,8

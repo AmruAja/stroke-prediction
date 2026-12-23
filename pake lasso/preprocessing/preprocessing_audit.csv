@@ -1,0 +1,6 @@
+Stage,Rule,Rows_Before,Rows_After,Rows_Removed,Class0_Before,Class0_After,Class0_Removed,Class1_Before,Class1_After,Class1_Removed
+raw,Dataset sumber sebelum preprocessing,43400,43400,0,42617,42617,0,783,783,0
+drop_missing_rows,Menghapus baris yang memiliki minimal satu nilai kosong,43400,29072,14328,42617,28524,14093,783,548,235
+age_filter,Mempertahankan age > 10,29072,28994,78,28524,28446,78,548,548,0
+bmi_filter,Mempertahankan bmi <= 60,28994,28928,66,28446,28380,66,548,548,0
+drop_duplicates,Menghapus baris duplikat persis pada seluruh kolom setelah encoding,28928,28928,0,28380,28380,0,548,548,0

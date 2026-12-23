@@ -1,0 +1,16 @@
+feature,coefficient,absolute_coefficient,selected,fallback_used,rank
+age,1.372004425125174,1.372004425125174,True,False,1
+hypertension,0.17758108523140206,0.17758108523140206,True,False,2
+heart_disease,0.14972413113715838,0.14972413113715838,True,False,4
+avg_glucose_level,0.16207714894051597,0.16207714894051597,True,False,3
+bmi,0.0,0.0,False,False,9
+gender_Male,0.0,0.0,False,False,10
+gender_Other,0.0,0.0,False,False,11
+ever_married_Yes,0.0,0.0,False,False,12
+work_type_Never_worked,0.0,0.0,False,False,13
+work_type_Private,0.0,0.0,False,False,14
+work_type_Self-employed,0.0008177032952821927,0.0008177032952821927,True,False,8
+work_type_children,0.0,0.0,False,False,15
+Residence_type_Urban,0.028008064066043455,0.028008064066043455,True,False,6
+smoking_status_never smoked,-0.012005896792479893,0.012005896792479893,True,False,7
+smoking_status_smokes,0.11719982578899833,0.11719982578899833,True,False,5

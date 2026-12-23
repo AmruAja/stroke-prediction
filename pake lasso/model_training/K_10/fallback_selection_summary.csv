@@ -1,0 +1,8 @@
+Model,K,FallbackCount,OuterFits,FallbackRate
+CatBoost,10,0,20,0.0
+KNN,10,0,20,0.0
+Logistic Regression,10,0,20,0.0
+MLP,10,0,20,0.0
+Random Forest,10,0,20,0.0
+SVM,10,0,20,0.0
+XGBoost,10,0,20,0.0
